@@ -1,6 +1,6 @@
 # Grados de libertad y especificaciones en simulación de procesos
 
-En un simulador de procesos, **no se trata de completar todos los campos de una pantalla**. Hay que elegir un conjunto suficiente y compatible de datos para que las ecuaciones del modelo determinen las incógnitas. Esta guía es una elaboración didáctica original, vinculada al [tutorial oficial de DWSIM sobre grados de libertad](https://dwsim.org/tutorials/en/fundamentals/02-degrees-of-freedom.html), y adaptada a las funciones disponibles en [ΣIM](https://sim.lemeit.ar/).
+En un simulador de procesos, **no se trata de completar todos los campos de una pantalla**. Hay que elegir un conjunto suficiente y compatible de datos para que las ecuaciones del modelo determinen las incógnitas. Esta guía es una elaboración didáctica original, vinculada al [tutorial oficial de DWSIM sobre grados de libertad](https://dwsim.org/tutorials/en/fundamentals/02-degrees-of-freedom.html), y adaptada a las funciones disponibles en [SimProx](https://sim.lemeit.ar/).
 
 [Capítulo anterior: corrientes, estado y balances](fundamentos-corrientes-balances.md) · [Guía de los 13 ejemplos](https://sim.lemeit.ar/ejemplos.html).
 
@@ -22,21 +22,21 @@ Esta cuenta es *conceptual*, no una función implementada aún por el portal. Un
 
 ## 2. Corrientes de alimentación: ¿qué debo ingresar?
 
-Para una corriente con composición conocida, habitualmente necesitamos definir el **caudal** y **dos propiedades intensivas independientes** para el estado termodinámico, además de escoger el modelo de propiedades. DWSIM ofrece distintas parejas de especificación flash, y ΣIM adapta las siguientes para alimentaciones:
+Para una corriente con composición conocida, habitualmente necesitamos definir el **caudal** y **dos propiedades intensivas independientes** para el estado termodinámico, además de escoger el modelo de propiedades. DWSIM ofrece distintas parejas de especificación flash, y SimProx adapta las siguientes para alimentaciones:
 
 | Modo | Datos intensivos que se especifican | Observación |
 |---|---|---|
 | TP | Temperatura y presión | Caso inicial más sencillo |
 | PH | Presión y entalpía específica | La temperatura se calcula |
-| PS | Presión y entropía específica | **No habilitado en ΣIM con IAPWS-IF97**, por una discrepancia comprobada del motor |
+| PS | Presión y entropía específica | **No habilitado en SimProx con IAPWS-IF97**, por una discrepancia comprobada del motor |
 | PV | Presión y fracción molar de vapor | Requiere condiciones que admitan una solución física |
 | TV | Temperatura y fracción molar de vapor | La presión se calcula |
 
-Se indica **una única pareja de especificación activa**, no todas simultáneamente. Las fracciones de composición deben tener una base clara (másica o molar) y sumar uno. Las presiones que solicita ΣIM son **absolutas**, no manométricas.
+Se indica **una única pareja de especificación activa**, no todas simultáneamente. Las fracciones de composición deben tener una base clara (másica o molar) y sumar uno. Las presiones que solicita SimProx son **absolutas**, no manométricas.
 
 Una **corriente calculada** a la salida de un equipo no debe tratarse como otra alimentación independiente: sus propiedades dependen de las ecuaciones y especificaciones del equipo anterior.
 
-## 3. ¿Qué especifica cada operación en ΣIM?
+## 3. ¿Qué especifica cada operación en SimProx?
 
 La tabla resume el **contrato actual del editor**, no todo lo permitido por DWSIM de escritorio.
 
@@ -47,12 +47,12 @@ La tabla resume el **contrato actual del editor**, no todo lo permitido por DWSI
 | Calentador / enfriador | Temperatura objetivo de salida | Estado de salida y calor intercambiado |
 | Bomba | Presión absoluta de salida y eficiencia | Estado de salida y trabajo asociado |
 | Válvula | Presión absoluta de salida | Estado posterior al estrangulamiento |
-| Intercambiador de dos corrientes | Potencia térmica conocida, positiva en el modo actual de ΣIM | Temperaturas de salida y balances de ambos lados |
+| Intercambiador de dos corrientes | Potencia térmica conocida, positiva en el modo actual de SimProx | Temperaturas de salida y balances de ambos lados |
 | Separador flash | Alimentación y conexión de salidas de vapor y líquido | Distribución de fases según equilibrio |
 | Reactor de conversión | Reacción, compuesto base, conversión, fase y temperatura de salida | Composición, energía y estados de salida |
 | Reactor de equilibrio | Reacción, compuesto base, fase y temperatura de salida | Estado de equilibrio y salidas |
 
-**Importante:** que DWSIM permita cambiar el modo de cálculo de un equipo no significa que ΣIM haya implementado todas esas variantes. Por ejemplo, en el intercambiador del portal **no se especifican a la vez potencia y temperatura de salida**; su modo didáctico verificado utiliza la potencia térmica. Los modos por UA, área o *rating* quedan pendientes.
+**Importante:** que DWSIM permita cambiar el modo de cálculo de un equipo no significa que SimProx haya implementado todas esas variantes. Por ejemplo, en el intercambiador del portal **no se especifican a la vez potencia y temperatura de salida**; su modo didáctico verificado utiliza la potencia térmica. Los modos por UA, área o *rating* quedan pendientes.
 
 ## 4. Tres errores distintos que no debemos confundir
 
@@ -62,9 +62,9 @@ La tabla resume el **contrato actual del editor**, no todo lo permitido por DWSI
 
 **C. Los datos no admiten una solución física (inconsistencia).** Por ejemplo, solicitar una fracción de vapor incompatible con las condiciones y el modelo, o imponer una presión físicamente inadecuada para el equipo. Acción: revisar restricciones físicas, fases, propiedades y rangos de validez. Un conteo formal GL = 0 **no garantiza** un resultado correcto.
 
-DWSIM cuenta con herramientas más amplias de verificación (*Flowsheet Check* y *Explain Result*). **ΣIM todavía no reproduce íntegramente esas herramientas**, aunque sí valida conexiones, entradas y algunos parámetros antes de solicitar el cálculo.
+DWSIM cuenta con herramientas más amplias de verificación (*Flowsheet Check* y *Explain Result*). **SimProx todavía no reproduce íntegramente esas herramientas**, aunque sí valida conexiones, entradas y algunos parámetros antes de solicitar el cálculo.
 
-## 5. Prácticas con los ejemplos de ΣIM
+## 5. Prácticas con los ejemplos de SimProx
 
 ### Actividad A — Mezclador (Ejemplo 01)
 
@@ -84,8 +84,8 @@ DWSIM cuenta con herramientas más amplias de verificación (*Flowsheet Check* y
 
 1. Identificá una corriente de agua de entrada a **20 °C** y una temperatura objetivo de **60 °C**.
 2. Anotá cuál temperatura es **dato** y cuál energía transferida es **resultado**.
-3. Ejecutá el caso; la referencia de ΣIM es una potencia hacia el fluido de aproximadamente **+167,209679 kW**.
-4. Compará con la descripción del calentador en DWSIM: su aplicación de escritorio también permite otros modos, pero estos deben implementarse y verificarse uno a uno en ΣIM.
+3. Ejecutá el caso; la referencia de SimProx es una potencia hacia el fluido de aproximadamente **+167,209679 kW**.
+4. Compará con la descripción del calentador en DWSIM: su aplicación de escritorio también permite otros modos, pero estos deben implementarse y verificarse uno a uno en SimProx.
 
 ### Actividad D — Intercambiador (Ejemplo 13)
 
@@ -102,7 +102,7 @@ El ejemplo de dos corrientes de agua trabaja con **40 kW especificados**, sin me
 - ¿Las unidades son consistentes, especialmente presión absoluta y caudal?
 - ¿Las condiciones son físicamente plausibles y están dentro del dominio del modelo?
 
-**En ΣIM:** usá la revisión de especificaciones y conexiones antes de calcular; los mensajes orientan pero no constituyen todavía un análisis numérico completo de grados de libertad. Cuando falla una simulación, distinguí errores de entrada, de conexión y de propiedades termodinámicas.
+**En SimProx:** usá la revisión de especificaciones y conexiones antes de calcular; los mensajes orientan pero no constituyen todavía un análisis numérico completo de grados de libertad. Cuando falla una simulación, distinguí errores de entrada, de conexión y de propiedades termodinámicas.
 
 ## 7. Conteo de grados de libertad: tres casos resueltos
 
@@ -118,7 +118,7 @@ m_1+m_2=1\ \mathrm{kg/s}
 
 Por tanto: **2 incógnitas − 1 ecuación = 1 GL**. Necesitamos una especificación adicional. Si elegimos la fracción de reparto \(f=0{,}70\), queda \(m_1=f\cdot 1=0{,}70\ \mathrm{kg/s}\) y \(m_2=0{,}30\ \mathrm{kg/s}\), con **GL = 0**. No corresponde fijar libremente un tercer dato independiente, por ejemplo \(m_2=0{,}40\ \mathrm{kg/s}\), porque sería incompatible con los anteriores.
 
-En ΣIM la fracción es el dato del divisor; ambos caudales de producto son resultados.
+En SimProx la fracción es el dato del divisor; ambos caudales de producto son resultados.
 
 ### Caso 2 — Mezclador adiabático de agua
 
@@ -136,11 +136,11 @@ La estimación simplificada es \(T_s=50\ ^\circ\mathrm C\). En el Ejemplo 01 DWS
 
 ### Caso 3 — Calentador con temperatura objetivo
 
-Con una alimentación de 1 kg/s a 20 °C y propiedades conocidas, tomemos como incógnitas la temperatura de salida \(T_s\) y la potencia térmica \(Q\). El balance de energía proporciona **una ecuación para dos incógnitas**: inicialmente **GL = 1**. En el modo implementado por ΣIM se especifica \(T_s=60\ ^\circ\mathrm C\); la potencia pasa a ser resultado y el modelo queda con **GL = 0**.
+Con una alimentación de 1 kg/s a 20 °C y propiedades conocidas, tomemos como incógnitas la temperatura de salida \(T_s\) y la potencia térmica \(Q\). El balance de energía proporciona **una ecuación para dos incógnitas**: inicialmente **GL = 1**. En el modo implementado por SimProx se especifica \(T_s=60\ ^\circ\mathrm C\); la potencia pasa a ser resultado y el modelo queda con **GL = 0**.
 
 En el Ejemplo 02, DWSIM obtiene aproximadamente **+167,209679 kW**. Si se especificara también ese valor como dato independiente, se impondría una restricción adicional que el modo actual del equipo no necesita.
 
-## 8. Qué valida realmente el diagnóstico de ΣIM
+## 8. Qué valida realmente el diagnóstico de SimProx
 
 La comprobación previa del editor **no calcula automáticamente GL**. Detecta condiciones de alimentación inválidas, parámetros faltantes o fuera de rango y conexiones materiales incompletas. El gateway `server.py` sigue siendo la autoridad: además de los valores numéricos, rechaza puertos ocupados dos veces, conexiones entre objetos incompatibles, índices incorrectos, ciclos de recirculación y otras estructuras no admitidas.
 
@@ -159,7 +159,7 @@ La comprobación previa del editor **no calcula automáticamente GL**. Detecta c
 - [DWSIM — Degrees of Freedom](https://dwsim.org/tutorials/en/fundamentals/02-degrees-of-freedom.html), tutorial oficial (en inglés), utilizado como referencia conceptual.
 - [DWSIM — Streams](https://dwsim.org/help/main/23-streams.html), guía oficial de modos flash, composición y corrientes.
 - [DWSIM — Streams, State and Balances](https://dwsim.org/tutorials/en/fundamentals/01-streams-state-and-balances.html), fundamento del capítulo anterior.
-- [ΣIM — catálogo](https://sim.lemeit.ar/catalogo.html) y [roadmap](https://github.com/lemeit/lemeit-sim/blob/main/docs/roadmap.md): alcance real del portal y funciones previstas.
+- [SimProx — catálogo](https://sim.lemeit.ar/catalogo.html) y [roadmap](https://github.com/lemeit/lemeit-sim/blob/main/docs/roadmap.md): alcance real del portal y funciones previstas.
 
 La redacción, los ejemplos y la secuencia didáctica de esta página son propios. No es una traducción oficial ni supone permiso de reproducción íntegra de los tutoriales de terceros. Las cifras son **resultados de modelos previamente documentados**, no mediciones experimentales nuevas.
 

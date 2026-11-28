@@ -1,6 +1,6 @@
 # Análisis de sensibilidad y escenarios
 
-**Nivel intermedio · Capítulo 15.** La simulación no sirve solamente para obtener un resultado: también permite estudiar **cómo cambia** una respuesta al variar un supuesto, una condición de alimentación o una especificación. Este capítulo desarrolla un procedimiento reproducible sin atribuir a ΣIM una herramienta de optimización que todavía no tiene.
+**Nivel intermedio · Capítulo 15.** La simulación no sirve solamente para obtener un resultado: también permite estudiar **cómo cambia** una respuesta al variar un supuesto, una condición de alimentación o una especificación. Este capítulo desarrolla un procedimiento reproducible sin atribuir a SimProx una herramienta de optimización que todavía no tiene.
 
 [Modelos termodinámicos](modelos-termodinamicos.md) · [Diagnóstico y validación](diagnostico-validacion.md)
 
@@ -40,7 +40,7 @@ Para comprobar el método de diferencia central en \(f=0,5\) y \(\Delta f=0,1\):
 
 Preparar una tabla con identificador, fecha, motor elegido (Windows o Debian), versión del gateway, paquete termodinámico, compuesto(s), parámetro modificado, entradas, resultados y residuos. Guardar cada escenario como proyecto identificado en nube y, cuando corresponda, descargar copia JSON.
 
-En ΣIM, el usuario puede ejecutar y comparar escenarios de manera **manual**. La existencia de exportaciones de resultados no implica que exista optimización, barrido automático, estimación de incertidumbres ni cálculo formal de derivadas.
+En SimProx, el usuario puede ejecutar y comparar escenarios de manera **manual**. La existencia de exportaciones de resultados no implica que exista optimización, barrido automático, estimación de incertidumbres ni cálculo formal de derivadas.
 
 ## 5. Cambios de modelo e incertidumbre
 
@@ -48,7 +48,7 @@ Cambiar NRTL por otro paquete no es simplemente cambiar un número: cambia las e
 
 La diferencia entre dos predicciones no constituye un intervalo de confianza. Para cuantificar incertidumbre se requieren datos de parámetros, su variabilidad y un modelo estadístico apropiado.
 
-## 6. Práctica con ΣIM
+## 6. Práctica con SimProx
 
 Con el **Ejemplo 04, divisor**, guardar un escenario base con reparto 70/30 y dos variantes, 60/40 y 80/20. Predecir analíticamente los productos y comprobar los balances después de cada cálculo. Registrar si ambas computadoras producen el mismo resultado dentro de tolerancias declaradas, sin afirmar validación experimental por esa coincidencia.
 

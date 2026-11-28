@@ -78,8 +78,8 @@ Earlier floating and relocating panel experiments are not the final published la
 
 ## Scroll-based project tour
 
-Updated 12 November 2026. The landing page presents five projects: Aire Escolar, Eureka, teaching materials, TeX and ΣIM. Illustrations follow an outer circuit with an open centre and separate labels. On mobile, project names remain visible and small captions are hidden.
+Updated 12 November 2026. The landing page presents five projects: Aire Escolar, Eureka, teaching materials, TeX and SimProx. Illustrations follow an outer circuit with an open centre and separate labels. On mobile, project names remain visible and small captions are hidden.
 
-The stable chapter anchors are `#aire-escolar`, `#eureka`, `#materiales`, `#tex` and `#sim`. Each chapter provides a larger drawing, description and entry link; ΣIM also links to examples and documentation. Its hand-drawn process illustration is not a calculated flowsheet.
+The stable chapter anchors are `#aire-escolar`, `#eureka`, `#materiales`, `#tex` and `#sim`. Each chapter provides a larger drawing, description and entry link; SimProx also links to examples and documentation. Its hand-drawn process illustration is not a calculated flowsheet.
 
 Sources are `landing/index.html`, `landing/lemeit-scroll.js` and `landing/sim-croquis.svg` in `lemeit/eureka`. Scrolling is native; IntersectionObserver reveals chapters, reduced motion is respected and content stays readable without JavaScript. Keep IDs stable when adding projects.
