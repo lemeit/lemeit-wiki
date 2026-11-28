@@ -1,8 +1,8 @@
 # Selección de modelos termodinámicos en simulación de procesos
 
-Una simulación puede cerrar perfectamente sus balances y aun así predecir mal la separación de fases, la densidad o la entalpía si utiliza un modelo de propiedades inadecuado. Este capítulo explica cómo elegir un **paquete de propiedades** según sustancias, presión, temperatura, equilibrio de fases y datos disponibles. Es una guía didáctica propia para [ΣIM](https://sim.lemeit.ar/), basada en las referencias públicas de DWSIM, **no una traducción oficial**.
+Una simulación puede cerrar perfectamente sus balances y aun así predecir mal la separación de fases, la densidad o la entalpía si utiliza un modelo de propiedades inadecuado. Este capítulo explica cómo elegir un **paquete de propiedades** según sustancias, presión, temperatura, equilibrio de fases y datos disponibles. Es una guía didáctica propia para [SimProx](https://sim.lemeit.ar/), basada en las referencias públicas de DWSIM, **no una traducción oficial**.
 
-[Capítulo 1: corrientes y balances](fundamentos-corrientes-balances.md) · [Capítulo 2: grados de libertad](grados-libertad-especificaciones.md) · [Ejemplos de ΣIM](https://sim.lemeit.ar/ejemplos.html)
+[Capítulo 1: corrientes y balances](fundamentos-corrientes-balances.md) · [Capítulo 2: grados de libertad](grados-libertad-especificaciones.md) · [Ejemplos de SimProx](https://sim.lemeit.ar/ejemplos.html)
 
 ## 1. ¿Qué resuelve un paquete de propiedades?
 
@@ -19,7 +19,7 @@ El modelo utiliza la identidad de los componentes, la composición y dos especif
 
 ### Tablas y formulaciones especializadas
 
-**IAPWS-IF97** está diseñado para propiedades de **agua pura y vapor de agua**. No sirve para describir mezclas agua–etanol. En ΣIM, el gateway restringe este paquete a un único componente llamado `Water`. Por una discrepancia previamente verificada, la combinación flash **PS** está inhabilitada con IAPWS-IF97 dentro de ΣIM.
+**IAPWS-IF97** está diseñado para propiedades de **agua pura y vapor de agua**. No sirve para describir mezclas agua–etanol. En SimProx, el gateway restringe este paquete a un único componente llamado `Water`. Por una discrepancia previamente verificada, la combinación flash **PS** está inhabilitada con IAPWS-IF97 dentro de SimProx.
 
 ### Modelos de coeficientes de actividad
 
@@ -37,7 +37,7 @@ No existe un modelo universalmente mejor: importa **qué sistema** se describe y
 
 | Sistema que queremos representar | Primera opción de estudio | Precaución principal |
 |---|---|---|
-| Agua pura, calentamiento, vapor | IAPWS-IF97 | Solo `Water` en ΣIM |
+| Agua pura, calentamiento, vapor | IAPWS-IF97 | Solo `Water` en SimProx |
 | Agua + etanol | NRTL | Comprobar parámetros de interacción y equilibrio líquido-vapor |
 | Otras mezclas líquidas polares | NRTL o UNIQUAC | Comparar con datos y validar el rango de temperatura |
 | Mezclas orgánicas sin parámetros binarios confiables | UNIFAC / Modified UNIFAC | Predicción aproximada: comprobar grupos y dominio |
@@ -47,16 +47,16 @@ No existe un modelo universalmente mejor: importa **qué sistema** se describe y
 
 Esta tabla es una **orientación inicial**, no una validación automática de la selección.
 
-## 4. ¿Cómo se selecciona en ΣIM?
+## 4. ¿Cómo se selecciona en SimProx?
 
 1. Crear un proyecto y elegir **todos los componentes** necesarios, incluidos productos de reacción cuando corresponda.
 2. Escoger un paquete **disponible en el catálogo del motor conectado**. El listado efectivo depende del DWSIM instalado.
 3. Definir una alimentación: caudal, base de composición, fracciones que sumen uno y un par flash activo (por ejemplo, TP).
 4. Revisar si el paquete es pertinente para las sustancias y el intervalo de presión y temperatura.
-5. Calcular con el motor Motor principal o Motor alternativo **elegido manualmente**; ΣIM no cambia de motor automáticamente.
+5. Calcular con el motor Motor principal o Motor alternativo **elegido manualmente**; SimProx no cambia de motor automáticamente.
 6. Contrastar resultados: estado de fases, balances y propiedades plausibles. Si importa la precisión, comparar contra datos experimentales o una referencia independiente.
 
-**Alcance real:** ΣIM no expone en su interfaz todas las opciones de configuración de parámetros binarios ni todas las extensiones comerciales de DWSIM. El gateway valida que el modelo esté disponible y restringe IAPWS-IF97 a agua pura, pero **no verifica por sí solo la calidad de sus predicciones**.
+**Alcance real:** SimProx no expone en su interfaz todas las opciones de configuración de parámetros binarios ni todas las extensiones comerciales de DWSIM. El gateway valida que el modelo esté disponible y restringe IAPWS-IF97 a agua pura, pero **no verifica por sí solo la calidad de sus predicciones**.
 
 ## 5. Caso A — Agua pura: ¿por qué IAPWS-IF97?
 
@@ -71,7 +71,7 @@ Resultados previamente documentados de DWSIM:
 
 ## 6. Caso B — Agua y etanol: por qué importa NRTL
 
-En el [Ejemplo 05 de ΣIM](https://sim.lemeit.ar/ejemplos.html), la composición de agua–etanol exige reconocer que el líquido puede comportarse de manera no ideal. NRTL permite modelar esas desviaciones siempre que los parámetros y el dominio sean adecuados.
+En el [Ejemplo 05 de SimProx](https://sim.lemeit.ar/ejemplos.html), la composición de agua–etanol exige reconocer que el líquido puede comportarse de manera no ideal. NRTL permite modelar esas desviaciones siempre que los parámetros y el dominio sean adecuados.
 
 - Se conserva la masa total y de cada especie cuando solo se mezclan las corrientes.
 - La distribución entre vapor y líquido, la temperatura de equilibrio y la entalpía pueden depender fuertemente del paquete.
@@ -112,8 +112,8 @@ Una comprobación de **grados de libertad** responde si el conjunto de ecuacione
 - [DWSIM — Property Packages Guide](https://dwsim.org/tutorials/en/reference/property-packages-guide.html): criterios de selección por sistema.
 - [DWSIM — Property Package Selection](https://dwsim.org/wiki/index.php?title=Property_Package_Selection): importancia de parámetros binarios y comparación experimental.
 - [DWSIM — referencia de API y paquetes disponibles](https://dwsim.org/help/api/index.html).
-- [ΣIM — hoja de ruta](https://github.com/lemeit/lemeit-sim/blob/main/docs/roadmap.md) y [ejemplos](https://sim.lemeit.ar/ejemplos.html).
+- [SimProx — hoja de ruta](https://github.com/lemeit/lemeit-sim/blob/main/docs/roadmap.md) y [ejemplos](https://sim.lemeit.ar/ejemplos.html).
 
-Las cifras de las actividades son referencias previamente documentadas en ΣIM, no ejecuciones nuevas ni mediciones experimentales. El contenido es una explicación propia y no reproduce íntegramente documentación externa.
+Las cifras de las actividades son referencias previamente documentadas en SimProx, no ejecuciones nuevas ni mediciones experimentales. El contenido es una explicación propia y no reproduce íntegramente documentación externa.
 
 **Próximo capítulo:** equilibrio líquido–vapor, fracción de vapor y lectura de los resultados flash.

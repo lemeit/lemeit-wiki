@@ -1,6 +1,6 @@
 # Taller de prácticas integradoras y ruta de aprendizaje
 
-**Capítulo 11 · Fundamentos de ΣIM.** [Capítulo anterior](diagnostico-validacion.md) · [Biblioteca de ejemplos](https://sim.lemeit.ar/ejemplos.html).
+**Capítulo 11 · Fundamentos de SimProx.** [Capítulo anterior](diagnostico-validacion.md) · [Biblioteca de ejemplos](https://sim.lemeit.ar/ejemplos.html).
 
 ## 1. Método de trabajo de un ingeniero
 
@@ -10,7 +10,7 @@ Evitar comenzar directamente por el botón «Calcular» ayuda a descubrir errore
 
 ## 2. Propuesta de recorrido de ocho actividades
 
-| Actividad | Ejemplo de ΣIM | Contenidos | Producto de la práctica |
+| Actividad | Ejemplo de SimProx | Contenidos | Producto de la práctica |
 |---|---|---|---|
 | 1 | 01 · Mezcla de agua | Masa y entalpía | Balance y predicción de temperatura |
 | 2 | 04 · División | Especificaciones y GL | Caudales 70/30 y cierre |
@@ -35,7 +35,7 @@ Para calcular la temperatura real de mezcla con DWSIM, elegí un paquete pertine
 
 ## 4. Práctica propuesta: intercambiador y separación
 
-Diseñá sobre papel un proceso donde una corriente se calienta y posteriormente ingresa a un flash. Antes de reproducirlo en ΣIM, indicá: qué datos hay que fijar, qué paquete usar para agua–etanol, qué unidades intervienen, qué resultados salen del calentador y cuáles del flash, y qué balances verificarías.
+Diseñá sobre papel un proceso donde una corriente se calienta y posteriormente ingresa a un flash. Antes de reproducirlo en SimProx, indicá: qué datos hay que fijar, qué paquete usar para agua–etanol, qué unidades intervienen, qué resultados salen del calentador y cuáles del flash, y qué balances verificarías.
 
 **No inventes valores** de fracciones de vapor ni de temperaturas sin una corrida y sin conocer el paquete y las condiciones reales.
 
@@ -68,6 +68,6 @@ La calificación no debe basarse únicamente en que el motor termine el cálculo
 
 ## 7. Próximos temas de nivel intermedio
 
-Cuando ΣIM incorpore y valide los módulos correspondientes, la serie podrá crecer con reciclados y convergencia iterativa, columnas de separación, cinética y dimensionamiento de reactores. **Hoy son contenidos conceptuales o planificados, no operaciones disponibles en el editor.**
+Cuando SimProx incorpore y valide los módulos correspondientes, la serie podrá crecer con reciclados y convergencia iterativa, columnas de separación, cinética y dimensionamiento de reactores. **Hoy son contenidos conceptuales o planificados, no operaciones disponibles en el editor.**
 
-**Fuentes:** [DWSIM Tutorials](https://dwsim.org/tutorials/) · [roadmap de ΣIM](https://github.com/lemeit/lemeit-sim/blob/main/docs/roadmap.md). Actividades y secuencia redactadas específicamente para esta wiki.
+**Fuentes:** [DWSIM Tutorials](https://dwsim.org/tutorials/) · [roadmap de SimProx](https://github.com/lemeit/lemeit-sim/blob/main/docs/roadmap.md). Actividades y secuencia redactadas específicamente para esta wiki.

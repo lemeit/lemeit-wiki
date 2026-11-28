@@ -1,6 +1,6 @@
 # Acceso y clases
 
-Funciones documentadas hasta ΣIM 0.51.7.
+Funciones documentadas hasta SimProx 0.51.7.
 
 ## Alumnado
 

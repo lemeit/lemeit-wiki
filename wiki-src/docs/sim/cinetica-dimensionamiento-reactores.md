@@ -1,6 +1,6 @@
 # Cinética química y dimensionamiento de reactores
 
-**Nivel intermedio · Capítulo 14.** Los reactores de conversión y equilibrio disponibles en ΣIM sirven para explorar la estequiometría y el estado de salida, pero **no son modelos generales de cinética ni calculan por sí mismos el tamaño de un CSTR o PFR**.
+**Nivel intermedio · Capítulo 14.** Los reactores de conversión y equilibrio disponibles en SimProx sirven para explorar la estequiometría y el estado de salida, pero **no son modelos generales de cinética ni calculan por sí mismos el tamaño de un CSTR o PFR**.
 
 [Reactores y estequiometría](reactores-estequiometria.md)
 
@@ -46,7 +46,7 @@ V=\frac{2}{0{,}20}\ln(5)=16{,}0944\ \mathrm{m^3}
 V=\frac{2(0{,}80)}{0{,}20(0{,}20)}=40\ \mathrm{m^3}
 \]
 
-Este resultado es **analítico y didáctico**. No ha sido obtenido ni validado mediante ΣIM. El PFR requiere menor volumen que el CSTR en este caso particular de cinética positiva de primer orden; no es una regla universal para todas las reacciones.
+Este resultado es **analítico y didáctico**. No ha sido obtenido ni validado mediante SimProx. El PFR requiere menor volumen que el CSTR en este caso particular de cinética positiva de primer orden; no es una regla universal para todas las reacciones.
 
 ## 4. Efectos térmicos y selectividad
 
@@ -54,9 +54,9 @@ Cuando la velocidad depende de la temperatura, la ley de Arrhenius suele represe
 
 ## 5. Qué permite practicar ahora
 
-En los ejemplos **07 y 08** de ΣIM se pueden comparar un reactor de conversión y uno de equilibrio según su contrato actual, con una reacción por equipo y salidas vapor/líquido. Registrar la composición calculada, el balance elemental y el resultado energético.
+En los ejemplos **07 y 08** de SimProx se pueden comparar un reactor de conversión y uno de equilibrio según su contrato actual, con una reacción por equipo y salidas vapor/líquido. Registrar la composición calculada, el balance elemental y el resultado energético.
 
-**No presentar** un valor de conversión especificado en ΣIM como predicción de cinética ni inferir volumen o tiempo de residencia a partir de él.
+**No presentar** un valor de conversión especificado en SimProx como predicción de cinética ni inferir volumen o tiempo de residencia a partir de él.
 
 ## 6. Actividades
 
@@ -65,4 +65,4 @@ En los ejemplos **07 y 08** de ΣIM se pueden comparar un reactor de conversión
 3. Identificar dos hipótesis que invalidan el ejemplo si el sistema real cambia mucho de volumen.
 4. Diferenciar \(X\), rendimiento y selectividad en reacciones múltiples.
 
-**Referencia:** [DWSIM — Reaction Systems](https://dwsim.org/tutorials/en/intermediate/index.html). Ejercicios y derivación originales; los reactores cinéticos quedan fuera del editor ΣIM actual.
+**Referencia:** [DWSIM — Reaction Systems](https://dwsim.org/tutorials/en/intermediate/index.html). Ejercicios y derivación originales; los reactores cinéticos quedan fuera del editor SimProx actual.

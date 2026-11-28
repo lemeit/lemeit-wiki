@@ -1,6 +1,6 @@
 # Reactores: estequiometría, conversión y equilibrio
 
-**Capítulo 7 · Fundamentos de ΣIM.** [Capítulo anterior](bombas-valvulas-presion.md) · [Ejemplos 07 y 08](https://sim.lemeit.ar/ejemplos.html).
+**Capítulo 7 · Fundamentos de SimProx.** [Capítulo anterior](bombas-valvulas-presion.md) · [Ejemplos 07 y 08](https://sim.lemeit.ar/ejemplos.html).
 
 ## 1. Balance por especie con reacción
 
@@ -18,13 +18,13 @@ Ejemplo ideal independiente: **A → B**, con 2 mol/s de A puro y X_A = 0,50. Sa
 
 Un reactor de equilibrio no prescribe directamente una conversión arbitraria: obtiene un estado compatible con el **modelo de reacción**, la composición inicial, el estado termodinámico y las restricciones de equilibrio. Esto requiere datos químicos y termodinámicos válidos; convergencia no prueba la exactitud de las predicciones.
 
-En ΣIM, la adaptación actual utiliza **una reacción por reactor**, exige coeficientes estequiométricos con reactivos negativos y productos positivos, un compuesto base reactivo, fase de reacción y temperatura de salida. El reactor de conversión requiere, además, porcentaje de conversión.
+En SimProx, la adaptación actual utiliza **una reacción por reactor**, exige coeficientes estequiométricos con reactivos negativos y productos positivos, un compuesto base reactivo, fase de reacción y temperatura de salida. El reactor de conversión requiere, además, porcentaje de conversión.
 
 ## 4. Energía y calor de reacción
 
-El calor de un reactor no puede inferirse únicamente del cambio de temperatura sensible. La transformación de especies cambia las contribuciones energéticas; hay que usar la convención y las entalpías de la formulación seleccionada. La potencia del reactor en ΣIM se obtiene de **DeltaQ del motor DWSIM**, que incorpora el efecto de la reacción.
+El calor de un reactor no puede inferirse únicamente del cambio de temperatura sensible. La transformación de especies cambia las contribuciones energéticas; hay que usar la convención y las entalpías de la formulación seleccionada. La potencia del reactor en SimProx se obtiene de **DeltaQ del motor DWSIM**, que incorpora el efecto de la reacción.
 
-## 5. Actividades de ΣIM
+## 5. Actividades de SimProx
 
 **Ejemplo 07, conversión:** examiná la reacción que produce agua con conversión del **50 %**. Registrá reactivo base, signo de los coeficientes y composición de productos. La energía calculada históricamente fue aproximadamente **−6836,902074 kW**; no la interpretes como resultado de una simple diferencia de temperaturas.
 
@@ -32,7 +32,7 @@ El calor de un reactor no puede inferirse únicamente del cambio de temperatura 
 
 Para ambos casos, identificá qué especies se generan y cuáles se consumen, verificá el balance elemental y justificá por qué no corresponde exigir conservación individual de todas las especies.
 
-## 6. Lo que ΣIM todavía no implementa
+## 6. Lo que SimProx todavía no implementa
 
 No hay CSTR/PFR cinéticos generales ni redes arbitrarias de múltiples reacciones en el editor. No debe presentarse una salida de equilibrio como cálculo de velocidad de reacción, dimensionamiento o tiempo de residencia.
 
