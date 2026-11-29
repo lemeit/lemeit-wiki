@@ -1,8 +1,8 @@
-# Manual de uso de SimProx
+# Manual de uso de SimProX
 
-Esta es la **guía operativa central** de [SimProx · Simulación de procesos](https://sim.lemeit.ar/). Se actualiza junto con la aplicación. Para los fundamentos científicos, ejercicios y modelos, consultá los [16 capítulos de la wiki](index.md). Para enseñar con un ejemplo, abrí la biblioteca de **ejemplos** desde el menú *Ejemplos* del simulador.
+Esta es la **guía operativa central** de [SimProX · Simulación de procesos](https://sim.lemeit.ar/). Se actualiza junto con la aplicación. Para los fundamentos científicos, ejercicios y modelos, consultá los [16 capítulos de la wiki](index.md). Para enseñar con un ejemplo, abrí la biblioteca de **ejemplos** desde el menú *Ejemplos* del simulador.
 
-SimProx es un editor web para preparar diagramas estacionarios y estudiar la dinámica de tanque mediante DWSIM o un modelo didáctico independiente. **No es la versión de escritorio de DWSIM**, ni incluye todas sus operaciones. Los resultados de cálculo son predicciones de modelos y no equivalen a una validación experimental.
+SimProX es un editor web para preparar diagramas estacionarios y estudiar la dinámica de tanque mediante DWSIM o un modelo didáctico independiente. **No es la versión de escritorio de DWSIM**, ni incluye todas sus operaciones. Los resultados de cálculo son predicciones de modelos y no equivalen a una validación experimental.
 
 ## 1. Entrar al portal
 
@@ -17,17 +17,23 @@ La administración de clases exige credenciales y permisos específicos: consult
 3. Pulsá **Guardar en nube** en la barra. Si es tu primer guardado, ingresá con tu alias y clave de alumno o creá una identidad dentro de la clase. Los cambios posteriores se guardan automáticamente.
 4. Desde **Archivo** y **Gráficas**, exportá las tablas, las imágenes o el PDF que necesites para el informe. Administración puede consultar trabajos por clase y descargar una copia JSON de respaldo desde **Archivo**. El nombre de esa copia se arma con el título del proyecto.
 
-Cuando abrís un proyecto, SimProx recupera la última corrida DWSIM si se guardó con él. Los proyectos anteriores pueden abrirse y requieren un cálculo si todavía no tienen una corrida guardada. Si cambiás condiciones físicas, los resultados anteriores dejan de representar el estado actual y deben recalcularse.
+Cuando abrís un proyecto, SimProX recupera la última corrida DWSIM si se guardó con él. Los proyectos anteriores pueden abrirse y requieren un cálculo si todavía no tienen una corrida guardada. Si cambiás condiciones físicas, los resultados anteriores dejan de representar el estado actual y deben recalcularse.
+
+### Elegir la apariencia
+
+En la barra superior del editor, abrí **Apariencia** y elegí **Claro original**, **Oscuro original**, **Papel cálido** o **Petróleo**. La aplicación recuerda la última selección en ese navegador o instalación de Desktop.
 
 ### Abrir la ayuda
 
 En Desktop, **F1** y **Ayuda → Manual de usuario · F1** abren la guía breve incluida con la aplicación. En Online, **Ayuda → Manual de uso** abre esta wiki. La guía local de Desktop está disponible sin conexión.
 
-### Guardar y recuperar proyectos en Desktop
+### Arranque y guardado en Desktop
 
-SimProx Desktop es una aplicación Tauri en desarrollo que usa el motor local. En la versión **0.53.7-alpha.1**, el disquete, **Ctrl + S** y **Archivo → Guardar copia de proyecto (.sim)…** abren el selector del sistema. Confirmá nombre y carpeta. El aviso posterior indica la ruta escrita. Si cancelás, podés seguir trabajando en el proyecto.
+La bienvenida arranca con la X blanca dentro de la Σ roja. Al separarse, aparece ΣimProX. El pulso muestra el recorrido por la bomba, el mezclador, el intercambiador de placas y el filtro. Las etapas de carga muestran el estado del servicio local, DWSIM y el catálogo. El editor abre automáticamente cuando está listo.
 
-En Debian 12 (amd64), el paquete se llama `simprox`. Instalá el archivo descargado con `sudo apt install ./simprox_0.53.7~alpha.1_amd64.deb`. Si está instalado el piloto `sim-desktop`, APT lo reemplaza. [Guía de instalación y configuración](https://github.com/lemeit/lemeit-sim/blob/main/desktop/README.md).
+SimProX Desktop es una aplicación Tauri en desarrollo que usa el motor local. En la versión **0.53.11-alpha.1**, el disquete, **Ctrl + S** y **Archivo → Guardar copia de proyecto (.sim)…** abren el selector del sistema. Confirmá nombre y carpeta. El aviso posterior indica la ruta escrita. Si cancelás, podés seguir trabajando en el proyecto.
+
+En Debian 12 (amd64), el paquete se llama `simprox`. Instalá el archivo descargado con `sudo apt install ./simprox_0.53.11~alpha.1_amd64.deb`. Si está instalado el piloto `sim-desktop`, APT lo reemplaza. [Guía de instalación y configuración](https://github.com/lemeit/lemeit-sim/blob/main/desktop/README.md).
 
 La copia `.sim` conserva el diagrama, la configuración de Gráficas y la última corrida válida, cuando existe. **Archivo → Abrir proyecto…** admite `.sim` y los archivos `.json` de Online. **Biblioteca local…** guarda dentro de Desktop en el equipo actual y **Recuperar borrador local** retoma el último borrador.
 
@@ -133,4 +139,4 @@ La comprobación con DWSIM en Windows y Debian registró 121 muestras en 600 s, 
 
 El cálculo general del PFD es estacionario; la dinámica del tanque es un módulo específico experimental, no un integrador de cualquier diagrama. El gateway incluye un primer soporte de recirculación simple; los Ejemplos 17–19 requieren todavía validación cruzada y pruebas de convergencia antes de considerarse consolidados. Las columnas de destilación, los PFR/CSTR cinéticos y otros equipos avanzados de DWSIM **no deben presentarse como implementados en este editor**.
 
-**Documentación fuente:** [Repositorio SimProx](https://github.com/lemeit/lemeit-sim) · [DWSIM: tutoriales oficiales](https://dwsim.org/tutorials/en/index.html). Esta guía es documentación propia de SimProx, no una traducción oficial de DWSIM.
+**Documentación fuente:** [Repositorio SimProX](https://github.com/lemeit/lemeit-sim) · [DWSIM: tutoriales oficiales](https://dwsim.org/tutorials/en/index.html). Esta guía es documentación propia de SimProX, no una traducción oficial de DWSIM.

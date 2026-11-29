@@ -1,6 +1,6 @@
-# SimProx · Process simulation
+# SimProX · Process simulation
 
-SimProx is an educational process simulator with a Spanish-language web interface and DWSIM 10.2.15. Version documented in this wiki: **0.53.7**. The application is published and remains under development; it does not reproduce the entire DWSIM desktop editor.
+SimProX is an educational process simulator with a Spanish-language web interface and DWSIM 10.2.15. Version documented in this wiki: **0.53.11**. The application is published and remains under development; it does not reproduce the entire DWSIM desktop editor.
 
 ## Links and documentation
 
@@ -12,7 +12,9 @@ SimProx is an educational process simulator with a Spanish-language web interfac
 
 ## Desktop project files
 
-SimProx Desktop 0.53.7-alpha.1 runs as a Tauri application with a local calculation engine. Use **Archivo → Guardar copia de proyecto (.sim)…** or **Ctrl+S** to choose the file location. The saved copy holds the diagram, chart settings, and the last valid run when available. Desktop opens `.sim` and Online `.json` files. Online also offers the class cloud library.
+The editor's **Apariencia** selector offers **Claro original**, **Oscuro original**, **Papel cálido** and **Petróleo**, and remembers the chosen theme. At startup, Desktop shows the animated monogram and an open-flow process diagram before opening the editor automatically.
+
+SimProX Desktop 0.53.11-alpha.1 runs as a Tauri application with a local calculation engine. Use **Archivo → Guardar copia de proyecto (.sim)…** or **Ctrl+S** to choose the file location. The saved copy holds the diagram, chart settings, and the last valid run when available. Desktop opens `.sim` and Online `.json` files. Online also offers the class cloud library.
 
 [Desktop development guide in Spanish](https://github.com/lemeit/lemeit-sim/tree/main/desktop).
 
@@ -54,6 +56,6 @@ Source lives in `lemeit/lemeit-sim`. Workers Builds publishes according to the p
 
 ## Identity and licensing
 
-The application is named **SimProx**. The portal and the `lemeit-sim` repository keep their addresses.
+The application is named **SimProX**. The portal and the `lemeit-sim` repository keep their addresses.
 
 The project uses DWSIM and declares GPL-3.0-or-later; see the repository for attribution and conditions. It is not an official DWSIM product and is separate from [Bestiary · Thermal Beings](https://profe.lemeit.ar/projects/simus/bestiario/).
