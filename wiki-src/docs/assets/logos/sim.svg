@@ -1,9 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 240" role="img" aria-labelledby="title">
-<title id="title">SimProx</title>
-<rect width="840" height="240" fill="#101215"/>
-<g transform="translate(100 68) skewX(-9)" stroke="#f4f3ee" stroke-width="17" stroke-linecap="square" stroke-linejoin="round" fill="none">
-<path d="M77 9H23Q5 9 5 28T23 49H63Q81 49 81 68T63 89H9" stroke="#cf263b"/>
-<path d="M115 38V89M115 12V13 M150 89V38H179Q196 38 196 56V89M196 38H225Q242 38 242 56V89 M282 89V9H333Q355 9 355 30T333 51H282 M391 89V38H416Q429 38 435 46 M466 64Q466 38 496 38T526 64Q526 89 496 89T466 64Z M558 38L609 89M609 38L558 89"/>
-</g>
-
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="SimProX">
+  <rect width="256" height="256" fill="#faf7f2"/>
+  <path fill="#9b3d00" d="M49 48H207V78H87L131 128L87 178H207V208H49V180L95 128L49 76Z"/>
+  <path fill="#2a211a" d="M123 91H146L164 114L182 91H205L175 127L207 165H183L164 141L145 165H121L153 127Z"/>
 </svg>
