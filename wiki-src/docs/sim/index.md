@@ -5,7 +5,11 @@
 [![sitio: sim.lemeit.ar](https://img.shields.io/badge/sitio-sim.lemeit.ar-009688?style=flat-square&labelColor=555555)](https://sim.lemeit.ar/)
 [![código: lemeit-sim](https://img.shields.io/badge/c%C3%B3digo-lemeit--sim-009688?style=flat-square&labelColor=555555)](https://github.com/lemeit/lemeit-sim)
 
-Simulador educativo de procesos con interfaz web en español y motor DWSIM 10.2.15. Versión de referencia para la bienvenida: **0.54.15**; comprobar la versión desplegada en Ayuda → Acerca de. La aplicación está publicada y continúa en desarrollo; no reproduce todo el editor de escritorio de DWSIM.
+Simulador educativo de procesos con interfaz web en español y motor DWSIM 10.2.15. La versión disponible se puede consultar en Ayuda → Acerca de. La aplicación está publicada y continúa en desarrollo; no reproduce todo el editor de escritorio de DWSIM.
+
+SimProX combina Sim, de simulación, y Pro, de procesos. La X remite a la programación y a los proyectos de Internet. En el logotipo ΣimProX, la sigma mayúscula (Σ) ocupa el lugar de la S, se lee como S y representa la sumatoria de los términos de un balance de materia o energía.
+
+El paquete Debian y el comando se llaman `simprox`. El repositorio se llama `lemeit-sim`.
 
 ## Accesos y documentación
 
