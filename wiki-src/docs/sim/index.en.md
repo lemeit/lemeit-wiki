@@ -2,7 +2,7 @@
 
 ![SimProX](../assets/logos/simprox.svg){: width="360" }
 
-SimProX is an educational process simulator with a Spanish-language web interface and DWSIM 10.2.15. Version documented in this wiki: **0.53.11**. The application is published and remains under development; it does not reproduce the entire DWSIM desktop editor.
+SimProX is an educational process simulator with a Spanish-language web interface and DWSIM 10.2.15. Welcome screen documented for **0.54.15**. The application is published and remains under development; it does not reproduce the entire DWSIM desktop editor.
 
 ## Links and documentation
 
@@ -61,3 +61,7 @@ Source lives in `lemeit/lemeit-sim`. Workers Builds publishes according to the p
 The application is named **SimProX**. The portal and the `lemeit-sim` repository keep their addresses.
 
 The project uses DWSIM and declares GPL-3.0-or-later; see the repository for attribution and conditions. It is not an official DWSIM product and is separate from [Bestiary · Thermal Beings](https://profe.lemeit.ar/projects/simus/bestiario/).
+
+## Visual identity and welcome screen
+
+The [visual identity gallery](https://sim.lemeit.ar/identidad.html) shows nine samples for light and dark surfaces, including the historical design and the Σ/X monogram. Online and Desktop share the same process flow diagram, surrounded by sketches of kinetics, mass balance, heat transfer, vapor–liquid equilibrium, flash separation, and recycle convergence.

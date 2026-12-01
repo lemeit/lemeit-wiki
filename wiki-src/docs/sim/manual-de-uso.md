@@ -29,7 +29,7 @@ En Desktop, **F1** y **Ayuda → Manual de usuario · F1** abren la guía breve 
 
 ### Arranque y guardado en Desktop
 
-La bienvenida arranca con la X blanca dentro de la Σ roja. Al separarse, aparece ΣimProX. El pulso muestra el recorrido por la bomba, el mezclador, el intercambiador de placas y el filtro. Las etapas de carga muestran el estado del servicio local, DWSIM y el catálogo. El editor abre automáticamente cuando está listo.
+La bienvenida de Online y Desktop muestra el PFD al centro y seis bocetos animados: cinética, balance de materia, intercambio térmico, equilibrio líquido-vapor, separación flash y recirculación. La marca se arma a partir del monograma Σ/X; sobre petróleo, Σ y Pro van en óxido e im y X en blanco. El ajuste de movimiento reducido mantiene los bocetos estáticos. [Ver la galería](https://sim.lemeit.ar/identidad.html).
 
 SimProX Desktop es una aplicación Tauri en desarrollo que usa el motor local. En la versión **0.53.11-alpha.1**, el disquete, **Ctrl + S** y **Archivo → Guardar copia de proyecto (.sim)…** abren el selector del sistema. Confirmá nombre y carpeta. El aviso posterior indica la ruta escrita. Si cancelás, podés seguir trabajando en el proyecto.
 
