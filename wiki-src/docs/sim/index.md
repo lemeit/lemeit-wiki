@@ -5,7 +5,7 @@
 [![sitio: sim.lemeit.ar](https://img.shields.io/badge/sitio-sim.lemeit.ar-009688?style=flat-square&labelColor=555555)](https://sim.lemeit.ar/)
 [![código: lemeit-sim](https://img.shields.io/badge/c%C3%B3digo-lemeit--sim-009688?style=flat-square&labelColor=555555)](https://github.com/lemeit/lemeit-sim)
 
-Simulador educativo de procesos con interfaz web en español y motor DWSIM 10.2.15. Versión documentada en esta wiki: **0.53.11**; comprobar la versión desplegada en Ayuda → Acerca de. La aplicación está publicada y continúa en desarrollo; no reproduce todo el editor de escritorio de DWSIM.
+Simulador educativo de procesos con interfaz web en español y motor DWSIM 10.2.15. Versión de referencia para la bienvenida: **0.54.15**; comprobar la versión desplegada en Ayuda → Acerca de. La aplicación está publicada y continúa en desarrollo; no reproduce todo el editor de escritorio de DWSIM.
 
 ## Accesos y documentación
 
@@ -109,3 +109,7 @@ Elegí Motor principal o Motor alternativo y comprobá su disponibilidad. Si un 
 La marca es **SimProX · Simulación de procesos**. El portal conserva su dominio y el repositorio conserva el nombre `lemeit-sim`.
 
 El proyecto usa DWSIM y declara GPL-3.0-or-later; consultar atribuciones y condiciones en el repositorio. No es un producto oficial de DWSIM. Es distinto de [Bestiario · Seres Térmicos](https://profe.lemeit.ar/projects/simus/bestiario/).
+
+## Identidad visual y bienvenida
+
+La [galería de identidad](https://sim.lemeit.ar/identidad.html) reúne nueve muestras para superficies claras y oscuras, incluido el diseño histórico y el monograma Σ/X. La bienvenida de Online y Desktop muestra el mismo PFD, con bocetos de cinética, balance de materia, intercambio térmico, equilibrio líquido-vapor, separación flash y recirculación.
