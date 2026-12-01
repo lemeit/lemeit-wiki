@@ -7,7 +7,7 @@
 
 Simulador educativo de procesos con interfaz web en español y motor DWSIM 10.2.15. La versión disponible se puede consultar en Ayuda → Acerca de. La aplicación está publicada y continúa en desarrollo; no reproduce todo el editor de escritorio de DWSIM.
 
-SimProX combina Sim, de simulación, y Pro, de procesos. La X remite a la programación y a los proyectos de Internet. En el logotipo ΣimProX, la sigma mayúscula (Σ) ocupa el lugar de la S, se lee como S y representa la sumatoria de los términos de un balance de materia o energía.
+SimProX reúne Sim de simulación y Pro de procesos. Todo empieza con una pregunta que aparece al mirar un diagrama: ¿qué pasa si cambio algo? Esa pregunta le da sentido a la X de SimProX. Puede ser un caudal que decidís cambiar o un resultado que todavía no conocés. En el logotipo, la Σ se lee como S y recuerda el otro lado de la historia: sumar lo que entra y lo que sale para entender qué pasa en el proceso.
 
 El paquete Debian y el comando se llaman `simprox`. El repositorio se llama `lemeit-sim`.
 
