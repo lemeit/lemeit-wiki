@@ -1,7 +1,5 @@
 # SimProX · Process simulation
 
-![Monograma SimProX](../assets/logos/sim.svg){: width="64" }
-
 ![SimProX · Simulación de procesos](../assets/logos/simprox.svg){: width="360" }
 
 SimProX is an educational process simulator with a Spanish-language web interface and DWSIM 10.2.15. Welcome screen documented for **0.54.15**. The application is published and remains under development; it does not reproduce the entire DWSIM desktop editor.
