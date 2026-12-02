@@ -1,5 +1,7 @@
 # SimProX · Simulación de procesos
 
+![Monograma SimProX](../assets/logos/sim.svg){: width="64" }
+
 ![SimProX · Simulación de procesos](../assets/logos/simprox.svg){: width="360" }
 
 [![sitio: sim.lemeit.ar](https://img.shields.io/badge/sitio-sim.lemeit.ar-009688?style=flat-square&labelColor=555555)](https://sim.lemeit.ar/)
