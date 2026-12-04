@@ -105,7 +105,7 @@ Con motor fijado no hay cambio automático de motor; el modo Automático comprue
 
 ## Disponibilidad del cálculo
 
-Elegí Motor principal o Motor alternativo y comprobá su disponibilidad. Si un servicio no está disponible, podés seguir preparando y guardando el proyecto. Consultá los detalles de infraestructura en la documentación técnica del repositorio.
+En modo automático el editor elige solo el motor: primero el principal, luego el alternativo y, únicamente si ninguno responde, un motor de respaldo en la nube (el pie lo indica como «Nube (respaldo)»; si estaba inactivo, el primer cálculo puede demorar unos segundos). Los administradores también pueden fijar un motor. Si ningún servicio está disponible, podés seguir preparando y guardando el proyecto. Consultá los detalles de infraestructura en la documentación técnica del repositorio.
 
 
 ## Identidad y licencias
