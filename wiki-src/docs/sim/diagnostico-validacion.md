@@ -33,7 +33,7 @@ Este ejemplo muestra por qué un valor no exactamente cero no prueba automática
 
 **Herramientas → Diagnóstico del proyecto** permite revisar errores básicos de alimentación, especificaciones y conexiones. El gateway comprueba adicionalmente tipos de puertos, índices, duplicidades, componentes, límites de parámetros y restricciones sobre las recirculaciones admitidas.
 
-**Herramientas → Estado de motores** sirve para conocer disponibilidad y versión observada de Motor principal y Motor alternativo. No equivale a un diagnóstico termodinámico ni permite iniciar o reiniciar remotamente los equipos. La elección de motor es **manual y sin conmutación automática**.
+**Herramientas → Estado de motores** sirve para conocer disponibilidad y versión observada de Motor principal, Motor alternativo y Motor de nube (respaldo; se consulta solo con su botón «Comprobar nube»). **Copiar estado** copia ese informe en texto plano, con versión y fecha y sin claves, para compartirlo. No equivale a un diagnóstico termodinámico ni permite iniciar o reiniciar remotamente los equipos. El modo automático prueba Windows, luego Debian y, solo si ninguno responde, la nube; un cálculo que falla no se reenvía a otro motor de las PC.
 
 ## 5. Cómo documentar un ensayo reproducible
 

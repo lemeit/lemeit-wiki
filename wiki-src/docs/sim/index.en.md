@@ -28,7 +28,7 @@ Students use a temporary 12-character class code, without email or individual ac
 
 New active class codes remain available to copy from the private list after reloading. Codes created before 0.17.0 still work, but cannot be recovered if they were not retained. The server validates access and roles; selecting an option on the sign-in form does not grant administrator privileges.
 
-**Estado de motores** is a read-only availability monitor for signed-in users. **Administración de clases** requires an administrator session. The portal cannot remotely start or restart engines. See the [access guide](acceso.en.md).
+**Estado de motores** is a read-only availability monitor for signed-in users, with a card for the cloud backup engine (checked only on demand) and a **Copiar estado** button that copies a plain-text report without keys. **Administración de clases** requires an administrator session. The portal cannot remotely start or restart engines. See the [access guide](acceso.en.md).
 
 ## Scope and workflow
 
@@ -43,10 +43,10 @@ General flowsheet calculations are steady-state. Example 20 provides experimenta
 1. Sign in with the class code and check the footer identity.
 2. Create a project with compounds/models or explicitly open an example.
 3. Add equipment and streams, connect ports and enter conditions.
-4. Manually select the primary or alternative engine, check availability and calculate.
+4. Check availability and calculate. Automatic mode picks the engine; administrators can also pin one.
 5. Review calculated streams, balances and the step-by-step process explorer; choose **Guardar en nube** to save work to the class cloud library and open it from **Mis proyectos en la nube** next time. Export tables, charts or a PDF for a report. The project keeps its chart formatting and latest valid DWSIM result. When you reopen it, you can view the same tables and curves without rerunning the engine.
 
-The interface includes categorized menus, dockable panels, on-diagram notes, project metadata, PDF sheets and individual student cloud projects. In automatic mode, engine availability and supported operations are checked before calculation. A failed request is never sent again to the other engine automatically. A valid session can prepare and save projects while an engine is unavailable, but cannot obtain new calculation results. Save before signing out or signing in again.
+The interface includes categorized menus, dockable panels, on-diagram notes, project metadata, PDF sheets and individual student cloud projects. In automatic mode, engine availability and supported operations are checked before calculation. A failed calculation is never sent again to the other PC engine automatically; only when the chosen engine cannot be reached at all can a calculation be answered by the optional cloud backup engine, which the footer labels «Nube (respaldo)». The first calculation on the backup may take a few extra seconds. A valid session can prepare and save projects while an engine is unavailable, but cannot obtain new calculation results. Save before signing out or signing in again.
 
 ## Architecture and verification
 
