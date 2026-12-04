@@ -1,40 +1,46 @@
 # Acceso y clases
 
-Funciones documentadas hasta SimProx 0.51.7.
+Funciones documentadas hasta SimProX 0.56.11 (revisión del 04/12/2026).
 
-## Alumnado
+## Ingreso
 
-Abrir [el ingreso](https://sim.lemeit.ar/acceso.html), elegir **Alumno** e ingresar el código de 12 caracteres. No se necesita correo ni cuenta personal externa. El código es compartido por la clase; una identidad de alumno dentro de esa clase permite organizar los proyectos individuales en la nube.
+Abrir [el ingreso](https://sim.lemeit.ar/acceso.html) e ingresar **usuario y clave**. Hay un solo formulario: el servidor determina el rol según la credencial. No se necesita correo.
 
-El pie gris muestra nombre de clase, tiempo restante y **Salir**. La sesión dura hasta cuatro horas o hasta que venza/se desactive la clase, lo que ocurra primero. Si la clase sigue vigente, volver a ingresar renueva la sesión. Antes de salir, pulsá **Guardar en nube**. Elegí un alias y una clave personal si es tu primer guardado. Volvé a ingresar con la misma clase e identidad para retomar el proyecto.
+- **Alumnado:** puede tener una cuenta individual (usuario y clave que entrega el docente o la administración) o entrar con el **usuario y el código del curso** y luego identificarse con un alias y una clave personal para guardar proyectos en la nube.
+- **Docentes:** cuenta individual. Ven **Mis clases** en el pie del editor.
+- **Administración general:** usuario `admin` y contraseña privada del portal.
 
-El aviso de acceso finalizado no cierra ni borra el proyecto, pero el servidor ya no permite calcular con una sesión inválida.
+El pie muestra rol, curso, tiempo restante (solo para alumnado) y **Salir**. La sesión de alumno dura hasta cuatro horas o hasta que venza o se desactive el curso, lo que ocurra primero; las demás sesiones duran hasta ocho horas. Si el curso sigue vigente, volver a ingresar renueva la sesión. Antes de salir, guardá el proyecto (en el equipo o con **Guardar en nube**). El aviso de acceso finalizado no cierra ni borra el proyecto, pero el servidor ya no permite calcular con una sesión inválida.
+
+## Docentes: Mis clases
+
+Desde **Mis clases** el docente gestiona los cursos que la administración le asignó: consulta el padrón, da de alta alumnos (la clave se muestra una sola vez), arma **grupos de trabajo** de uno o más integrantes con **Editar integrantes** y consulta los proyectos individuales, que conservan a su propietario. Para trabajo individual se asigna un alumno por grupo. Pertenecer a un grupo no cambia la credencial personal.
 
 ## Administración
 
-1. Elegir **Administrador** en el ingreso y validar la contraseña privada.
-2. En **Clases y accesos**, escribir el nombre que verá la clase y elegir vigencia: 2, 4, 8 o 24 horas, o 7 días.
-3. Pulsar **Crear código** y compartir solo el enlace y ese código con la clase. La vigencia empieza al crearlo.
-4. Consultar el listado para volver a copiar códigos activos, revisar vencimientos o desactivar accesos.
+Desde el pie del editor, **Administración** abre el panel con dos secciones.
 
-Los nuevos códigos se conservan cifrados y solo el administrador puede consultarlos. Los anteriores a 0.17.0 siguen funcionando, pero el listado indica **Anterior · no recuperable** si no tienen copia cifrada. Si se perdió uno anterior, crear un acceso nuevo; la actualización no altera las clases existentes.
+1. **Cursos:** escribir el *nombre visible*, el *usuario de acceso* y la vigencia (2, 4, 8 o 24 horas, o 7 días) y pulsar **Crear código**. La vigencia empieza al crearlo. Compartir con el curso solo el usuario y el código.
+2. **Cursos registrados:** permite copiar el código, editar el acceso, renovarlo o desactivarlo. Renovar no borra los proyectos del curso; desactivar invalida sus sesiones y pide confirmación. Si se cambia el usuario de acceso, hay que avisar al curso.
+3. **Docentes:** crear la cuenta (nombre o alias, usuario y curso inicial), copiar la clave que aparece una sola vez y asignar o quitar cursos. Desactivar una cuenta termina su acceso.
 
-Desactivar una clase invalida sus sesiones y pide confirmación. El administrador no muestra contador, aunque su sesión tiene un vencimiento interno de ocho horas.
+Los códigos nuevos se conservan cifrados y solo la administración puede consultarlos. Los anteriores a 0.17.0 siguen funcionando, pero se muestran como **Anterior · no recuperable**: crear un acceso nuevo si se perdió.
 
 ## Cambiar de acceso y consultar motores
 
-El ingreso avisa si ya hay una sesión abierta. Para cambiar de acceso, cerrarla con **Salir** o con **Cerrar sesión y cambiar acceso**. Seleccionar Administrador no cambia el rol sin validar la contraseña. El panel privado exige permisos en servidor incluso si se conoce su dirección.
+El ingreso avisa si ya hay una sesión abierta y permite **Cambiar de usuario**. El panel privado exige permisos en el servidor aunque se conozca su dirección.
 
-**Herramientas → Estado de motores** abre una consulta de motor principal/alternativo; **Administración de clases** abre el panel privado. El monitor del motor elegido también se abre desde el pie. Estas vistas no ejecutan simulaciones ni permiten encender/reiniciar servicios.
+**Herramientas → Estado de motores** abre una consulta de solo lectura del motor principal y el alternativo. El monitor del motor elegido también se abre desde el pie. Estas vistas no ejecutan simulaciones ni permiten encender o reiniciar servicios. Los diálogos se cierran por botón, Escape o clic fuera.
 
-Los diálogos se cierran por botón, Escape o clic fuera. Para cambiar de alumno dentro de la clase, usar la opción de cambio de identidad desde la biblioteca de proyectos en nube. Los proyectos se mantienen separados por identidad. Guardar antes de cerrar sesión.
+Los cálculos simultáneos de una clase esperan turno: si hay muchos pedidos juntos, algunos reciben un aviso de límite y pueden reintentar.
 
-En **Administración → Operación y recuperación**, podés copiar los comandos de diagnóstico, arranque y recuperación para Windows o Debian, o descargar la copia HTML para consulta local. Ejecutá los comandos en el equipo correspondiente. Ver [manual técnico de recuperación](https://github.com/lemeit/lemeit-sim/blob/main/docs/operacion-local.md).
+En **Administración → Estado de motores y recuperación** se pueden copiar los comandos de diagnóstico, arranque y recuperación para Windows o Debian. Ejecutarlos en el equipo correspondiente. Ver [manual técnico de recuperación](https://github.com/lemeit/lemeit-sim/blob/main/docs/operacion-local.md).
 
 ## Documentación técnica
 
 - [Guía de administración](https://github.com/lemeit/lemeit-sim/blob/main/docs/administracion-clases.md).
 - [Roles, sesiones y seguridad](https://github.com/lemeit/lemeit-sim/blob/main/docs/acceso-clases-admin.md).
+- [Roles, materias y equipos](https://github.com/lemeit/lemeit-sim/blob/main/docs/roles-docentes.md).
 - [Publicación y migraciones](https://github.com/lemeit/lemeit-sim/blob/main/docs/despliegue-automatico.md).
 
-No publicar contraseñas, claves de origen, secretos de sesión ni códigos reales de clases en la wiki o en GitHub.
+No publicar contraseñas, claves de origen, secretos de sesión ni códigos reales de cursos en la wiki o en GitHub.
