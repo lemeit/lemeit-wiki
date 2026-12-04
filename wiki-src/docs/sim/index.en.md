@@ -16,7 +16,7 @@ SimProX is an educational process simulator with a Spanish-language web interfac
 
 The editor's **Apariencia** selector offers **Claro original**, **Oscuro original**, **Papel cálido** and **Petróleo**, and remembers the chosen theme. At startup, Desktop shows the animated monogram and an open-flow process diagram before opening the editor automatically.
 
-SimProX Desktop 0.53.11-alpha.1 runs as a Tauri application with a local calculation engine. Use **Archivo → Guardar copia de proyecto (.sim)…** or **Ctrl+S** to choose the file location. The saved copy holds the diagram, chart settings, and the last valid run when available. Desktop opens `.sim` and Online `.json` files. Online also offers the class cloud library.
+SimProX Desktop 0.54.30-alpha.3 runs as a Tauri application with a local calculation engine. Use **Archivo → Guardar copia de proyecto (.sim)…** or **Ctrl+S** to choose the file location. The saved copy holds the diagram, chart settings, and the last valid run when available. Desktop opens `.sim` and Online `.json` files. Online also offers the class cloud library.
 
 [Desktop development guide in Spanish](https://github.com/lemeit/lemeit-sim/tree/main/desktop).
 

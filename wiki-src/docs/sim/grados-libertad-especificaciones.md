@@ -2,7 +2,7 @@
 
 En un simulador de procesos, **no se trata de completar todos los campos de una pantalla**. Hay que elegir un conjunto suficiente y compatible de datos para que las ecuaciones del modelo determinen las incógnitas. Esta guía es una elaboración didáctica original, vinculada al [tutorial oficial de DWSIM sobre grados de libertad](https://dwsim.org/tutorials/en/fundamentals/02-degrees-of-freedom.html), y adaptada a las funciones disponibles en [SimProx](https://sim.lemeit.ar/).
 
-[Capítulo anterior: corrientes, estado y balances](fundamentos-corrientes-balances.md) · [Guía de los 13 ejemplos](https://sim.lemeit.ar/ejemplos.html).
+[Capítulo anterior: corrientes, estado y balances](fundamentos-corrientes-balances.md) · [Guía de los 20 ejemplos](https://sim.lemeit.ar/ejemplos.html).
 
 ## 1. ¿Qué son los grados de libertad?
 
