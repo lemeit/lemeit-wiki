@@ -1,40 +1,46 @@
 # Access and classes
 
-Covers features through SimProx 0.51.7. Menu and button names below match the Spanish interface.
+Covers features through SimProX 0.56.11 (reviewed on 4 December 2026). Menu and button names below match the Spanish interface.
 
-## Students
+## Signing in
 
-Open [sign-in](https://sim.lemeit.ar/acceso.html), select **Alumno** and enter the 12-character class code. No email or individual account is needed. A shared class code does not identify individual students.
+Open [sign-in](https://sim.lemeit.ar/acceso.html) and enter a **username and password** (*usuario* and *clave*). There is a single form: the server determines the role from the credential. No email is needed.
 
-The grey footer shows the class name, remaining access and **Salir**. A session lasts up to four hours, limited by the class expiry/deactivation. Sign in again to renew a session while the class remains active. Use **Guardar en nube** before signing out. When prompted, sign in with your student alias and password. Return to the same class and student identity to reopen the project.
+- **Students** either have an individual account (username and password given by the teacher or the administration) or sign in with the **course username and code** and then identify themselves with an alias and a personal password to save projects in the cloud.
+- **Teachers** have an individual account and see **Mis clases** in the editor footer.
+- **General administration** uses the `admin` username and the portal's private password.
 
-An access-ended notice does not close or erase the project, but the server rejects calculations from an invalid session.
+The footer shows role, course, remaining time (students only) and **Salir** (sign out). A student session lasts up to four hours or until the course expires or is deactivated, whichever comes first; other sessions last up to eight hours. While the course is valid, signing in again renews the session. Save your project before leaving (on your computer or with **Guardar en nube**). An access-ended notice does not close or erase the project, but the server rejects calculations from an invalid session.
 
-## Administrators
+## Teachers: Mis clases
 
-1. Select **Administrador** and validate the private password.
-2. In **Clases y accesos**, enter the name students will see and select a validity period: 2, 4, 8 or 24 hours, or 7 days.
-3. Choose **Crear código** and share only the simulator link and that code. Validity starts when the code is created.
-4. Use the list to copy active codes again, review expiry or deactivate access.
+From **Mis clases** a teacher manages the courses assigned by the administration: view the roster, add students (the password is shown only once), build **work groups** of one or more members with **Editar integrantes**, and read individual projects, which keep their owner. For individual work, assign one student per group. Belonging to a group does not change the personal credential.
 
-New codes are retained in encrypted form and are only retrievable by administrators. Codes created before 0.17.0 still work, but the list marks them **Anterior · no recuperable** if no encrypted copy exists. Create new class access if such a code was lost; the update does not alter existing classes.
+## Administration
 
-Deactivating a class invalidates its sessions and asks for confirmation. Administrators see no countdown, although their session has an internal eight-hour expiry.
+From the editor footer, **Administración** opens the panel with two sections.
+
+1. **Cursos:** enter the *visible name*, the *access username* and the validity (2, 4, 8 or 24 hours, or 7 days), then press **Crear código**. Validity starts at creation. Share only the username and the code with the course.
+2. **Cursos registrados:** copy the code, edit the access, renew it or deactivate it. Renewing does not delete the course projects; deactivating invalidates its sessions and asks for confirmation. If the access username changes, tell the course.
+3. **Docentes:** create the account (name or alias, username and initial course), copy the password that appears only once, and assign or remove courses. Deactivating an account ends its access.
+
+New codes are stored encrypted and only the administration can read them. Codes created before 0.17.0 still work but are listed as **Anterior · no recuperable** (not recoverable): create a new access if one is lost.
 
 ## Switching access and checking engines
 
-The sign-in page indicates an existing session. Close it with **Salir** or **Cerrar sesión y cambiar acceso** when switching access. Selecting Administrator does not change the role without validating the password. The private panel enforces permissions on the server, even when its URL is known.
+Sign-in warns when a session is already open and offers **Cambiar de usuario** (switch user). The private panel requires server-side permissions even if its address is known.
 
-**Herramientas → Estado de motores** opens the read-only primary/alternative engines monitor. **Administración de clases** opens the private panel. The selected engine monitor is also available from the footer. These views do not run simulations or remotely start/restart services.
+**Herramientas → Estado de motores** opens a read-only view of the main and alternate engines. The selected engine's monitor also opens from the footer. These views do not run simulations or start/restart services. Dialogs close with their button, Escape or a click outside.
 
-Dialogs close with a button, Escape or an outside click. Save the project before signing out.
+Simultaneous calculations from a class wait their turn: when many requests arrive together, some get a limit notice and can retry.
 
-In **Administración → Operación y recuperación**, administrators can copy Windows and Debian startup, diagnostics and recovery commands or download the HTML manual for local reference. Run the commands on the corresponding engine host. See the [technical recovery manual in Spanish](https://github.com/lemeit/lemeit-sim/blob/main/docs/operacion-local.md).
+Under **Administración → Estado de motores y recuperación** you can copy diagnostic, start-up and recovery commands for Windows or Debian. Run them on the corresponding computer. See the [technical recovery manual](https://github.com/lemeit/lemeit-sim/blob/main/docs/operacion-local.md).
 
-## Technical references
+## Technical documentation
 
-- [Administration guide, Spanish](https://github.com/lemeit/lemeit-sim/blob/main/docs/administracion-clases.md).
-- [Roles, sessions and security, Spanish](https://github.com/lemeit/lemeit-sim/blob/main/docs/acceso-clases-admin.md).
-- [Deployment and migrations, Spanish](https://github.com/lemeit/lemeit-sim/blob/main/docs/despliegue-automatico.md).
+- [Administration guide](https://github.com/lemeit/lemeit-sim/blob/main/docs/administracion-clases.md).
+- [Roles, sessions and security](https://github.com/lemeit/lemeit-sim/blob/main/docs/acceso-clases-admin.md).
+- [Roles, subjects and teams](https://github.com/lemeit/lemeit-sim/blob/main/docs/roles-docentes.md).
+- [Publication and migrations](https://github.com/lemeit/lemeit-sim/blob/main/docs/despliegue-automatico.md).
 
-Do not publish real passwords, origin keys, session secrets or class codes in the wiki or GitHub.
+Do not publish passwords, origin keys, session secrets or real course codes in the wiki or on GitHub.
