@@ -42,7 +42,7 @@ Los nuevos códigos de clases activas se pueden volver a copiar desde el panel, 
 - Catálogo de compuestos con favoritos, búsqueda completa y Mostrar más; explorador de proceso con altura estable.
 - Ejemplo 20: dinámica de tanque con DWSIM comprobada en Windows y Debian (121 muestras por motor). Gráficas admite dos curvas, un segundo eje Y para unidades distintas, formato por serie y exportación SVG, PNG, JPG y CSV. Ver [manual de uso](manual-de-uso.md).
 
-- Desktop 0.53.11-alpha.1 guarda copias `.sim` desde el selector del sistema. Online conserva la biblioteca en nube y la descarga JSON.
+- Desktop 0.54.30-alpha.3 guarda copias `.sim` desde el selector del sistema. Online conserva la biblioteca en nube y la descarga JSON.
 - La barra concentra **Calcular** junto a los controles de simulación. Las viñetas de exploración se pueden anclar al diagrama, mover y redimensionar.
 
 ## Fundamentos para aprender simulación

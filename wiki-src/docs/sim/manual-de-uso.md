@@ -31,9 +31,9 @@ En Desktop, **F1** y **Ayuda → Manual de usuario · F1** abren la guía breve 
 
 La bienvenida de Online y Desktop muestra el PFD al centro y seis bocetos animados: cinética, balance de materia, intercambio térmico, equilibrio líquido-vapor, separación flash y recirculación. La marca se arma a partir del monograma Σ/X; sobre petróleo, Σ y Pro van en óxido e im y X en blanco. El ajuste de movimiento reducido mantiene los bocetos estáticos. [Ver la galería](https://sim.lemeit.ar/identidad.html).
 
-SimProX Desktop es una aplicación Tauri en desarrollo que usa el motor local. En la versión **0.53.11-alpha.1**, el disquete, **Ctrl + S** y **Archivo → Guardar copia de proyecto (.sim)…** abren el selector del sistema. Confirmá nombre y carpeta. El aviso posterior indica la ruta escrita. Si cancelás, podés seguir trabajando en el proyecto.
+SimProX Desktop es una aplicación Tauri en desarrollo que usa el motor local. En la versión **0.54.30-alpha.3**, el disquete, **Ctrl + S** y **Archivo → Guardar copia de proyecto (.sim)…** abren el selector del sistema. Confirmá nombre y carpeta. El aviso posterior indica la ruta escrita. Si cancelás, podés seguir trabajando en el proyecto.
 
-En Debian 12 (amd64), el paquete se llama `simprox`. Instalá el archivo descargado con `sudo apt install ./simprox_0.53.11~alpha.1_amd64.deb`. Si está instalado el piloto `sim-desktop`, APT lo reemplaza. [Guía de instalación y configuración](https://github.com/lemeit/lemeit-sim/blob/main/desktop/README.md).
+En Debian 12 (amd64), el paquete se llama `simprox`. Instalá el archivo descargado con `sudo apt install ./simprox_0.54.30~alpha.3_amd64.deb`. Si está instalado el piloto `sim-desktop`, APT lo reemplaza. [Guía de instalación y configuración](https://github.com/lemeit/lemeit-sim/blob/main/desktop/README.md).
 
 La copia `.sim` conserva el diagrama, la configuración de Gráficas y la última corrida válida, cuando existe. **Archivo → Abrir proyecto…** admite `.sim` y los archivos `.json` de Online. **Biblioteca local…** guarda dentro de Desktop en el equipo actual y **Recuperar borrador local** retoma el último borrador.
 
