@@ -1,6 +1,6 @@
 # Reproducibilidad, trazabilidad y presentación de informes
 
-**Nivel intermedio · Capítulo 16.** Un resultado numérico aislado no permite que otra persona repita el estudio. Este capítulo propone una forma breve de documentar los proyectos creados en SimProx y sus límites de validación.
+**Nivel intermedio · Capítulo 16.** Un resultado numérico aislado no permite que otra persona repita el estudio. Este capítulo propone una forma breve de documentar los proyectos creados en SimProX y sus límites de validación.
 
 [Diagnóstico y validación](diagnostico-validacion.md) · [Prácticas integradoras](practicas-integradoras.md)
 
@@ -27,7 +27,7 @@ Registrar al menos:
 6. Salidas principales, balances y residuos con tolerancias elegidas.
 7. Advertencias, limitaciones y próxima comprobación necesaria.
 
-En SimProx se pueden guardar proyectos individuales por alumno en la nube, descargar copias JSON en Online, guardar archivos .sim nativos en Desktop y exportar tablas CSV/Excel e informes PDF con diagrama, rótulo, actividad y balances según la selección. No insertar claves de acceso, tokens, rutas privadas ni credenciales en informes públicos.
+En SimProX se pueden guardar proyectos individuales por alumno en la nube, descargar copias JSON en Online, guardar archivos .sim nativos en Desktop y exportar tablas CSV/Excel e informes PDF con diagrama, rótulo, actividad y balances según la selección. No insertar claves de acceso, tokens, rutas privadas ni credenciales en informes públicos.
 
 Las copias de proyecto incluyen el formato de Gráficas y la última corrida válida cuando está disponible. Reabrí la copia antes de entregar para verificar que recupera el estado esperado.
 
@@ -39,7 +39,7 @@ Las copias de proyecto incluyen el formato de Gráficas y la última corrida vá
 
 **Predicción analítica:** flujo de salida 2 kg/s. Con \(c_p\) constante e igual para ambas alimentaciones, temperatura aproximada 50 °C.
 
-**Referencia ya documentada en SimProx:** caudal de salida 2 kg/s y temperatura calculada 50,021387 °C. **No es una corrida nueva de esta edición de la wiki.**
+**Referencia ya documentada en SimProX:** caudal de salida 2 kg/s y temperatura calculada 50,021387 °C. **No es una corrida nueva de esta edición de la wiki.**
 
 **Comprobación pendiente si se repite el ensayo:** registrar el motor, las entalpías en la misma base y los residuos numéricos, además de la identificación del paquete y la versión real.
 
@@ -77,4 +77,4 @@ Elegí entre los ejemplos **01, 05, 11, 12 o 13** de la biblioteca. Prepará un 
 
 La serie de la wiki es original y tiene finalidad educativa. No reemplaza manuales oficiales de DWSIM, análisis de seguridad de procesos, diseño mecánico, regulación industrial ni contrastación experimental.
 
-**Referencias:** [Documentación técnica de SimProx](https://github.com/lemeit/lemeit-sim/blob/main/docs/README.md) · [Evidencias y comprobaciones](https://github.com/lemeit/lemeit-sim/blob/main/CHECKS.md) · [DWSIM](https://dwsim.org/tutorials/).
+**Referencias:** [Documentación técnica de SimProX](https://github.com/lemeit/lemeit-sim/blob/main/docs/README.md) · [Evidencias y comprobaciones](https://github.com/lemeit/lemeit-sim/blob/main/CHECKS.md) · [DWSIM](https://dwsim.org/tutorials/).

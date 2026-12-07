@@ -1,6 +1,6 @@
 # Diagramas de proceso, corrientes y conexiones
 
-**Capítulo 8 · Fundamentos de SimProx.** [Capítulo anterior](reactores-estequiometria.md) · [Guía de trabajo](https://github.com/lemeit/lemeit-sim/blob/main/docs/workflow.md).
+**Capítulo 8 · Fundamentos de SimProX.** [Capítulo anterior](reactores-estequiometria.md) · [Guía de trabajo](https://github.com/lemeit/lemeit-sim/blob/main/docs/workflow.md).
 
 ## 1. Del proceso físico al diagrama
 
@@ -8,7 +8,7 @@ Un diagrama de proceso describe cómo se relacionan corrientes y equipos: las **
 
 Un diagrama no es correcto solo por verse ordenado: la dirección y el tipo de cada conexión deben representar un proceso físico y responder al contrato de puertos del editor.
 
-## 2. Reglas del editor SimProx
+## 2. Reglas del editor SimProX
 
 La conexión une una **salida** con una **entrada** compatible, alternando entre un equipo y una corriente; no se conectan directamente dos equipos ni dos corrientes. Un puerto no puede ocuparse más de una vez. El gateway valida nuevamente estas condiciones antes de invocar DWSIM.
 
@@ -43,7 +43,7 @@ La revisión del proyecto identifica conexiones incompletas y parámetros básic
 
 Una recirculación devuelve parte del material desde una etapa posterior a una anterior. En simuladores que la admiten, es común elegir una *corriente de corte* (*tear stream*), proporcionar valores iniciales e iterar hasta cumplir una tolerancia de convergencia.
 
-**SimProx incorpora un primer modo de recirculación material simple**, con validación física y cruzada aún pendientes para los ejemplos 17–19. Los lazos complejos, el cálculo nativo de Recycle y las recirculaciones con reacción requieren una validación diferente. No asumir convergencia por el simple hecho de que la conexión sea aceptada.
+**SimProX incorpora un primer modo de recirculación material simple**, con validación física y cruzada aún pendientes para los ejemplos 17–19. Los lazos complejos, el cálculo nativo de Recycle y las recirculaciones con reacción requieren una validación diferente. No asumir convergencia por el simple hecho de que la conexión sea aceptada.
 
 ## 6. Práctica
 
@@ -51,4 +51,4 @@ Dibujá y construí una alimentación de agua → divisor de dos productos. Comp
 
 Como segunda actividad, armá dos alimentaciones → mezclador → una salida. Antes de calcular, explicá por qué no se prescribe la composición de la salida como si fuera una alimentación nueva.
 
-**Referencias:** [manual de trabajo de SimProx](https://github.com/lemeit/lemeit-sim/blob/main/docs/workflow.md) · [DWSIM — Recycles and Convergence](https://dwsim.org/tutorials/en/fundamentals/03-recycles-and-convergence.html). Guía propia y adaptada a la versión documentada.
+**Referencias:** [manual de trabajo de SimProX](https://github.com/lemeit/lemeit-sim/blob/main/docs/workflow.md) · [DWSIM — Recycles and Convergence](https://dwsim.org/tutorials/en/fundamentals/03-recycles-and-convergence.html). Guía propia y adaptada a la versión documentada.

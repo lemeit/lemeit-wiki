@@ -19,9 +19,9 @@ Wiki madre de documentación técnica y bitácora de los proyectos de **lemeit.a
 | — | 🎓 Eureka AI | [tutor.lemeit.ar](https://tutor.lemeit.ar) | `lemeit/eureka` (privado) |
 | — | 👨‍🏫 Profe Lamaita | [profe.lemeit.ar](https://profe.lemeit.ar) | [aboutme](https://github.com/lemeit/aboutme) |
 | — | TeX | [tex.lemeit.ar](https://tex.lemeit.ar/) | [lemeit-tex](https://github.com/lemeit/lemeit-tex) (acceso restringido) |
-| — | SimProx · Simulación de procesos | [sim.lemeit.ar](https://sim.lemeit.ar/) | [lemeit-sim](https://github.com/lemeit/lemeit-sim) |
+| — | SimProX · Simulación de procesos | [sim.lemeit.ar](https://sim.lemeit.ar/) | [lemeit-sim](https://github.com/lemeit/lemeit-sim) |
 
-La sección [SimProx](https://wiki.lemeit.ar/sim/) documenta Online 0.53.7 y Desktop 0.53.7-alpha.1, con los flujos de guardado en nube, copia JSON, archivo .sim y biblioteca local. La documentación técnica se mantiene en `lemeit/lemeit-sim`.
+La sección [SimProX](https://wiki.lemeit.ar/sim/) documenta SimProX Online (versión actual en [sim.lemeit.ar](https://sim.lemeit.ar/)) y SimProX Desktop, con las vistas Simple y Avanzado, los modos de especificación de los equipos y los flujos de guardado en nube, copia JSON, archivo .sim y biblioteca local. La documentación técnica se mantiene en `lemeit/lemeit-sim`.
 
 Más proyectos se suman como secciones nuevas a medida que se documentan (ver "Cómo agregar un proyecto" más abajo).
 
@@ -115,7 +115,7 @@ La aplicación se mantiene en el repositorio independiente privado
 MkDocs y Cloudflare Pages. La documentación en inglés no implica que la aplicación,
 sus plantillas o la guía PDF ya estén traducidas.
 
-## Documentación de usuario de SimProx
+## Documentación de usuario de SimProX
 
 La guía del simulador usa «Motor principal» y «Motor alternativo» para los servicios.
 Los identificadores técnicos siguen siendo windows y debian respectivamente; no se

@@ -1,6 +1,6 @@
 # Equilibrio de fases y cálculos flash
 
-**Capítulo 4 · Fundamentos de SimProx.** Un cálculo *flash* determina qué fases pueden coexistir y qué composición tiene cada una en condiciones especificadas. El fenómeno no debe confundirse con el recipiente que separa físicamente las fases. [Capítulo anterior](modelos-termodinamicos.md) · [Ejemplos de SimProx](https://sim.lemeit.ar/ejemplos.html).
+**Capítulo 4 · Fundamentos de SimProX.** Un cálculo *flash* determina qué fases pueden coexistir y qué composición tiene cada una en condiciones especificadas. El fenómeno no debe confundirse con el recipiente que separa físicamente las fases. [Capítulo anterior](modelos-termodinamicos.md) · [Ejemplos de SimProX](https://sim.lemeit.ar/ejemplos.html).
 
 ## 1. ¿Qué es un equilibrio líquido–vapor?
 
@@ -12,7 +12,7 @@ La composición global satisface **zᵢ = (1 − β)xᵢ + βyᵢ**, con β igua
 
 ## 2. Modalidades flash en una alimentación
 
-En SimProx se admiten pares TP (temperatura y presión), PH (presión y entalpía), PS (presión y entropía), PV (presión y fracción molar de vapor) y TV (temperatura y fracción molar de vapor), según las restricciones del paquete. **PS con IAPWS-IF97 está bloqueado** en el portal por una discrepancia del motor comprobada previamente.
+En SimProX se admiten pares TP (temperatura y presión), PH (presión y entalpía), PS (presión y entropía), PV (presión y fracción molar de vapor) y TV (temperatura y fracción molar de vapor), según las restricciones del paquete. **PS con IAPWS-IF97 está bloqueado** en el portal por una discrepancia del motor comprobada previamente.
 
 Estos pares no son órdenes para fijar todas las propiedades al mismo tiempo. Con PH, la temperatura es un resultado. Con PV, la temperatura debe calcularse si existe una solución física admisible. En zonas de una sola fase o cercanas al punto crítico, la elección y estabilidad del cálculo merecen especial atención.
 
@@ -22,7 +22,7 @@ Para una alimentación F de mezcla no reactiva y productos vapor V y líquido L,
 
 El recipiente separa dos fases ya determinadas por la termodinámica de la alimentación y por las condiciones del equipo. Un separador adiabático simple no equivale a una columna de destilación: en general, una única etapa de equilibrio no alcanza altas purezas.
 
-## 4. Práctica con SimProx: ejemplo 11
+## 4. Práctica con SimProX: ejemplo 11
 
 Abrí el **Ejemplo 11 — Separador flash**, con agua–etanol y NRTL. Los resultados de referencia del caso son aproximadamente **0,638235345 kg/s de vapor** y **0,361757524 kg/s de líquido**. La pequeña diferencia respecto de 1 kg/s es un residuo numérico que debe interpretarse con la tolerancia documentada, no ocultarse. Consultá el [informe específico](https://github.com/lemeit/lemeit-sim/blob/main/docs/flash-0.10.0.md).
 

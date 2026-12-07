@@ -30,6 +30,9 @@ Los nuevos códigos de clases activas se pueden volver a copiar desde el panel, 
 ## Novedades de la interfaz
 
 - El selector **Apariencia** permite elegir Claro original, Oscuro original, Papel cálido o Petróleo.
+- El interruptor **Simple | Avanzado** cambia entre una vista mínima para el aula y el editor completo. En Avanzado, calentadores, enfriadores, válvulas, divisores, mezcladores, bombas, compresores, expansores, intercambiadores y reactores permiten elegir qué dato se especifica y qué calcula el motor. Ver [modos de especificación](manual-de-uso.md#modos-de-especificacion-de-los-equipos-vista-avanzado).
+- La portada [sim.lemeit.ar](https://sim.lemeit.ar/) reúne Online, las descargas de Desktop y la [historia gráfica de versiones](https://sim.lemeit.ar/historia.html). El simulador en línea está en [sim.lemeit.ar/online](https://sim.lemeit.ar/online).
+- Quien quiera ayudar al proyecto puede hacerlo con [un tecito](https://tecito.app/simprox).
 - Desktop abre con un monograma animado y un PFD de flujo abierto. El editor se abre automáticamente al completar el arranque.
 
 - Menús y barra por categorías (Archivo, Proyecto, Diagrama, Simulación y Vista), inserción por equipos y corrientes y paleta lateral.
@@ -83,7 +86,7 @@ Los once capítulos forman una **primera serie introductoria completa**, no un m
 
 ## Qué permite estudiar
 
-Corrientes de materia y energía; mezcladores, divisores, calentadores y enfriadores; separador flash vapor–líquido; bomba y válvula; intercambiador de dos corrientes; reactores de conversión y equilibrio dentro del alcance documentado. El selector termodinámico y la composición se configuran por proyecto.
+Corrientes de materia y energía; mezcladores, divisores, calentadores y enfriadores; separador flash vapor–líquido; bomba, compresor, expansor y válvula; intercambiador de dos corrientes; reactores de conversión y equilibrio dentro del alcance documentado. Los modos de especificación alternativos de estos equipos están en la vista Avanzado. El selector termodinámico y la composición se configuran por proyecto.
 
 La biblioteca contiene casos introductorios y otros de recirculación en desarrollo; algunos requieren validación numérica adicional. Además dispone de conversión de unidades, bases másica/molar, exportaciones CSV/Excel y herramientas de revisión. La guía integrada permite volver al mismo proyecto. Los diálogos se cierran por botón, Escape o clic fuera.
 

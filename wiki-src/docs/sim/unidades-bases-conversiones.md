@@ -1,10 +1,10 @@
 # Unidades, bases de composición y conversiones
 
-**Capítulo 9 · Fundamentos de SimProx.** [Capítulo anterior](diagramas-conexiones.md) · [Guía de unidades](https://github.com/lemeit/lemeit-sim/blob/main/docs/unidades-y-calculadora.md).
+**Capítulo 9 · Fundamentos de SimProX.** [Capítulo anterior](diagramas-conexiones.md) · [Guía de unidades](https://github.com/lemeit/lemeit-sim/blob/main/docs/unidades-y-calculadora.md).
 
 ## 1. Una magnitud, varias unidades
 
-Los resultados solo son interpretables si conservan su **dimensión física**. SimProx permite utilizar unidades de diferentes sistemas de ingeniería, pero la selección visual no debe confundirse con un cambio del proceso físico.
+Los resultados solo son interpretables si conservan su **dimensión física**. SimProX permite utilizar unidades de diferentes sistemas de ingeniería, pero la selección visual no debe confundirse con un cambio del proceso físico.
 
 | Magnitud | Ejemplos de unidades | Conversión |
 |---|---|---|
@@ -28,7 +28,7 @@ Tomemos una mezcla idealizada **solo para convertir composiciones**, con 1 mol d
 
 Por tanto, la fracción **másica de agua** es 18,015 / (18,015 + 46,069) ≈ **0,2811** y la de etanol ≈ **0,7189**. Una mezcla 50/50 **molar** no es una mezcla 50/50 **másica**. Este cálculo no requiere asumir equilibrio ideal; únicamente usa masas molares.
 
-En los cálculos reales de SimProx, las masas molares proceden del catálogo del motor.
+En los cálculos reales de SimProX, las masas molares proceden del catálogo del motor.
 
 ## 4. Composición y cierres
 
@@ -46,4 +46,4 @@ El cero de entalpía depende de la convención y del paquete de propiedades. Es 
 4. Una corriente de **2 kg/s** contiene 30 % másico de componente A. ¿Cuánto A transporta? **0,6 kg/s**.
 5. Explicá por qué no se debe usar directamente 0,50 mol/mol como 50 % másico de agua–etanol.
 
-**Referencia:** [DWSIM — Units and Numbers](https://dwsim.org/tutorials/en/fundamentals/05-units-and-numbers.html) y [guía de unidades de SimProx](https://github.com/lemeit/lemeit-sim/blob/main/docs/unidades-y-calculadora.md). Ejercicios propios.
+**Referencia:** [DWSIM — Units and Numbers](https://dwsim.org/tutorials/en/fundamentals/05-units-and-numbers.html) y [guía de unidades de SimProX](https://github.com/lemeit/lemeit-sim/blob/main/docs/unidades-y-calculadora.md). Ejercicios propios.

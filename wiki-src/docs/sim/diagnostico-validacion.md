@@ -1,6 +1,6 @@
 # Diagnóstico, validación y confiabilidad de resultados
 
-**Capítulo 10 · Fundamentos de SimProx.** [Capítulo anterior](unidades-bases-conversiones.md) · [Comprobaciones del proyecto](https://github.com/lemeit/lemeit-sim/blob/main/CHECKS.md).
+**Capítulo 10 · Fundamentos de SimProX.** [Capítulo anterior](unidades-bases-conversiones.md) · [Comprobaciones del proyecto](https://github.com/lemeit/lemeit-sim/blob/main/CHECKS.md).
 
 ## 1. Cuatro niveles diferentes
 
@@ -29,7 +29,7 @@ Usando cifras históricas del Ejemplo 11: entrada **1,000000000 kg/s**, vapor **
 
 Este ejemplo muestra por qué un valor no exactamente cero no prueba automáticamente un fallo: hay que analizar redondeo, método numérico y tolerancia elegida.
 
-## 4. Diagnóstico de SimProx
+## 4. Diagnóstico de SimProX
 
 **Herramientas → Diagnóstico del proyecto** permite revisar errores básicos de alimentación, especificaciones y conexiones. El gateway comprueba adicionalmente tipos de puertos, índices, duplicidades, componentes, límites de parámetros y restricciones sobre las recirculaciones admitidas.
 
@@ -37,7 +37,7 @@ Este ejemplo muestra por qué un valor no exactamente cero no prueba automática
 
 ## 5. Cómo documentar un ensayo reproducible
 
-Conservá como mínimo: fecha, versión de SimProx y DWSIM, motor Windows/Debian, componentes, paquete de propiedades, unidades, especificaciones de todas las alimentaciones, parámetros de cada equipo, proyecto JSON, resultados crudos, residuos/tolerancias y observaciones. Si comparás dos motores DWSIM, estás validando consistencia entre implementaciones, **no** independencia física del modelo.
+Conservá como mínimo: fecha, versión de SimProX y DWSIM, motor Windows/Debian, componentes, paquete de propiedades, unidades, especificaciones de todas las alimentaciones, parámetros de cada equipo, proyecto JSON, resultados crudos, residuos/tolerancias y observaciones. Si comparás dos motores DWSIM, estás validando consistencia entre implementaciones, **no** independencia física del modelo.
 
 ## 6. Actividad de auditoría
 
@@ -51,4 +51,4 @@ Tomá un caso ya documentado; anotá qué se conocía **antes** de calcular y qu
 - Considerar validación experimental la coincidencia entre dos rutas que usan el mismo DWSIM.
 - Cambiar varias variables a la vez y luego atribuir la diferencia a una sola causa.
 
-**Referencias:** [DWSIM — Common Mistakes](https://dwsim.org/tutorials/en/fundamentals/06-common-mistakes.html) · [CHECKS de SimProx](https://github.com/lemeit/lemeit-sim/blob/main/CHECKS.md). Guía original, sin ejecutar ensayos nuevos.
+**Referencias:** [DWSIM — Common Mistakes](https://dwsim.org/tutorials/en/fundamentals/06-common-mistakes.html) · [CHECKS de SimProX](https://github.com/lemeit/lemeit-sim/blob/main/CHECKS.md). Guía original, sin ejecutar ensayos nuevos.
