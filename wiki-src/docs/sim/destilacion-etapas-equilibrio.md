@@ -64,7 +64,7 @@ Cuando se especifican demasiadas variables independientes, la columna puede esta
 
 ## 5. Limitación del simulador
 
-**SimProx no dispone actualmente de un editor de columnas de destilación.** El Ejemplo 11 es un **flash de una etapa**, no una destilación por múltiples etapas. Para reproducir una columna usar DWSIM de escritorio y documentar versión, paquete de propiedades, etapas, presión y parámetros de convergencia.
+**SimProX no dispone actualmente de un editor de columnas de destilación.** El Ejemplo 11 es un **flash de una etapa**, no una destilación por múltiples etapas. Para reproducir una columna usar DWSIM de escritorio y documentar versión, paquete de propiedades, etapas, presión y parámetros de convergencia.
 
 ## 6. Actividad de diseño
 

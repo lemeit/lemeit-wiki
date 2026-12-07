@@ -98,7 +98,7 @@ nav:
       - Bitácora: red-ambiental/99-bitacora.md
   - Eureka AI:
       - Resumen: eureka-tutor/index.md
-  - SimProx:
+  - SimProX:
       - Resumen: sim/index.md
       - Manual de uso del simulador: sim/manual-de-uso.md
       - Fundamentos de simulación:

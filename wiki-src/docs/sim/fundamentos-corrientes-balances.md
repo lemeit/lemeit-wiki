@@ -1,8 +1,8 @@
 # Corrientes, estado termodinámico y balances
 
-Esta guía es una explicación original en español para aprender los fundamentos de la simulación de procesos y utilizarlos en **SimProx**, que se comunica con el motor **DWSIM**. No es una traducción oficial de la documentación de DWSIM ni representa todas las capacidades del programa de escritorio.
+Esta guía es una explicación original en español para aprender los fundamentos de la simulación de procesos y utilizarlos en **SimProX**, que se comunica con el motor **DWSIM**. No es una traducción oficial de la documentación de DWSIM ni representa todas las capacidades del programa de escritorio.
 
-**Para comenzar:** [abrir SimProx](https://sim.lemeit.ar/acceso.html) · [ejemplos del portal](https://sim.lemeit.ar/ejemplos.html) · [catálogo de equipos](https://sim.lemeit.ar/catalogo.html).
+**Para comenzar:** [abrir SimProX](https://sim.lemeit.ar/acceso.html) · [ejemplos del portal](https://sim.lemeit.ar/ejemplos.html) · [catálogo de equipos](https://sim.lemeit.ar/catalogo.html).
 
 ## 1. ¿Qué representa una corriente?
 
@@ -21,7 +21,7 @@ Una **corriente de energía** representa una transferencia energética cuando el
 
 En una simulación no se deben imponer arbitrariamente todas las propiedades: algunas se eligen como especificaciones y otras las obtiene el motor. Si un conjunto de datos no define un estado, el problema está subespecificado; si impone condiciones incompatibles, está sobreespecificado.
 
-En SimProx, para una alimentación habitual se indican temperatura, presión, caudal y composición, además del paquete de propiedades. Las salidas conectadas a los equipos pueden ser resultados del cálculo. Otros modos de especificación deben verificarse en el catálogo y en la interfaz de cada equipo, no suponerse disponibles por pertenecer al DWSIM de escritorio.
+En SimProX, para una alimentación habitual se indican temperatura, presión, caudal y composición, además del paquete de propiedades. Las salidas conectadas a los equipos pueden ser resultados del cálculo. Otros modos de especificación deben verificarse en el catálogo y en la interfaz de cada equipo, no suponerse disponibles por pertenecer al DWSIM de escritorio.
 
 ## 3. Balance de materia
 
@@ -49,7 +49,7 @@ Si no hay pérdidas de materia ni reacciones:
 
 **Caudal de salida = 1 kg/s + 1 kg/s = 2 kg/s**
 
-Este resultado se comprueba en el [Ejemplo 01 de SimProx](https://sim.lemeit.ar/ejemplos.html). No requiere conocer previamente la temperatura final.
+Este resultado se comprueba en el [Ejemplo 01 de SimProX](https://sim.lemeit.ar/ejemplos.html). No requiere conocer previamente la temperatura final.
 
 ## 4. Balance de energía
 
@@ -61,14 +61,14 @@ Aquí ***h*** representa la entalpía específica, expresada en unidades consist
 
 Para el caso de mezcla de agua del Ejemplo 01, el resultado de referencia previamente calculado con DWSIM 10.2.15 es **aproximadamente 50,021387 °C** y **2 kg/s**. La temperatura obtenida no debe reemplazarse por la media aritmética como regla general: la igualdad fundamental del caso es la de *entalpías transportadas*.
 
-En calentadores y enfriadores, el signo de la energía transferida debe leerse según la convención usada. En los ejemplos de SimProx, el calor positivo es **hacia el fluido**; por eso un enfriamiento tiene potencia térmica negativa.
+En calentadores y enfriadores, el signo de la energía transferida debe leerse según la convención usada. En los ejemplos de SimProX, el calor positivo es **hacia el fluido**; por eso un enfriamiento tiene potencia térmica negativa.
 
-## 5. Cómo realizar la práctica en SimProx
+## 5. Cómo realizar la práctica en SimProX
 
 1. Ingresar al portal con una sesión válida y abrir **Ejemplo 01 · Mezcla de agua**.
 2. Identificar ambas corrientes de entrada, el mezclador y la salida.
 3. Revisar unidades, presiones y composición de las alimentaciones.
-4. Seleccionar explícitamente el motor disponible (**Motor principal o Motor alternativo**); SimProx no cambia automáticamente de motor ante fallas.
+4. Seleccionar explícitamente el motor disponible (**Motor principal o Motor alternativo**); SimProX no cambia automáticamente de motor ante fallas.
 5. Calcular y comparar el caudal de salida con la suma de entradas.
 6. Comparar la temperatura calculada y los valores de entalpía que presenta el resultado; distinguir datos especificados de propiedades calculadas.
 7. Cambiar una temperatura de alimentación, volver a calcular y explicar qué se conserva.
@@ -78,10 +78,10 @@ En calentadores y enfriadores, el signo de la energía transferida debe leerse s
 ## 6. Alcance y fuentes
 
 - Los números de los ejemplos corresponden a **resultados de modelos**, no a mediciones experimentales. La coincidencia entre dos gateways que usan DWSIM no constituye validación experimental independiente.
-- SimProx es un editor web pedagógico y actualmente no implementa todos los equipos, especificaciones ni métodos disponibles en DWSIM.
+- SimProX es un editor web pedagógico y actualmente no implementa todos los equipos, especificaciones ni métodos disponibles en DWSIM.
 - **Referencia técnica principal:** [DWSIM Tutorials — Streams, State and Balances](https://dwsim.org/tutorials/en/fundamentals/01-streams-state-and-balances.html), consultada como fuente de conceptos. Esta página ofrece una redacción, organización y actividad didáctica propias.
-- **Referencia de práctica:** [SimProx — ejemplos y resultados](https://sim.lemeit.ar/ejemplos.html).
-- **Seguimiento de capacidades:** [roadmap de SimProx](https://github.com/lemeit/lemeit-sim/blob/main/docs/roadmap.md).
+- **Referencia de práctica:** [SimProX — ejemplos y resultados](https://sim.lemeit.ar/ejemplos.html).
+- **Seguimiento de capacidades:** [roadmap de SimProX](https://github.com/lemeit/lemeit-sim/blob/main/docs/roadmap.md).
 
 ### Próximos temas de la serie
 

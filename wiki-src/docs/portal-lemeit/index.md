@@ -85,8 +85,8 @@ Aire Escolar sigue en [app.lemeit.ar/aq/](https://app.lemeit.ar/aq/), meteorolog
 
 ## Recorrido de portada al desplazarse
 
-Actualizado el 12/11/2026. La portada utiliza «Ciencias · Educación · Ambiente» y un índice visual de cinco proyectos: Aire Escolar, Eureka, materiales de clase, TeX y SimProx. Los dibujos se distribuyen sobre un recorrido exterior, con el centro libre y nombres separados de las ilustraciones. En móvil se conservan los nombres y se ocultan las bajadas pequeñas.
+Actualizado el 12/11/2026. La portada utiliza «Ciencias · Educación · Ambiente» y un índice visual de cinco proyectos: Aire Escolar, Eureka, materiales de clase, TeX y SimProX. Los dibujos se distribuyen sobre un recorrido exterior, con el centro libre y nombres separados de las ilustraciones. En móvil se conservan los nombres y se ocultan las bajadas pequeñas.
 
-Cada símbolo lleva a su capítulo: `#aire-escolar`, `#eureka`, `#materiales`, `#tex` y `#sim`. Allí aparecen la ilustración ampliada, la descripción y el enlace de entrada. SimProx ofrece también ejemplos y documentación. Su croquis de equipos y corrientes se inspira en la referencia de DWSIM; no representa una simulación calculada.
+Cada símbolo lleva a su capítulo: `#aire-escolar`, `#eureka`, `#materiales`, `#tex` y `#sim`. Allí aparecen la ilustración ampliada, la descripción y el enlace de entrada. SimProX ofrece también ejemplos y documentación. Su croquis de equipos y corrientes se inspira en la referencia de DWSIM; no representa una simulación calculada.
 
 Las fuentes son `landing/index.html`, `landing/lemeit-scroll.js` y `landing/sim-croquis.svg` en `lemeit/eureka`. IntersectionObserver activa las apariciones. El desplazamiento es nativo y se respeta el movimiento reducido; sin JavaScript el contenido permanece legible. Mantener los IDs y actualizar dibujo, capítulo y lista de destinos al sumar proyectos.

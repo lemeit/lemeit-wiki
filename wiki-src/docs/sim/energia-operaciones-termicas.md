@@ -1,6 +1,6 @@
 # Balance de energía y operaciones térmicas
 
-**Capítulo 5 · Fundamentos de SimProx.** [Capítulo anterior](equilibrio-fases-flash.md) · [Ejemplos](https://sim.lemeit.ar/ejemplos.html).
+**Capítulo 5 · Fundamentos de SimProX.** [Capítulo anterior](equilibrio-fases-flash.md) · [Ejemplos](https://sim.lemeit.ar/ejemplos.html).
 
 ## 1. Primera ley en régimen estacionario
 
@@ -18,9 +18,9 @@ En el **Ejemplo 01**, 1 kg/s de agua a 20 °C y 1 kg/s a 80 °C producen 2 kg/s 
 
 ## 3. Calentador y enfriador
 
-Si el equipo no desarrolla trabajo de eje y los cambios cinéticos/potenciales son despreciables: **Q̇ = ṁ(hₛ − hₑ)**. En SimProx, el modo de calentador y enfriador expone como **especificación** la temperatura objetivo de salida; la potencia térmica es **resultado**.
+Si el equipo no desarrolla trabajo de eje y los cambios cinéticos/potenciales son despreciables: **Q̇ = ṁ(hₛ − hₑ)**. En SimProX, el modo de calentador y enfriador expone como **especificación** la temperatura objetivo de salida; la potencia térmica es **resultado**. En la vista **Avanzado** también se puede fijar el calor agregado o retirado (kW), el aumento o descenso de temperatura (K) o la fracción de vapor de salida; en esos modos la temperatura de salida pasa a ser resultado. La caída de presión es opcional y por defecto nula.
 
-| Caso en SimProx | Alimentación | Salida objetivo | Potencia registrada |
+| Caso en SimProX | Alimentación | Salida objetivo | Potencia registrada |
 |---|---|---|---|
 | Ejemplo 02: calentador | 1 kg/s de agua, 20 °C | 60 °C | **+167,209679 kW** |
 | Ejemplo 03: enfriador | 1 kg/s de agua, 80 °C | 30 °C | **−209,157884 kW** |
@@ -31,7 +31,7 @@ Estas cifras son referencias previamente calculadas, no valores medidos. Que un 
 
 Con pérdidas térmicas externas despreciables y sin mezcla, el calor cedido por la corriente caliente debe igualar aproximadamente el absorbido por la fría, en valor absoluto. **No se suman los caudales de ambos lados**, porque los fluidos no se mezclan.
 
-El **Ejemplo 13** especifica **40 kW transferidos del lado caliente al frío**. A 1 kg/s de agua por lado y 300 kPa, el motor obtiene aproximadamente **80 → 70,456556 °C** (caliente) y **20 → 29,565765 °C** (fría). La discrepancia térmica entre lados registrada fue de unos **0,00000033 kW**. SimProx no habilita en este modo cálculos de diseño por UA o área.
+El **Ejemplo 13** especifica **40 kW transferidos del lado caliente al frío**. A 1 kg/s de agua por lado y 300 kPa, el motor obtiene aproximadamente **80 → 70,456556 °C** (caliente) y **20 → 29,565765 °C** (fría). La discrepancia térmica entre lados registrada fue de unos **0,00000033 kW**. En la vista **Avanzado** el intercambiador admite además fijar la temperatura de salida del lado caliente o del frío, o el **área y el coeficiente global U** (con flujo a contracorriente o en paralelo), con caída de presión opcional en cada lado. Con área y U el calor deja de ser dato y pasa a ser resultado; el sentido del flujo solo cambia el resultado en ese modo.
 
 ### Distinguir transferencia interna del cierre energético
 
@@ -47,4 +47,4 @@ Una corriente de 2 kg/s de líquido con **cₚ constante = 4 kJ/(kg·K)** se cal
 
 Compará Q̇ calculado desde las entalpías de entrada/salida en los ejemplos 02 y 03. Revisá unidades, signos y condiciones antes de llamar «error» a una diferencia. En el intercambiador, verificá por separado los balances de masa y la ausencia de mezcla de composiciones.
 
-**Fuente:** [DWSIM — Tutorials](https://dwsim.org/tutorials/), secciones de calentadores, mezcladores e intercambiadores. Guía original, con resultados históricos documentados en [SimProx](https://github.com/lemeit/lemeit-sim/blob/main/README.md).
+**Fuente:** [DWSIM — Tutorials](https://dwsim.org/tutorials/), secciones de calentadores, mezcladores e intercambiadores. Guía original, con resultados históricos documentados en [SimProX](https://github.com/lemeit/lemeit-sim/blob/main/README.md).

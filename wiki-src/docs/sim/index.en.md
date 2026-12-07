@@ -10,6 +10,7 @@ SimProX is an educational process simulator with a Spanish-language web interfac
 - [Class access and administration](acceso.en.md).
 - [User guide](https://sim.lemeit.ar/ayuda.html), [example library](https://sim.lemeit.ar/ejemplos.html) and [catalogue](https://sim.lemeit.ar/catalogo.html). Portal resources require a valid session.
 - [Technical index](https://github.com/lemeit/lemeit-sim/blob/main/docs/README.md), [release history](https://github.com/lemeit/lemeit-sim/blob/main/docs/CHANGELOG.md) and [recorded checks](https://github.com/lemeit/lemeit-sim/blob/main/CHECKS.md).
+- [Home page and downloads](https://sim.lemeit.ar/), [version history](https://sim.lemeit.ar/historia.html) and [SimProX Online](https://sim.lemeit.ar/online).
 - [Teaching-site presentation](https://profe.lemeit.ar/en/projects/sim/).
 
 ## Desktop project files
@@ -32,7 +33,7 @@ New active class codes remain available to copy from the private list after relo
 
 ## Scope and workflow
 
-The editor supports material/energy streams, mixers, splitters, heaters/coolers, vapour–liquid flash separation, pumps, valves, a two-stream heat exchanger, and conversion/equilibrium reactors within documented limits. Components, composition and thermodynamic models are configured per project.
+The editor supports material/energy streams, mixers, splitters, heaters/coolers, vapour–liquid flash separation, pumps, compressors, expanders, valves, a two-stream heat exchanger, and conversion/equilibrium reactors within documented limits. A **Simple | Advanced** switch toggles between a minimal classroom view and the full editor; in Advanced, each of these units offers alternative specification modes (for example duty, temperature change, pressure ratio, power, Kv, or area and U for the exchanger), described in the Spanish [user guide](manual-de-uso.md#modos-de-especificacion-de-los-equipos-vista-avanzado). Components, composition and thermodynamic models are configured per project.
 
 The example library includes introductory problems and additional recycle cases undergoing validation. Tools cover units, mass/molar bases, CSV/Excel exports and process review. The integrated guide returns to the same project; dialogs close with a button, Escape or an outside click.
 
