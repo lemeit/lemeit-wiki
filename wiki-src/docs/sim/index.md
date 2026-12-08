@@ -57,7 +57,7 @@ Comenzamos una serie de guías propias en español basada en conceptos de ingeni
 | Capítulo | Tema | Práctica relacionada |
 |---|---|---|
 | [01](fundamentos-corrientes-balances.md) | Corrientes, estado y balances | Mezclador |
-| [02](grados-libertad-especificaciones.md) | Grados de libertad y especificaciones | Divisor y calentador |
+| [02](grados-libertad-especificaciones.md) | Grados de libertad y especificaciones | Divisor, calentador y bloque Ajuste |
 | [03](modelos-termodinamicos.md) | Selección termodinámica | Agua y agua–etanol |
 | [04](equilibrio-fases-flash.md) | Equilibrio de fases y flash | Ejemplo 11 |
 | [05](energia-operaciones-termicas.md) | Energía y operaciones térmicas | Ejemplos 01–03, 13 |

@@ -140,7 +140,28 @@ Con una alimentación de 1 kg/s a 20 °C y propiedades conocidas, tomemos como i
 
 En el Ejemplo 02, DWSIM obtiene aproximadamente **+167,209679 kW**. Si se especificara también ese valor como dato independiente, se impondría una restricción adicional que el modo actual del equipo no necesita.
 
-## 8. Qué valida realmente el diagnóstico de SimProX
+## 8. Despejar una variable de diseño: el bloque Ajuste
+
+A veces el dato que conocemos es el **resultado** (por ejemplo, una temperatura de mezcla) y lo que buscamos es la **entrada** que lo produce. El bloque **Ajuste** resuelve ese problema: modifica una variable (la *ajustada*) hasta que otra (la *controlada*) alcance un valor objetivo. Equivale a liberar un grado de libertad de las entradas y fijar uno de las salidas.
+
+**Dónde está:** solo en la vista **Avanzado**, en el grupo **Bloques lógicos** de la paleta. No tiene puertos: se arrastra al diagrama y se configura en el inspector.
+
+**Qué se elige:**
+
+| Campo | Qué es |
+|---|---|
+| Variable ajustada | Objeto y magnitud que el bloque puede variar (depende de cómo esté especificado el objeto: un calentador por temperatura de salida ofrece esa temperatura; por potencia, la potencia). |
+| Variable controlada | Magnitud de una corriente (temperatura, presión, caudal, fracción de vapor, fracción másica de un compuesto) o energía de un equipo. |
+| Objetivo, mínimo y máximo | Valor buscado y límites en los que puede moverse la variable ajustada. |
+| Tolerancia e iteraciones | Criterio de parada (3 a 30 iteraciones). |
+
+**Ejemplo resuelto (Mezclador, agua).** Una corriente fría a 20 °C y 1 kg/s se mezcla con una caliente a 90 °C. ¿Qué caudal de agua caliente da una mezcla a 40 °C? Con el Ajuste sobre el caudal de la corriente caliente y objetivo 40 °C en la salida, SimProX converge en 8 iteraciones a **0,399 kg/s**. Verificación a mano con balance de energía y calor específico constante: m·(90 − 40) = 1·(40 − 20) ⇒ m = 0,40 kg/s.
+
+**Cómo funciona:** SimProX recalcula todo el proceso en cada iteración con el método de la secante y muestra una tabla con el valor probado, el valor obtenido y el error. Si el objetivo no se alcanza dentro de los límites, lo informa en lugar de devolver un resultado engañoso.
+
+**Límites:** hasta 4 bloques Ajuste por proceso, independientes entre sí, y un tiempo máximo de cálculo de 45 s. Un Ajuste **no reemplaza** el análisis de grados de libertad: si el problema está mal planteado, el bloque no converge.
+
+## 9. Qué valida realmente el diagnóstico de SimProX
 
 La comprobación previa del editor **no calcula automáticamente GL**. Detecta condiciones de alimentación inválidas, parámetros faltantes o fuera de rango y conexiones materiales incompletas. El gateway `server.py` sigue siendo la autoridad: además de los valores numéricos, rechaza puertos ocupados dos veces, conexiones entre objetos incompatibles, índices incorrectos, ciclos de recirculación y otras estructuras no admitidas.
 
@@ -154,7 +175,7 @@ La comprobación previa del editor **no calcula automáticamente GL**. Detecta c
 
 **Criterio de uso:** un diagnóstico sin advertencias significa solamente que **no se detectaron errores básicos**. No demuestra GL = 0, factibilidad física ni convergencia. Si el motor rechaza el proceso, conservar el mensaje original es parte del análisis.
 
-## 9. Lecturas y alcance
+## 10. Lecturas y alcance
 
 - [DWSIM — Degrees of Freedom](https://dwsim.org/tutorials/en/fundamentals/02-degrees-of-freedom.html), tutorial oficial (en inglés), utilizado como referencia conceptual.
 - [DWSIM — Streams](https://dwsim.org/help/main/23-streams.html), guía oficial de modos flash, composición y corrientes.
