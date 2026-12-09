@@ -77,11 +77,15 @@ Por defecto, cada equipo se especifica como siempre: temperatura de salida en ca
 | Intercambiador | Calor intercambiado, temperatura de salida caliente o fría, o área y coeficiente global U; sentido del flujo; caída de presión por lado | El sentido del flujo solo cambia el resultado al especificar área y U |
 | Reactores de conversión y de equilibrio | Temperatura de salida (por defecto), isotérmico o adiabático; caída de presión | El modo adiabático solo se ofrece en el reactor de conversión |
 | Reactores CSTR y PFR cinéticos (0.64) | Reacción de ley de potencias: estequiometría, órdenes, A, Ea; volumen (CSTR) o longitud, diámetro y tubos (PFR); modo térmico | Calcula conversión, tiempo de residencia y calor. Ver [Cinética y dimensionamiento](cinetica-dimensionamiento-reactores.md). |
-| Columnas shortcut y rigurosa (0.63) | Shortcut: componentes clave, recuperaciones, reflujo y presiones. Rigurosa: etapas, etapa de alimentación, especificación de condensador y reboiler y presiones | Salidas: destilado y fondo. Ver [Destilación](destilacion-etapas-equilibrio.md). |
+| Columnas shortcut y rigurosa (0.63) | Shortcut: componentes clave, recuperaciones, reflujo y presiones. Rigurosa: etapas, etapa de alimentación, especificación de condensador y reboiler y presiones | Salidas: destilado y fondo. La rigurosa con condensador parcial agrega vapor de cabeza. Ver [Destilación](destilacion-etapas-equilibrio.md). |
 
-Los modos son campos opcionales: los proyectos guardados y la vista Simple no cambian. Se comprobaron con el motor DWSIM real y los resultados se leen en **Balances y corrientes**. Si el modo elegido es incompatible con las condiciones (por ejemplo, una presión de salida menor que la de entrada en una bomba), el diagnóstico lo indica antes de calcular. Siguen fuera de alcance el separador flash con temperatura o presión especificadas, las columnas con extracciones laterales o condensador parcial en la rigurosa, y los reactores con reacciones reversibles o múltiples.
+Los modos son campos opcionales: los proyectos guardados y la vista Simple no cambian. Se comprobaron con el motor DWSIM real y los resultados se leen en **Balances y corrientes**. Si el modo elegido es incompatible con las condiciones (por ejemplo, una presión de salida menor que la de entrada en una bomba), el diagnóstico lo indica antes de calcular. Siguen fuera de alcance el separador flash con temperatura o presión especificadas, las columnas con extracciones laterales, y los reactores con reacciones reversibles o múltiples.
 
 Un dibujo coherente es condición necesaria, pero no suficiente, para obtener un cálculo físicamente válido. Consultá [Diagramas y conexiones](diagramas-conexiones.md) y [Grados de libertad](grados-libertad-especificaciones.md).
+
+### Resultados junto al equipo
+
+Después de un cálculo válido, el diagrama muestra en globos con línea guía **Qc** (carga del condensador) y **Qr** (carga del reboiler) para las columnas, y **X** (conversión, en porcentaje) para los reactores cinéticos. Los valores completos se consultan en **Balances y corrientes**. En la columna rigurosa con condensador parcial, conectá la corriente de vapor a la salida 3, en la cabeza de la columna.
 
 ## 4. Organizar el espacio de trabajo
 
@@ -166,6 +170,6 @@ La comprobación con DWSIM en Windows y Debian registró 121 muestras en 600 s, 
 
 ## 12. Alcance y fuentes
 
-El cálculo general del PFD es estacionario; la dinámica del tanque es un módulo específico experimental, no un integrador de cualquier diagrama. El gateway incluye un primer soporte de recirculación simple; los Ejemplos 17–19 requieren todavía validación cruzada y pruebas de convergencia antes de considerarse consolidados. Las columnas de destilación, los PFR/CSTR cinéticos y otros equipos avanzados de DWSIM **no deben presentarse como implementados en este editor**.
+El cálculo general del PFD es estacionario; la dinámica del tanque es un módulo específico experimental, no un integrador de cualquier diagrama. El gateway incluye un primer soporte de recirculación simple; los Ejemplos 17–19 requieren todavía validación cruzada y pruebas de convergencia antes de considerarse consolidados. Los Ejemplos 21 y 22 usan las columnas shortcut y rigurosa. El Ejemplo 23 usa un reactor CSTR cinético y permite estudiar la conversión. El catálogo de SimProX cubre un conjunto de las operaciones de DWSIM.
 
 **Documentación fuente:** [Repositorio SimProX](https://github.com/lemeit/lemeit-sim) · [DWSIM: tutoriales oficiales](https://dwsim.org/tutorials/en/index.html). Esta guía es documentación propia de SimProX, no una traducción oficial de DWSIM.
