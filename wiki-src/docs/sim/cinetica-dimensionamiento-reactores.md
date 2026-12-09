@@ -1,6 +1,6 @@
 # Cinética química y dimensionamiento de reactores
 
-**Nivel intermedio · Capítulo 14.** Los reactores de conversión y equilibrio disponibles en SimProX sirven para explorar la estequiometría y el estado de salida, pero **no son modelos generales de cinética ni calculan por sí mismos el tamaño de un CSTR o PFR**.
+**Nivel intermedio · Capítulo 14.** Los reactores de conversión y equilibrio disponibles en SimProX sirven para explorar la estequiometría y el estado de salida, pero **no son modelos de cinética ni calculan por sí mismos el tamaño de un CSTR o PFR**. Para calcular la conversión a partir de la velocidad de reacción, SimProX incluye desde la versión 0.64 los reactores **CSTR y PFR cinéticos** (sección 5 bis).
 
 [Reactores y estequiometría](reactores-estequiometria.md)
 
