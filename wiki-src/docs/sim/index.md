@@ -57,7 +57,7 @@ Comenzamos una serie de guías propias en español basada en conceptos de ingeni
 | Capítulo | Tema | Práctica relacionada |
 |---|---|---|
 | [01](fundamentos-corrientes-balances.md) | Corrientes, estado y balances | Mezclador |
-| [02](grados-libertad-especificaciones.md) | Grados de libertad y especificaciones | Divisor, calentador y bloque Ajuste |
+| [02](grados-libertad-especificaciones.md) | Grados de libertad y especificaciones | Divisor, calentador, bloques Ajuste y Especificación |
 | [03](modelos-termodinamicos.md) | Selección termodinámica | Agua y agua–etanol |
 | [04](equilibrio-fases-flash.md) | Equilibrio de fases y flash | Ejemplo 11 |
 | [05](energia-operaciones-termicas.md) | Energía y operaciones térmicas | Ejemplos 01–03, 13 |
@@ -75,8 +75,8 @@ La serie continúa con cinco capítulos **conceptuales y didácticos**. Varios t
 | Capítulo | Contenido | Modalidad |
 |---|---|---|
 | [12](recirculaciones-convergencia.md) | Recirculaciones, corriente de corte y convergencia | Balance, iteración y ensayos de recirculación; validación física de los lazos aún en curso |
-| [13](destilacion-etapas-equilibrio.md) | Destilación y balances de columna | Balance binario resuelto; columna fuera de SimProX |
-| [14](cinetica-dimensionamiento-reactores.md) | Cinética, CSTR y PFR | Dimensionamiento analítico; fuera de SimProX |
+| [13](destilacion-etapas-equilibrio.md) | Destilación y balances de columna | Balance binario resuelto; columnas shortcut y rigurosa (ejemplos 21 y 22) |
+| [14](cinetica-dimensionamiento-reactores.md) | Cinética, CSTR y PFR | Dimensionamiento analítico; CSTR y PFR cinéticos (ejemplo 23) |
 | [15](sensibilidad-escenarios.md) | Derivadas, escenarios y comparación de modelos | Variaciones manuales de ejemplos disponibles |
 | [16](reproducibilidad-informes.md) | Trazabilidad, evidencia y rúbrica de informes | Aplicable a los ejemplos disponibles |
 

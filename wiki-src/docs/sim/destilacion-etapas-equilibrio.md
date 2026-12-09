@@ -62,9 +62,48 @@ Por tanto **D = 37,5 kmol/h** y **B = 62,5 kmol/h**. La comprobación del compon
 
 Cuando se especifican demasiadas variables independientes, la columna puede estar sobreespecificada; cuando faltan, el sistema queda indeterminado.
 
-## 5. Limitación del simulador
+## 5. Columnas en SimProX (desde la versión 0.63)
 
-**SimProX no dispone actualmente de un editor de columnas de destilación.** El Ejemplo 11 es un **flash de una etapa**, no una destilación por múltiples etapas. Para reproducir una columna usar DWSIM de escritorio y documentar versión, paquete de propiedades, etapas, presión y parámetros de convergencia.
+El Ejemplo 11 es un **flash de una etapa**, no una destilación por múltiples etapas. Para columnas, SimProX ofrece dos equipos en el grupo **Separación y almacenamiento** de la paleta: la columna **shortcut** y la columna **rigurosa**. Ambos reciben una alimentación y entregan **destilado** (salida 1) y **fondo** (salida 2). Las corrientes de energía del condensador y del reboiler las crea el simulador por dentro.
+
+| | Columna shortcut (Fenske–Underwood–Gilliland) | Columna rigurosa (etapa por etapa) |
+|---|---|---|
+| Para qué sirve | **Dimensionar**: cuántas etapas y qué reflujo mínimo hacen falta | **Verificar** una columna dada: qué pureza y qué perfiles resultan |
+| Datos | Componentes clave ligero y pesado, fracción del ligero en el fondo, fracción del pesado en el destilado, relación de reflujo, presiones, condensador total o parcial | Número de etapas (4 a 100), etapa de alimentación, especificación del condensador (reflujo o caudal de destilado), del reboiler (caudal de fondo o carga térmica) y presiones |
+| Resultados | Reflujo mínimo, etapas mínimas y reales, etapa óptima de alimentación, cargas del condensador y del reboiler | Cargas, temperaturas de cabeza y fondo, **perfil de temperatura por etapa** y composiciones de ambas salidas |
+| Costo de cálculo | Muy bajo | Mayor, pero sigue siendo de segundos |
+
+**Cómo se hace.** El conector del motor no expone estas opciones, así que SimProX arma la columna, exporta el proceso, completa en el archivo los datos de la columna y lo vuelve a cargar en DWSIM. Para quien usa el simulador no hay pasos extra, pero el cálculo requiere un gateway actualizado.
+
+### Ejemplo 21 · Columna shortcut benceno–tolueno
+
+Alimentación de 1 kg/s con 50 % molar de benceno y 50 % de tolueno, a 80 °C y 101,325 kPa; Peng-Robinson. Se pide que el fondo conserve solo 1 % del benceno (clave ligera) y el destilado solo 1 % del tolueno (clave pesada), con relación de reflujo 2 y condensador total a 101,325 kPa.
+
+| Resultado | Valor |
+|---|---|
+| Destilado | 0,45963 kg/s a 79,87 °C |
+| Fondo | 0,54037 kg/s a 110,20 °C |
+| Reflujo mínimo | 1,1526 (el reflujo 2 es mayor, como exige el método) |
+| Etapas mínimas / reales | 9,51 / 16,05 |
+| Etapa óptima de alimentación | 8,02 |
+| Condensador / reboiler | 535,25 kW / 565,48 kW |
+
+**Contraste a mano.** Con la ecuación de Fenske y las presiones de vapor de Antoine para una volatilidad relativa media se obtienen unas 10,15 etapas mínimas, un 6 % por encima de las 9,51 del motor, diferencia razonable porque el motor usa volatilidades del modelo Peng-Robinson. Si se **intercambian** las claves ligera y pesada, el motor devuelve valores negativos sin sentido físico y SimProX lo rechaza con un mensaje; un reflujo menor que el mínimo también se informa.
+
+### Ejemplo 22 · Columna rigurosa benceno–tolueno
+
+Misma alimentación. Columna de 20 etapas (condensador y reboiler incluidos), alimentación en la etapa 10, condensador total, reflujo 2 y caudal de fondo de 5,8737 mol/s, con 101,325 kPa en ambos extremos.
+
+| Resultado | Valor |
+|---|---|
+| Destilado | 0,45966 kg/s a 79,87 °C, 98,96 % de benceno |
+| Fondo | 0,54034 kg/s a 110,19 °C, 98,96 % de tolueno |
+| Condensador / reboiler | 535,30 kW / 565,52 kW |
+| Balance de energía | 565,52 − 535,30 = 30,22 kW, igual al calor neto que gana el fluido |
+
+La pureza del diseño shortcut era 99 %, y la columna rigurosa de 20 etapas llega a 98,96 %: el método corto y el cálculo etapa por etapa son coherentes. Variando el número de etapas con la alimentación en el centro, la pureza del destilado resulta 97,54 % con 16 etapas, 98,38 % con 18, 98,96 % con 20 y 99,34 % con 22.
+
+**Límites.** Una alimentación y dos productos; condensador total en la rigurosa; sin extracciones laterales ni rehervidores intermedios. No se pueden fijar a la vez el caudal de destilado y el de fondo (la columna quedaría sobreespecificada) y SimProX lo rechaza. Si la columna no converge, lo informa y conviene revisar las etapas, el reflujo y el caudal de fondo. Los resultados son de modelo, no mediciones.
 
 ## 6. Actividad de diseño
 

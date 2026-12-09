@@ -68,6 +68,6 @@ La calificación no debe basarse únicamente en que el motor termine el cálculo
 
 ## 7. Próximos temas de nivel intermedio
 
-Cuando SimProX incorpore y valide los módulos correspondientes, la serie podrá crecer con reciclados y convergencia iterativa, columnas de separación, cinética y dimensionamiento de reactores. **Hoy son contenidos conceptuales o planificados, no operaciones disponibles en el editor.**
+Cuando SimProX incorpore y valide los módulos correspondientes, la serie podrá crecer con reciclados y convergencia iterativa más robustos. Desde las versiones 0.63 y 0.64 ya están disponibles las columnas shortcut y rigurosa (ejemplos 21 y 22) y los reactores CSTR y PFR cinéticos (ejemplo 23); el dimensionamiento por balance inverso y los controladores siguen **planificados**.
 
 **Fuentes:** [DWSIM Tutorials](https://dwsim.org/tutorials/) · [roadmap de SimProX](https://github.com/lemeit/lemeit-sim/blob/main/docs/roadmap.md). Actividades y secuencia redactadas específicamente para esta wiki.
