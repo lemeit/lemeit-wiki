@@ -4,7 +4,7 @@ Funciones documentadas hasta SimProX 0.56.11 (revisión del 04/12/2026).
 
 ## Ingreso
 
-Abrir [el ingreso](https://sim.lemeit.ar/acceso.html) e ingresar **usuario y clave**. Hay un solo formulario: el servidor determina el rol según la credencial. No se necesita correo.
+Abrir [el ingreso](https://sim.lemeit.ar/online) e ingresar **usuario y clave**. Hay un solo formulario: el servidor determina el rol según la credencial. No se necesita correo.
 
 - **Alumnado:** puede tener una cuenta individual (usuario y clave que entrega el docente o la administración) o entrar con el **usuario y el código del curso** y luego identificarse con un alias y una clave personal para guardar proyectos en la nube.
 - **Docentes:** cuenta individual. Ven **Mis clases** en el pie del editor.

@@ -6,7 +6,7 @@ SimProX is an educational process simulator with a Spanish-language web interfac
 
 ## Links and documentation
 
-- [Sign in](https://sim.lemeit.ar/acceso.html).
+- [Sign in](https://sim.lemeit.ar/online).
 - [Class access and administration](acceso.en.md).
 - [User guide](https://sim.lemeit.ar/ayuda.html), [example library](https://sim.lemeit.ar/ejemplos.html) and [catalogue](https://sim.lemeit.ar/catalogo.html). Portal resources require a valid session.
 - [Technical index](https://github.com/lemeit/lemeit-sim/blob/main/docs/README.md), [release history](https://github.com/lemeit/lemeit-sim/blob/main/docs/CHANGELOG.md) and [recorded checks](https://github.com/lemeit/lemeit-sim/blob/main/CHECKS.md).
@@ -25,7 +25,7 @@ Desktop opens its built-in help with **F1**. In Online, **Ayuda → Manual de us
 
 ## Class access
 
-Students use a temporary 12-character class code, without email or individual accounts. The footer shows the class, remaining access time and sign-out. Administrators use a separate password and a private panel to create, inspect and deactivate class access; they do not see a countdown.
+Sign in at [sim.lemeit.ar/online](https://sim.lemeit.ar/online) with a **username and password** (*usuario* and *clave*) on a single form: the server determines the role. Students use an individual account or the course username and code; no email is needed. The footer shows the class, validity and sign-out. Administrators have a private panel to create, inspect and deactivate access. See [Access and classes](acceso.en.md).
 
 New active class codes remain available to copy from the private list after reloading. Codes created before 0.17.0 still work, but cannot be recovered if they were not retained. The server validates access and roles; selecting an option on the sign-in form does not grant administrator privileges.
 

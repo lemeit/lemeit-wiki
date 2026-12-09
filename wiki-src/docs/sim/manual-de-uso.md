@@ -6,7 +6,7 @@ SimProX es un editor web para preparar diagramas estacionarios y estudiar la din
 
 ## 1. Entrar al portal
 
-Accedé a [sim.lemeit.ar](https://sim.lemeit.ar/). Los alumnos ingresan con un código vigente de clase de 12 caracteres, sin registrar una cuenta de correo personal. En el pie del editor se informa la clase, la vigencia de la sesión y la opción **Salir**. Guardá el trabajo antes de salir: una sesión puede vencer o ser desactivada.
+Accedé a [sim.lemeit.ar/online](https://sim.lemeit.ar/online): ahí se ingresa con la cuenta y está el simulador. La portada [sim.lemeit.ar](https://sim.lemeit.ar/) solo reúne la presentación, las descargas y los documentos. Se ingresa con **usuario y clave** (el alumnado, con la cuenta individual o con el usuario y el código del curso), sin registrar una cuenta de correo personal. En el pie del editor se informa la clase, la vigencia de la sesión y la opción **Salir**. Guardá el trabajo antes de salir: una sesión puede vencer o ser desactivada.
 
 La administración de clases exige credenciales y permisos específicos: consultar [Acceso y clases](acceso.md). Las operaciones de administración no están disponibles para alumnos.
 

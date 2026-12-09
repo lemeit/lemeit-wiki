@@ -4,7 +4,7 @@ Covers features through SimProX 0.56.11 (reviewed on 4 December 2026). Menu and 
 
 ## Signing in
 
-Open [sign-in](https://sim.lemeit.ar/acceso.html) and enter a **username and password** (*usuario* and *clave*). There is a single form: the server determines the role from the credential. No email is needed.
+Open [sign-in](https://sim.lemeit.ar/online) and enter a **username and password** (*usuario* and *clave*). There is a single form: the server determines the role from the credential. No email is needed.
 
 - **Students** either have an individual account (username and password given by the teacher or the administration) or sign in with the **course username and code** and then identify themselves with an alias and a personal password to save projects in the cloud.
 - **Teachers** have an individual account and see **Mis clases** in the editor footer.
