@@ -90,7 +90,7 @@ Corrientes de materia y energía; mezcladores, divisores, calentadores y enfriad
 
 La biblioteca contiene casos introductorios y otros de recirculación en desarrollo; algunos requieren validación numérica adicional. Además dispone de conversión de unidades, bases másica/molar, exportaciones CSV/Excel y herramientas de revisión. La guía integrada permite volver al mismo proyecto. Los diálogos se cierran por botón, Escape o clic fuera.
 
-El cálculo general es estacionario, con un módulo de dinámica de tanque específico en desarrollo. El gateway admite un primer modo de recirculación simple, con validación cruzada y convergencia aún pendientes para los ejercicios 17–19; no representa todos los métodos de DWSIM. CSTR/PFR cinéticos, columnas y otras operaciones del motor requieren adaptación y validación. Los resultados de los ejemplos son modelos calculados, no mediciones experimentales ni validación física independiente.
+El cálculo general es estacionario, con un módulo de dinámica de tanque específico en desarrollo. El gateway admite un primer modo de recirculación simple, con validación cruzada y convergencia aún pendientes para los ejercicios 17–19; no representa todos los métodos de DWSIM. Los Ejemplos 21 y 22 usan las columnas shortcut y rigurosa. El Ejemplo 23 compara reactores cinéticos CSTR y PFR. El diagrama muestra las cargas Qc y Qr de las columnas y la conversión X de los reactores en globos con línea guía. Los resultados de los ejemplos son modelos calculados, no mediciones experimentales ni validación física independiente.
 
 ## Recorrido de trabajo
 
