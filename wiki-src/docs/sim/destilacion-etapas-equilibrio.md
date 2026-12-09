@@ -64,7 +64,7 @@ Cuando se especifican demasiadas variables independientes, la columna puede esta
 
 ## 5. Columnas en SimProX (desde la versión 0.63)
 
-El Ejemplo 11 es un **flash de una etapa**, no una destilación por múltiples etapas. Para columnas, SimProX ofrece dos equipos en el grupo **Separación y almacenamiento** de la paleta: la columna **shortcut** y la columna **rigurosa**. Ambos reciben una alimentación y entregan **destilado** (salida 1) y **fondo** (salida 2). Las corrientes de energía del condensador y del reboiler las crea el simulador por dentro.
+El Ejemplo 11 es un **flash de una etapa**, no una destilación por múltiples etapas. Para columnas, SimProX ofrece dos equipos en el grupo **Separación y almacenamiento** de la paleta: la columna **shortcut** y la columna **rigurosa**. Ambos reciben una alimentación y entregan **destilado** (salida 1) y **fondo** (salida 2). En la rigurosa, el condensador parcial agrega una **salida 3 de vapor de cabeza**. El puerto se dibuja sobre el tubo superior. Las corrientes de energía del condensador y del reboiler las crea el simulador por dentro.
 
 | | Columna shortcut (Fenske–Underwood–Gilliland) | Columna rigurosa (etapa por etapa) |
 |---|---|---|
@@ -103,7 +103,7 @@ Misma alimentación. Columna de 20 etapas (condensador y reboiler incluidos), al
 
 La pureza del diseño shortcut era 99 %, y la columna rigurosa de 20 etapas llega a 98,96 %: el método corto y el cálculo etapa por etapa son coherentes. Variando el número de etapas con la alimentación en el centro, la pureza del destilado resulta 97,54 % con 16 etapas, 98,38 % con 18, 98,96 % con 20 y 99,34 % con 22.
 
-**Límites.** Una alimentación y dos productos; condensador total en la rigurosa; sin extracciones laterales ni rehervidores intermedios. No se pueden fijar a la vez el caudal de destilado y el de fondo (la columna quedaría sobreespecificada) y SimProX lo rechaza. Si la columna no converge, lo informa y conviene revisar las etapas, el reflujo y el caudal de fondo. Los resultados son de modelo, no mediciones.
+**Alcance.** El Ejemplo 22 usa condensador total y dos productos. Desde Online 0.65.0, la columna rigurosa admite condensador parcial con caudal de vapor especificado, eficiencia de etapa de Murphree y subenfriamiento con condensador total. Las extracciones laterales y los rehervidores intermedios quedan fuera de este modelo. No se pueden fijar a la vez el caudal de destilado y el de fondo (la columna quedaría sobreespecificada) y SimProX lo rechaza. Si la columna no converge, lo informa y conviene revisar las etapas, el reflujo y el caudal de fondo. Los resultados son de modelo, no mediciones.
 
 ## 6. Actividad de diseño
 
