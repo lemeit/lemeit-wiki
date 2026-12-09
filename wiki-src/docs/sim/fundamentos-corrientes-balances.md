@@ -2,7 +2,7 @@
 
 Esta guía es una explicación original en español para aprender los fundamentos de la simulación de procesos y utilizarlos en **SimProX**, que se comunica con el motor **DWSIM**. No es una traducción oficial de la documentación de DWSIM ni representa todas las capacidades del programa de escritorio.
 
-**Para comenzar:** [abrir SimProX](https://sim.lemeit.ar/acceso.html) · [ejemplos del portal](https://sim.lemeit.ar/ejemplos.html) · [catálogo de equipos](https://sim.lemeit.ar/catalogo.html).
+**Para comenzar:** [abrir SimProX](https://sim.lemeit.ar/online) · [ejemplos del portal](https://sim.lemeit.ar/ejemplos.html) · [catálogo de equipos](https://sim.lemeit.ar/catalogo.html).
 
 ## 1. ¿Qué representa una corriente?
 

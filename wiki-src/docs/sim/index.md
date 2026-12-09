@@ -13,7 +13,7 @@ El paquete Debian y el comando se llaman `simprox`. El repositorio se llama `lem
 
 ## Accesos y documentación
 
-- [Ingresar al simulador](https://sim.lemeit.ar/acceso.html).
+- [Ingresar al simulador](https://sim.lemeit.ar/online).
 - [Acceso por clase y administración](acceso.md).
 - [Manual de uso de SimProX](manual-de-uso.md) (esta wiki), [20 ejemplos del portal](https://sim.lemeit.ar/ejemplos.html) y [catálogo de equipos](https://sim.lemeit.ar/catalogo.html). Las páginas del portal requieren una sesión válida.
 - [Índice técnico](https://github.com/lemeit/lemeit-sim/blob/main/docs/README.md), [historial](https://github.com/lemeit/lemeit-sim/blob/main/docs/CHANGELOG.md) y [comprobaciones](https://github.com/lemeit/lemeit-sim/blob/main/CHECKS.md).
@@ -21,7 +21,7 @@ El paquete Debian y el comando se llaman `simprox`. El repositorio se llama `lem
 
 ## Ingreso y clases
 
-El alumno ingresa con un código temporal de 12 caracteres, sin correo ni cuenta individual. El pie muestra su clase, acceso restante y salida. El administrador usa una contraseña independiente y un panel privado para crear, consultar y desactivar accesos; no muestra contador.
+Se ingresa en [sim.lemeit.ar/online](https://sim.lemeit.ar/online) con **usuario y clave**, en un único formulario: el servidor determina el rol. El alumnado usa su cuenta individual o el usuario y el código del curso; no hace falta correo. El pie muestra la clase, la vigencia y la opción Salir. La administración dispone de un panel privado para crear, consultar y desactivar accesos. Detalles en [Acceso y clases](acceso.md).
 
 Los nuevos códigos de clases activas se pueden volver a copiar desde el panel, incluso después de recargar. Los anteriores a 0.17.0 siguen funcionando, pero no pueden recuperarse si no se conservaron. El acceso y los permisos se validan en servidor: cambiar una opción del formulario no concede rol administrativo.
 
