@@ -34,6 +34,6 @@ Para ambos casos, identificá qué especies se generan y cuáles se consumen, ve
 
 ## 6. Lo que SimProX todavía no implementa
 
-No hay CSTR/PFR cinéticos generales ni redes arbitrarias de múltiples reacciones en el editor. No debe presentarse una salida de equilibrio como cálculo de velocidad de reacción, dimensionamiento o tiempo de residencia.
+Los CSTR y PFR cinéticos (desde 0.64) admiten una sola reacción irreversible de ley de potencias, descrita en [Cinética y dimensionamiento](cinetica-dimensionamiento-reactores.md); no hay redes arbitrarias de múltiples reacciones en el editor. No debe presentarse una salida de equilibrio como cálculo de velocidad de reacción, dimensionamiento o tiempo de residencia.
 
 **Referencia:** [catálogo y alcance de reactores](https://github.com/lemeit/lemeit-sim/blob/main/docs/roadmap.md). Esta guía es original y utiliza cifras históricas verificadas dentro del alcance documentado.

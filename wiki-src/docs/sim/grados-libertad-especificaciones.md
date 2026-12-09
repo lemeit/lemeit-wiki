@@ -161,6 +161,16 @@ A veces el dato que conocemos es el **resultado** (por ejemplo, una temperatura 
 
 **Límites:** hasta 4 bloques Ajuste por proceso, independientes entre sí, y un tiempo máximo de cálculo de 45 s. Un Ajuste **no reemplaza** el análisis de grados de libertad: si el problema está mal planteado, el bloque no converge.
 
+### Variante: el bloque Especificación
+
+El bloque **Especificación** también está en **Bloques lógicos** (vista Avanzado) y usa el mismo lazo de cálculo, pero en lugar de un valor fijo impone una **relación lineal** entre dos variables del proceso: \(y = a\cdot x + b\). La variable **dependiente** *y* es una entrada que el bloque puede mover (por ejemplo, la temperatura de salida de un calentador) y la variable **fuente** *x* se lee en otro punto del proceso (por ejemplo, la temperatura de una corriente de entrada). Se completan la pendiente *a*, la ordenada *b*, los límites de *y*, la tolerancia y las iteraciones.
+
+**Ejemplo de planteo.** Un calentador debe elevar siempre 15 °C la temperatura de la corriente que recibe, sea cual sea esa temperatura: *y* = temperatura de salida del calentador, *x* = temperatura de la corriente de entrada, *a* = 1 y *b* = 15. Con la corriente a 20 °C la salida queda en 35 °C; con 30 °C, en 45 °C. En cambio, el **Ajuste** del apartado anterior sirve para fijar un resultado concreto y despejar la entrada que lo produce.
+
+**Cómo se combinan.** Se admiten hasta 4 bloques lógicos por proceso, sumando Ajustes y Especificaciones, y dos bloques no pueden mover la misma variable. Cada bloque informa su tabla de iteraciones, con el error \(x-(a\cdot y+b)\) que la secante reduce hasta la tolerancia.
+
+**Cálculo inverso.** Un Ajuste o una Especificación permiten, por ejemplo, averiguar el caudal de una entrada para que una salida alcance un valor dado, pero **de a una variable por bloque** y siempre recalculando el proceso hacia adelante. Un balance inverso completo (dadas todas las salidas, hallar todas las entradas y su composición) **no está disponible**; hoy se hace a mano, con los balances de materia y energía.
+
 ## 9. Qué valida realmente el diagnóstico de SimProX
 
 La comprobación previa del editor **no calcula automáticamente GL**. Detecta condiciones de alimentación inválidas, parámetros faltantes o fuera de rango y conexiones materiales incompletas. El gateway `server.py` sigue siendo la autoridad: además de los valores numéricos, rechaza puertos ocupados dos veces, conexiones entre objetos incompatibles, índices incorrectos, ciclos de recirculación y otras estructuras no admitidas.
