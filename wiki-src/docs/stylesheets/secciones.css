@@ -1,0 +1,142 @@
+/* ============================================================
+   Piel por proyecto (Red Ambiental, Eureka, TeX, Profe)
+   ------------------------------------------------------------
+   Se carga solo en las páginas de cada sección. Los colores llegan
+   como variables desde extra.secciones de mkdocs.yml:
+     --sec-cabecera       fondo de cabecera y pestañas
+     --sec-acento         acento sobre fondo claro (links, reglas)
+     --sec-acento-oscuro  acento sobre fondo oscuro
+     --sec-fondo-oscuro   fondo del modo oscuro
+     --sec-claro          fondo del modo claro
+     --sec-logo-fondo     placa detrás del logo, si hace falta
+   Misma estructura que simprox.css, para que todas las secciones
+   se lean como una familia.
+   ============================================================ */
+
+[data-md-color-scheme="default"],
+[data-md-color-scheme="default"][data-md-color-primary] {
+  --md-default-bg-color: var(--sec-claro);
+  --md-primary-fg-color: var(--sec-cabecera);
+  --md-primary-fg-color--light: var(--sec-cabecera);
+  --md-primary-fg-color--dark: var(--sec-cabecera);
+  --md-primary-bg-color: #fbfaf7;
+  --md-primary-bg-color--light: #fbfaf7b3;
+  --md-accent-fg-color: var(--sec-acento);
+  --md-accent-fg-color--transparent: color-mix(in srgb, var(--sec-acento) 12%, transparent);
+  --md-typeset-a-color: var(--sec-acento);
+  --md-footer-bg-color: var(--sec-cabecera);
+  --md-footer-bg-color--dark: color-mix(in srgb, var(--sec-cabecera) 80%, black);
+  --md-footer-fg-color: #fbfaf7;
+  --md-footer-fg-color--light: #fbfaf7b3;
+  --md-footer-fg-color--lighter: #fbfaf780;
+}
+
+[data-md-color-scheme="slate"],
+[data-md-color-scheme="slate"][data-md-color-primary] {
+  --md-default-bg-color: var(--sec-fondo-oscuro);
+  --md-default-fg-color--lightest: color-mix(in srgb, var(--sec-acento-oscuro) 22%, transparent);
+  --md-primary-fg-color: var(--sec-cabecera);
+  --md-primary-fg-color--light: var(--sec-cabecera);
+  --md-primary-fg-color--dark: color-mix(in srgb, var(--sec-cabecera) 50%, black);
+  --md-primary-bg-color: #f2efe9;
+  --md-primary-bg-color--light: #f2efe9b3;
+  --md-accent-fg-color: var(--sec-acento-oscuro);
+  --md-accent-fg-color--transparent: color-mix(in srgb, var(--sec-acento-oscuro) 12%, transparent);
+  --md-accent-bg-color: var(--sec-fondo-oscuro);
+  --md-typeset-a-color: var(--sec-acento-oscuro);
+  --md-code-bg-color: color-mix(in srgb, var(--sec-fondo-oscuro) 80%, white 6%);
+  --md-footer-bg-color: color-mix(in srgb, var(--sec-cabecera) 60%, black);
+  --md-footer-bg-color--dark: color-mix(in srgb, var(--sec-cabecera) 40%, black);
+}
+
+/* ---- Cabecera y pestañas con el color del proyecto ---- */
+.md-header,
+.md-tabs {
+  background: var(--md-primary-fg-color);
+  color: var(--md-primary-bg-color);
+  border-bottom-color: #ffffff14;
+}
+.md-header[data-md-state="shadow"] { border-bottom: 2px solid var(--sec-acento-oscuro); }
+.md-tabs__link { color: inherit; opacity: 0.72; }
+.md-tabs__item--active .md-tabs__link,
+.md-tabs__link:hover { color: #fff; opacity: 1; }
+.md-tabs__item--active .md-tabs__link {
+  box-shadow: inset 0 -3px 0 var(--sec-acento-oscuro);
+  padding-bottom: 0.35rem;
+}
+.md-header__button.md-logo img {
+  background: var(--sec-logo-fondo);
+  border-radius: 6px;
+  height: 1.7rem;
+  width: 1.7rem;
+  padding: 1px;
+  object-fit: contain;
+}
+.md-search__form { background: #ffffff1a; }
+.md-search__input::placeholder,
+.md-search__icon,
+.md-search__input { color: #f2efe9; }
+[data-md-toggle="search"]:checked ~ .md-header .md-search__form { background: var(--md-default-bg-color); }
+[data-md-toggle="search"]:checked ~ .md-header .md-search__input { color: var(--md-default-fg-color); }
+
+/* ---- Títulos ---- */
+.md-typeset h1 {
+  color: var(--md-default-fg-color);
+  border-top: 4px solid var(--md-accent-fg-color);
+  font-size: 1.25rem;
+  letter-spacing: -0.015em;
+  padding-top: 0.6rem;
+}
+.md-typeset h1 img { vertical-align: -0.2em !important; }
+.md-typeset h2 { border-bottom: 1px solid var(--md-default-fg-color--lightest); }
+
+/* ---- Menú lateral ---- */
+.md-nav--primary .md-nav__item--section > .md-nav__link,
+.md-nav--primary .md-nav__item--section > label.md-nav__link {
+  color: var(--md-accent-fg-color);
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-top: 1rem;
+}
+.md-nav__link--active {
+  font-weight: 700;
+  box-shadow: inset 3px 0 0 var(--md-accent-fg-color);
+  padding-left: 0.45rem;
+}
+
+/* ---- Franja de presentación (.sec-hero) y tarjetas ---- */
+.sec-hero {
+  background: var(--sec-cabecera);
+  color: #fbfaf7;
+  border-radius: 6px;
+  padding: 1.3rem 1.6rem 1.1rem;
+  margin: 0 0 1.4rem;
+  display: flex;
+  gap: 1.2rem;
+  align-items: center;
+}
+[data-md-color-scheme="slate"] .sec-hero { border: 1px solid #ffffff1f; }
+.md-typeset .sec-hero img { width: 64px; height: 64px; flex: none; background: var(--sec-logo-fondo); border-radius: 10px; padding: 4px; }
+.md-typeset .sec-hero p { margin: 0 0 0.6rem; color: #fbfaf7e6; }
+.md-typeset .sec-hero p:last-child { margin-bottom: 0; }
+.md-typeset .sec-hero a { color: #fff; text-decoration: underline; text-underline-offset: 2px; }
+.md-typeset .sec-hero .md-button {
+  text-decoration: none;
+  border-color: #fbfaf7aa;
+  color: #fbfaf7;
+  font-size: 0.68rem;
+  margin: 0.2rem 0.3rem 0.2rem 0;
+  padding: 0.35em 1em;
+}
+.md-typeset .sec-hero .md-button--primary { background: #fbfaf7; color: var(--sec-cabecera); border-color: #fbfaf7; }
+@media (max-width: 600px) { .sec-hero { flex-direction: column; align-items: flex-start; } }
+
+.md-typeset .grid.cards > ul > li {
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-top: 3px solid var(--md-accent-fg-color);
+  border-radius: 4px;
+}
+.md-typeset .grid.cards > ul > li:hover { border-color: var(--md-accent-fg-color); box-shadow: none; }
+.md-typeset .grid.cards .lg { color: var(--md-accent-fg-color); }

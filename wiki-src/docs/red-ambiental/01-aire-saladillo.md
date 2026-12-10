@@ -1,4 +1,4 @@
-# ![AQ](../assets/logos/aq.svg){: width="36" style="vertical-align:middle;margin-right:8px" } Aire Escolar — app.lemeit.ar/aq
+# Aire Escolar — app.lemeit.ar/aq
 
 Red de sensores de calidad del aire (PM1.0/PM2.5/PM10, VOC, CO2, NOx, temperatura, humedad, presión) destinada a instituciones educativas y otras ubicaciones, con equipos instalados y otros pendientes de despliegue de la Provincia de Buenos Aires — proyecto piloto en los partidos de Saladillo y 25 de Mayo. Combina sensores **PurpleAir** y **AirGradient** en una misma base y un mismo dashboard.
 

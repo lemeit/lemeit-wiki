@@ -4,15 +4,59 @@ Wiki madre de los proyectos de **lemeit.ar**: documentación técnica, guías de
 
 ## Proyectos documentados
 
-| | Proyecto | Qué es | Sitio | Sección |
-|---|---|---|---|---|
-| ![EMA](assets/logos/ema.svg){: width="28" } ![AQ](assets/logos/aq.svg){: width="28" } ![WQ](assets/logos/wq.svg){: width="28" } | Red de Monitoreo Ambiental | Tres portales hermanos de monitoreo ambiental (aire, meteorología, agua) sobre Cloudflare, unificados bajo un solo dominio (`app.lemeit.ar`) desde setiembre 2026 | [aq](https://app.lemeit.ar/aq/) · [emas](https://app.lemeit.ar/emas/) · [wq](https://app.lemeit.ar/wq/) | [Ver sección](red-ambiental/index.md) |
-| ![Eureka AI](assets/logos/eureka.svg){: width="28" } | Eureka AI | Tutor socrático de ciencias asistido por IA, para secundario y curso de ingreso universitario | [tutor.lemeit.ar](https://tutor.lemeit.ar) | [Ver sección](eureka-tutor/index.md) |
-| ![Profe](assets/logos/profe-lamaita.svg){: width="28" } | Profe Lamaita | Sitio personal docente: notas de Física (traducción de Bigler), apuntes de cátedra y mapa de conceptos Quartz/Obsidian | [profe.lemeit.ar](https://profe.lemeit.ar) | [Ver sección](profe-lemeit/index.md) |
-| ![TeX](assets/logos/tex.svg){: width="28" } | TeX | Editor de LaTeX en el navegador, con vista previa de PDF, plantillas y proyectos locales | [tex.lemeit.ar](https://tex.lemeit.ar/) | [Ver sección](tex/index.md) |
-| ![SimProX](assets/logos/sim.svg){: width="40" } | SimProX · Simulación de procesos | Simulación de procesos, acceso por clases y motores DWSIM externos | [sim.lemeit.ar](https://sim.lemeit.ar/) | [Ver sección](sim/index.md) |
+<div class="grid cards proyectos" markdown>
 
-Nuevos proyectos se van sumando como secciones nuevas a medida que se documentan — esta tabla y el menú lateral se actualizan cada vez.
+-   ![SimProX](assets/logos/simprox-monograma.svg){ .proyecto-logo } **SimProX · Simulación de procesos**
+
+    ---
+
+    Simulador educativo de procesos en español con motor DWSIM: Online, Desktop, manual y capítulos de simulación.
+
+    [:octicons-arrow-right-24: Documentación](sim/index.md) · [sim.lemeit.ar](https://sim.lemeit.ar/)
+
+-   ![Red Ambiental](assets/logos/red-ambiental.svg){ .proyecto-logo } **Red de Monitoreo Ambiental**
+
+    ---
+
+    Tres portales de aire, meteorología y agua en `app.lemeit.ar`, con sensores en escuelas de Saladillo y 25 de Mayo.
+
+    [:octicons-arrow-right-24: Documentación](red-ambiental/index.md) · [aq](https://app.lemeit.ar/aq/) · [emas](https://app.lemeit.ar/emas/) · [wq](https://app.lemeit.ar/wq/)
+
+-   ![Eureka AI](assets/logos/eureka.svg){ .proyecto-logo } **Eureka AI**
+
+    ---
+
+    Tutor socrático de ciencias asistido por IA, para secundario y curso de ingreso universitario.
+
+    [:octicons-arrow-right-24: Documentación](eureka-tutor/index.md) · [tutor.lemeit.ar](https://tutor.lemeit.ar)
+
+-   ![TeX](assets/logos/tex.svg){ .proyecto-logo } **TeX**
+
+    ---
+
+    Editor de LaTeX en el navegador, con vista previa de PDF, plantillas y proyectos locales.
+
+    [:octicons-arrow-right-24: Documentación](tex/index.md) · [tex.lemeit.ar](https://tex.lemeit.ar/)
+
+-   ![Profe Lamaita](assets/logos/profe-lamaita.svg){ .proyecto-logo } **Profe Lamaita**
+
+    ---
+
+    Sitio docente: notas de Física (traducción de Bigler), apuntes de cátedra y mapa de conceptos.
+
+    [:octicons-arrow-right-24: Documentación](profe-lemeit/index.md) · [profe.lemeit.ar](https://profe.lemeit.ar)
+
+-   ![Lemeit](assets/logos/lemeit-encuentro-ilustrado.svg){ .proyecto-logo } **Portal Lemeit**
+
+    ---
+
+    La entrada común a los proyectos, la presentación de Eureka y la identidad de Lemeit.
+
+    [:octicons-arrow-right-24: Documentación](portal-lemeit/index.md) · [lemeit.ar](https://lemeit.ar/)
+
+</div>
+
+Nuevos proyectos se suman como tarjetas y secciones a medida que se documentan.
 
 ## Sobre esta wiki
 

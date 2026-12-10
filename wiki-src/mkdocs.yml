@@ -78,6 +78,7 @@ plugins:
             Calidad del Agua (wq.lemeit.ar): Water Quality (wq.lemeit.ar)
             Fuentes y licencias: Sources and licenses
             Bitácora: Log (Spanish only)
+            Portales: Portals
             Eureka AI: Eureka AI
             Profe Lamaita: Profe Lamaita
             Uso, plantillas y encabezados: Usage, templates and headers
@@ -112,9 +113,10 @@ nav:
       - Resumen: portal-lemeit/index.md
   - Red de Monitoreo Ambiental:
       - Resumen: red-ambiental/index.md
-      - Aire Escolar (aq.lemeit.ar): red-ambiental/01-aire-saladillo.md
-      - EMAS (emas.lemeit.ar): red-ambiental/02-ema-saladillo.md
-      - Calidad del Agua (wq.lemeit.ar): red-ambiental/03-agua-saladillo.md
+      - Portales:
+          - Aire Escolar (aq.lemeit.ar): red-ambiental/01-aire-saladillo.md
+          - EMAS (emas.lemeit.ar): red-ambiental/02-ema-saladillo.md
+          - Calidad del Agua (wq.lemeit.ar): red-ambiental/03-agua-saladillo.md
       - Fuentes y licencias: red-ambiental/04-fuentes-licencias.md
       - Bitácora: red-ambiental/99-bitacora.md
   - Eureka AI:
@@ -209,3 +211,65 @@ copyright: >
 
 extra:
   generator: false
+  # Identidad por sección: el primer prefijo que aparece en la URL de la
+  # página define la hoja de estilos, el logo de la cabecera y los colores
+  # (ver overrides/main.html y overrides/partials/logo.html). Las páginas
+  # que no coinciden conservan la piel Lemeit general.
+  secciones:
+    - prefijo: sim/
+      css: stylesheets/simprox.css
+      logo: assets/logos/simprox-monograma.svg
+      tema: "#102522"
+    - prefijo: red-ambiental/01-aire
+      css: stylesheets/secciones.css
+      logo: assets/logos/aq.svg
+      cabecera: "#0f3d3a"
+      acento: "#00796b"
+      acento_oscuro: "#4db6ac"
+      fondo_oscuro: "#0d1f1e"
+    - prefijo: red-ambiental/02-ema
+      css: stylesheets/secciones.css
+      logo: assets/logos/ema.svg
+      cabecera: "#0f3d3a"
+      acento: "#00727e"
+      acento_oscuro: "#4dd0e1"
+      fondo_oscuro: "#0d1f1e"
+    - prefijo: red-ambiental/03-agua
+      css: stylesheets/secciones.css
+      logo: assets/logos/wq.svg
+      cabecera: "#0f3d3a"
+      acento: "#2a7489"
+      acento_oscuro: "#7ccbe0"
+      fondo_oscuro: "#0d1f1e"
+    - prefijo: red-ambiental/
+      css: stylesheets/secciones.css
+      logo: assets/logos/red-ambiental.svg
+      cabecera: "#0f3d3a"
+      acento: "#00796b"
+      acento_oscuro: "#4db6ac"
+      fondo_oscuro: "#0d1f1e"
+    - prefijo: eureka-tutor/
+      css: stylesheets/secciones.css
+      logo: assets/logos/eureka.svg
+      cabecera: "#0d3a33"
+      acento: "#1e5b52"
+      acento_oscuro: "#6cc3ae"
+      fondo_oscuro: "#0a201c"
+      claro: "#faf6ed"
+    - prefijo: tex/
+      css: stylesheets/secciones.css
+      logo: assets/logos/tex.svg
+      logo_fondo: "#faf7f2"
+      cabecera: "#24211d"
+      acento: "#00796b"
+      acento_oscuro: "#4db6ac"
+      fondo_oscuro: "#191714"
+      serif: true
+    - prefijo: profe-lemeit/
+      css: stylesheets/secciones.css
+      logo: assets/logos/profe-lamaita.svg
+      logo_fondo: "#faf7f2"
+      cabecera: "#5c2200"
+      acento: "#9b3d00"
+      acento_oscuro: "#e0884a"
+      fondo_oscuro: "#1c130d"

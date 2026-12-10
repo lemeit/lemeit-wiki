@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <title>Red de Monitoreo Ambiental</title>
+  <rect width="32" height="32" rx="7" fill="#0f3d3a"/>
+  <path d="M9 21 L16 10 L23 21 Z" fill="none" stroke="#e8f4f1" stroke-width="1.6" stroke-linejoin="round" opacity=".55"/>
+  <circle cx="16" cy="10" r="4" fill="#009688" stroke="#e8f4f1" stroke-width="1.4"/>
+  <circle cx="9" cy="21" r="4" fill="#0097A7" stroke="#e8f4f1" stroke-width="1.4"/>
+  <circle cx="23" cy="21" r="4" fill="#4FB0C6" stroke="#e8f4f1" stroke-width="1.4"/>
+</svg>
