@@ -1,6 +1,12 @@
-{#- Logo del encabezado: monograma Σ/X dentro de SimProX, Encuentro en el resto. -#}
-{% if page and page.url and "sim/" in page.url %}
-  <img src="{{ 'assets/logos/simprox-monograma.svg' | url }}" alt="SimProX">
+{#- Logo de la cabecera: el de la sección (extra.secciones), o Encuentro. -#}
+{% set ns = namespace(logo=none) %}
+{% if page and page.url %}
+  {% for s in config.extra.secciones or [] %}
+    {% if ns.logo is none and s.prefijo in page.url %}{% set ns.logo = s.logo %}{% endif %}
+  {% endfor %}
+{% endif %}
+{% if ns.logo %}
+  <img src="{{ ns.logo | url }}" alt="logo">
 {% elif config.theme.logo %}
   <img src="{{ config.theme.logo | url }}" alt="logo">
 {% else %}

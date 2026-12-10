@@ -1,11 +1,32 @@
 {% extends "base.html" %}
 
-{#- Identidad SimProX: la hoja simprox.css solo se carga en la sección
-    sim/ (y en/sim/), así el resto de la wiki conserva la piel Lemeit. -#}
+{#- Identidad por sección (extra.secciones en mkdocs.yml): la primera
+    entrada cuyo prefijo aparece en la URL aporta su hoja de estilos y sus
+    colores. Sin coincidencia, la página conserva la piel Lemeit. -#}
 {% block extrahead %}
   {{ super() }}
-  {% if page and page.url and "sim/" in page.url %}
-    <link rel="stylesheet" href="{{ 'stylesheets/simprox.css' | url }}">
-    <meta name="theme-color" content="#102522">
+  {% set ns = namespace(sec=none) %}
+  {% if page and page.url %}
+    {% for s in config.extra.secciones or [] %}
+      {% if ns.sec is none and s.prefijo in page.url %}{% set ns.sec = s %}{% endif %}
+    {% endfor %}
+  {% endif %}
+  {% if ns.sec %}
+    {% set s = ns.sec %}
+    <link rel="stylesheet" href="{{ s.css | url }}">
+    {% if s.cabecera %}
+    <style>
+      :root {
+        --sec-cabecera: {{ s.cabecera }};
+        --sec-acento: {{ s.acento }};
+        --sec-acento-oscuro: {{ s.acento_oscuro or s.acento }};
+        --sec-fondo-oscuro: {{ s.fondo_oscuro or "#1A1612" }};
+        --sec-claro: {{ s.claro or "#FAF7F2" }};
+        --sec-logo-fondo: {{ s.logo_fondo or "transparent" }};
+      }
+      {% if s.serif %}.md-typeset h1, .md-typeset h2, .md-typeset h3 { font-family: "Latin Modern Roman", "CMU Serif", Georgia, "Times New Roman", serif; letter-spacing: 0; }{% endif %}
+    </style>
+    {% endif %}
+    <meta name="theme-color" content="{{ s.tema or s.cabecera }}">
   {% endif %}
 {% endblock %}

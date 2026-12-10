@@ -1,4 +1,4 @@
-# ![EMA](../assets/logos/ema.svg){: width="36" style="vertical-align:middle;margin-right:8px" } EMAS — app.lemeit.ar/emas
+# EMAS — app.lemeit.ar/emas
 
 Red meteorológica de estaciones automáticas en la provincia de Buenos Aires (actualmente Saladillo y 25 de Mayo): temperatura, humedad, presión, viento, lluvia y otros parámetros, comparables entre sí sobre una referencia temporal común.
 

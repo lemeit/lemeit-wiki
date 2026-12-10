@@ -1,6 +1,19 @@
 # TeX · Documentos en LaTeX
 
-[![sitio: tex.lemeit.ar](https://img.shields.io/badge/sitio-tex.lemeit.ar-009688?style=flat-square&labelColor=555555)](https://tex.lemeit.ar/)
+<div class="sec-hero" markdown>
+
+![TeX](../assets/logos/tex.svg)
+
+<div markdown>
+
+Editor de LaTeX en el navegador, con vista previa de PDF, modelos de inicio y proyectos locales.
+
+[Abrir el editor](https://tex.lemeit.ar/){ .md-button .md-button--primary }
+[Uso y plantillas](uso-y-plantillas.md){ .md-button }
+[Guía PDF](https://tex.lemeit.ar/guia-tex.pdf){ .md-button }
+
+</div>
+</div>
 
 TeX es el editor de documentos LaTeX de Lemeit. Ofrece edición, vista previa de PDF, modelos de inicio y proyectos locales en una aplicación web con interfaz en español. Estado: **en desarrollo**. Documentación actualizada el 6 de noviembre de 2026.
 

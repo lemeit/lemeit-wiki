@@ -1,4 +1,18 @@
-# ![Profe](../assets/logos/profe-lamaita.svg){: width="36" style="vertical-align:middle;margin-right:8px" } Profe Lamaita — profe.lemeit.ar
+# Profe Lamaita
+
+<div class="sec-hero" markdown>
+
+![Profe Lamaita](../assets/logos/profe-lamaita.svg)
+
+<div markdown>
+
+Sitio docente: notas de Física, apuntes de cátedra y mapa de conceptos.
+
+[profe.lemeit.ar](https://profe.lemeit.ar){ .md-button .md-button--primary }
+[Mapa de conceptos](https://profe.lemeit.ar/conceptos){ .md-button }
+
+</div>
+</div>
 
 Sitio personal del **Prof. Ing. Luciano Lamaita**, docente de Física en Saladillo, Buenos Aires. Reúne la traducción y adaptación al español de las notas de Jeff Bigler, apuntes de clase de las 4 instituciones donde dicta materias, y los proyectos técnicos (EMA, Eureka AI, DVBA GIS).
 

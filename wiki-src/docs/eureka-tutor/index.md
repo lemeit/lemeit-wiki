@@ -1,4 +1,18 @@
-# ![Eureka AI](../assets/logos/eureka.svg){: width="36" style="vertical-align:middle;margin-right:8px" } Eureka AI — tutor.lemeit.ar
+# Eureka AI
+
+<div class="sec-hero" markdown>
+
+![Eureka AI](../assets/logos/eureka.svg)
+
+<div markdown>
+
+Tutor socrático de ciencias asistido por IA, para secundario y curso de ingreso universitario.
+
+[Abrir el tutor](https://tutor.lemeit.ar){ .md-button .md-button--primary }
+[Presentación](https://tutor.lemeit.ar/presentacion/){ .md-button }
+
+</div>
+</div>
 
 Tutor digital de ciencias asistido por IA para alumnos de secundario y curso de ingreso universitario. Cubre **Física, Química, Fisicoquímica, Química del Carbono, Biofísica y Matemática** con estilo socrático: concepto inicial breve → guía paso a paso → visualizaciones automáticas (gráficos, diagramas, estructuras químicas) → pregunta de cierre.
 

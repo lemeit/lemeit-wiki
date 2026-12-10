@@ -217,3 +217,31 @@
 
 /* Logo ilustrado sobre una base crema: misma legibilidad en ambos temas. */
 .md-header__button.md-logo img { background: #FAF7F2; border-radius: 4px; }
+
+/* ---- Portada: tarjetas de proyectos, cada una con el color de su sección ---- */
+.md-typeset .grid.cards.proyectos > ul > li {
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-top: 4px solid var(--proyecto, var(--md-accent-fg-color));
+  border-radius: 4px;
+}
+.md-typeset .grid.cards.proyectos > ul > li:hover { border-color: var(--proyecto, var(--md-accent-fg-color)); box-shadow: none; }
+.md-typeset .grid.cards.proyectos > ul > li:nth-child(1) { --proyecto: #102522; }
+.md-typeset .grid.cards.proyectos > ul > li:nth-child(2) { --proyecto: #00796b; }
+.md-typeset .grid.cards.proyectos > ul > li:nth-child(3) { --proyecto: #1e5b52; }
+.md-typeset .grid.cards.proyectos > ul > li:nth-child(4) { --proyecto: #24211d; }
+.md-typeset .grid.cards.proyectos > ul > li:nth-child(5) { --proyecto: #5c2200; }
+.md-typeset .grid.cards.proyectos > ul > li:nth-child(6) { --proyecto: #9b3d00; }
+[data-md-color-scheme="slate"] .md-typeset .grid.cards.proyectos > ul > li:nth-child(1) { --proyecto: #ce7040; }
+[data-md-color-scheme="slate"] .md-typeset .grid.cards.proyectos > ul > li:nth-child(2) { --proyecto: #4db6ac; }
+[data-md-color-scheme="slate"] .md-typeset .grid.cards.proyectos > ul > li:nth-child(3) { --proyecto: #6cc3ae; }
+[data-md-color-scheme="slate"] .md-typeset .grid.cards.proyectos > ul > li:nth-child(4) { --proyecto: #c9bfb2; }
+[data-md-color-scheme="slate"] .md-typeset .grid.cards.proyectos > ul > li:nth-child(5) { --proyecto: #e0884a; }
+.md-typeset .proyecto-logo {
+  width: 2rem;
+  height: 2rem;
+  object-fit: contain;
+  vertical-align: middle;
+  margin-right: 0.4rem;
+  border-radius: 6px;
+  background: #faf7f2;
+}

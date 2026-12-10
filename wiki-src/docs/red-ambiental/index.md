@@ -1,5 +1,20 @@
 # Red de Monitoreo Ambiental
 
+<div class="sec-hero" markdown>
+
+![Red de Monitoreo Ambiental](../assets/logos/red-ambiental.svg)
+
+<div markdown>
+
+Tres portales de monitoreo ambiental (aire, meteorología y agua) en `app.lemeit.ar`.
+
+[Aire Escolar](https://app.lemeit.ar/aq/){ .md-button .md-button--primary }
+[EMAS](https://app.lemeit.ar/emas/){ .md-button }
+[Calidad del Agua](https://app.lemeit.ar/wq/){ .md-button }
+
+</div>
+</div>
+
 Documentación técnica y bitácora de una red de monitoreo ambiental en la provincia de Buenos Aires, enmarcada en proyectos educativos de Educación Ambiental Integral. Los tres portales comparten infraestructura de Cloudflare y un sistema de diseño común.
 
 Desde setiembre 2026 los tres viven bajo un solo dominio, **`app.lemeit.ar`**, con un prefijo de ruta por portal — un Worker gateway (repo [`gateway`](https://github.com/lemeit/gateway)) reverse-proxea cada uno hacia el Cloudflare Pages que lo sigue publicando sin cambios. Los dominios viejos (`aq`/`emas`/`wq.lemeit.ar`) siguen funcionando, redirigen solos al dominio nuevo.
