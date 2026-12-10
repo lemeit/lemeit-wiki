@@ -53,7 +53,7 @@ theme:
     - content.tooltips
 
 extra_css:
-  - stylesheets/lemeit-retro.css
+  - stylesheets/lemeit-retro.css?v=20261210
 
 plugins:
   - search
@@ -217,39 +217,39 @@ extra:
   # que no coinciden conservan la piel Lemeit general.
   secciones:
     - prefijo: sim/
-      css: stylesheets/simprox.css
+      css: stylesheets/simprox.css?v=20261210
       logo: assets/logos/simprox-monograma.svg
       tema: "#102522"
     - prefijo: red-ambiental/01-aire
-      css: stylesheets/secciones.css
+      css: stylesheets/secciones.css?v=20261210
       logo: assets/logos/aq.svg
       cabecera: "#0f3d3a"
       acento: "#00796b"
       acento_oscuro: "#4db6ac"
       fondo_oscuro: "#0d1f1e"
     - prefijo: red-ambiental/02-ema
-      css: stylesheets/secciones.css
+      css: stylesheets/secciones.css?v=20261210
       logo: assets/logos/ema.svg
       cabecera: "#0f3d3a"
       acento: "#00727e"
       acento_oscuro: "#4dd0e1"
       fondo_oscuro: "#0d1f1e"
     - prefijo: red-ambiental/03-agua
-      css: stylesheets/secciones.css
+      css: stylesheets/secciones.css?v=20261210
       logo: assets/logos/wq.svg
       cabecera: "#0f3d3a"
       acento: "#2a7489"
       acento_oscuro: "#7ccbe0"
       fondo_oscuro: "#0d1f1e"
     - prefijo: red-ambiental/
-      css: stylesheets/secciones.css
+      css: stylesheets/secciones.css?v=20261210
       logo: assets/logos/red-ambiental.svg
       cabecera: "#0f3d3a"
       acento: "#00796b"
       acento_oscuro: "#4db6ac"
       fondo_oscuro: "#0d1f1e"
     - prefijo: eureka-tutor/
-      css: stylesheets/secciones.css
+      css: stylesheets/secciones.css?v=20261210
       logo: assets/logos/eureka.svg
       cabecera: "#0d3a33"
       acento: "#1e5b52"
@@ -257,7 +257,7 @@ extra:
       fondo_oscuro: "#0a201c"
       claro: "#faf6ed"
     - prefijo: tex/
-      css: stylesheets/secciones.css
+      css: stylesheets/secciones.css?v=20261210
       logo: assets/logos/tex.svg
       logo_fondo: "#faf7f2"
       cabecera: "#24211d"
@@ -266,7 +266,7 @@ extra:
       fondo_oscuro: "#191714"
       serif: true
     - prefijo: profe-lemeit/
-      css: stylesheets/secciones.css
+      css: stylesheets/secciones.css?v=20261210
       logo: assets/logos/profe-lamaita.svg
       logo_fondo: "#faf7f2"
       cabecera: "#5c2200"
