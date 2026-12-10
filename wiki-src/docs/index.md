@@ -6,7 +6,7 @@ Wiki madre de los proyectos de **lemeit.ar**: documentación técnica, guías de
 
 <div class="grid cards proyectos" markdown>
 
--   ![SimProX](assets/logos/simprox-monograma.svg){ .proyecto-logo } **SimProX · Simulación de procesos**
+-   ![SimProX](assets/logos/simprox-monograma.svg){ .proyecto-logo width="32" height="32" } **SimProX · Simulación de procesos**
 
     ---
 
@@ -14,7 +14,7 @@ Wiki madre de los proyectos de **lemeit.ar**: documentación técnica, guías de
 
     [:octicons-arrow-right-24: Documentación](sim/index.md) · [sim.lemeit.ar](https://sim.lemeit.ar/)
 
--   ![Red Ambiental](assets/logos/red-ambiental.svg){ .proyecto-logo } **Red de Monitoreo Ambiental**
+-   ![Red Ambiental](assets/logos/red-ambiental.svg){ .proyecto-logo width="32" height="32" } **Red de Monitoreo Ambiental**
 
     ---
 
@@ -22,7 +22,7 @@ Wiki madre de los proyectos de **lemeit.ar**: documentación técnica, guías de
 
     [:octicons-arrow-right-24: Documentación](red-ambiental/index.md) · [aq](https://app.lemeit.ar/aq/) · [emas](https://app.lemeit.ar/emas/) · [wq](https://app.lemeit.ar/wq/)
 
--   ![Eureka AI](assets/logos/eureka.svg){ .proyecto-logo } **Eureka AI**
+-   ![Eureka AI](assets/logos/eureka.svg){ .proyecto-logo width="32" height="32" } **Eureka AI**
 
     ---
 
@@ -30,7 +30,7 @@ Wiki madre de los proyectos de **lemeit.ar**: documentación técnica, guías de
 
     [:octicons-arrow-right-24: Documentación](eureka-tutor/index.md) · [tutor.lemeit.ar](https://tutor.lemeit.ar)
 
--   ![TeX](assets/logos/tex.svg){ .proyecto-logo } **TeX**
+-   ![TeX](assets/logos/tex.svg){ .proyecto-logo width="32" height="32" } **TeX**
 
     ---
 
@@ -38,7 +38,7 @@ Wiki madre de los proyectos de **lemeit.ar**: documentación técnica, guías de
 
     [:octicons-arrow-right-24: Documentación](tex/index.md) · [tex.lemeit.ar](https://tex.lemeit.ar/)
 
--   ![Profe Lamaita](assets/logos/profe-lamaita.svg){ .proyecto-logo } **Profe Lamaita**
+-   ![Profe Lamaita](assets/logos/profe-lamaita.svg){ .proyecto-logo width="32" height="32" } **Profe Lamaita**
 
     ---
 
@@ -46,7 +46,7 @@ Wiki madre de los proyectos de **lemeit.ar**: documentación técnica, guías de
 
     [:octicons-arrow-right-24: Documentación](profe-lemeit/index.md) · [profe.lemeit.ar](https://profe.lemeit.ar)
 
--   ![Lemeit](assets/logos/lemeit-encuentro-ilustrado.svg){ .proyecto-logo } **Portal Lemeit**
+-   ![Lemeit](assets/logos/lemeit-encuentro-ilustrado.svg){ .proyecto-logo width="32" height="32" } **Portal Lemeit**
 
     ---
 
