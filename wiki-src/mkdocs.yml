@@ -88,7 +88,16 @@ plugins:
             Modo Simple y modo Avanzado: Simple and Advanced modes
             Ingreso y clases: Sign-in and classes
             Manual de uso: User manual
-            Manual completo: Full manual
+            Proyectos y guardado: Projects and saving
+            Diagrama y equipos: Flowsheet and equipment
+            Espacio de trabajo: Workspace
+            Termodinámica y unidades: Thermodynamics and units
+            Calcular e interpretar: Calculate and interpret
+            Exportar e informes: Export and reports
+            Dinámica y Gráficas: Dynamics and charts
+            Ejercicios y ayuda: Exercises and help
+            Problemas frecuentes: Troubleshooting
+            Instalar y usar Desktop: Install and use Desktop
             Aprender simulación: Learn process simulation
             Fundamentos: Fundamentals
             Nivel intermedio: Intermediate level
@@ -117,7 +126,18 @@ nav:
           - Modo Simple y modo Avanzado: sim/modos-simple-avanzado.md
           - Ingreso y clases: sim/acceso.md
       - Manual de uso:
-          - Manual completo: sim/manual-de-uso.md
+          - sim/manual-de-uso.md
+          - Proyectos y guardado: sim/manual/proyectos.md
+          - Diagrama y equipos: sim/manual/diagrama-y-equipos.md
+          - Espacio de trabajo: sim/manual/espacio-de-trabajo.md
+          - Termodinámica y unidades: sim/manual/termodinamica-y-unidades.md
+          - Calcular e interpretar: sim/manual/calcular.md
+          - Exportar e informes: sim/manual/exportar-e-informes.md
+          - Dinámica y Gráficas: sim/manual/dinamica-y-graficas.md
+          - Ejercicios y ayuda: sim/manual/ejercicios.md
+          - Problemas frecuentes: sim/manual/problemas-frecuentes.md
+      - SimProX Desktop:
+          - Instalar y usar Desktop: sim/desktop.md
       - Aprender simulación:
           - sim/ruta-de-aprendizaje.md
           - Fundamentos:

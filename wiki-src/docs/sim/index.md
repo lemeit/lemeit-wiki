@@ -62,7 +62,7 @@ Simulador educativo de procesos en español, con motor DWSIM 10.2.15. Se usa en 
 
     Instalación en Windows y Debian, guardado `.sim` y biblioteca local.
 
-    [:octicons-arrow-right-24: Desktop en el manual](manual-de-uso.md#arranque-y-guardado-en-desktop)
+    [:octicons-arrow-right-24: Instalar Desktop](desktop.md)
 
 -   :material-information-outline:{ .lg } **El proyecto**
 

@@ -3,7 +3,7 @@
 Esta página lleva de cero a un primer cálculo. Para cada detalle, seguí los enlaces al [manual de uso](manual-de-uso.md).
 
 !!! info "Online o Desktop"
-    **SimProX Online** se usa desde el navegador en [sim.lemeit.ar/online](https://sim.lemeit.ar/online), con la cuenta de la clase. **SimProX Desktop** se instala en Windows o Debian y calcula con el motor local; ver [arranque y guardado en Desktop](manual-de-uso.md#arranque-y-guardado-en-desktop).
+    **SimProX Online** se usa desde el navegador en [sim.lemeit.ar/online](https://sim.lemeit.ar/online), con la cuenta de la clase. **SimProX Desktop** se instala en Windows o Debian y calcula con el motor local; ver [SimProX Desktop](desktop.md).
 
 ## 1. Ingresar
 
@@ -20,15 +20,15 @@ El interruptor **Simple | Avanzado** de la cabecera cambia el nivel del editor s
 
 ## 4. Armar el diagrama
 
-Con **＋ Equipos y corrientes** agregás equipos y corrientes; después conectás los puertos y completás las condiciones de las corrientes de entrada. Ver [diagrama, equipos, corrientes y conexiones](manual-de-uso.md#3-diagrama-equipos-corrientes-y-conexiones).
+Con **＋ Equipos y corrientes** agregás equipos y corrientes; después conectás los puertos y completás las condiciones de las corrientes de entrada. Ver [diagrama, equipos, corrientes y conexiones](manual/diagrama-y-equipos.md).
 
 ## 5. Calcular y revisar
 
-Pulsá **▶ Calcular**. Después revisá **Balances**, las corrientes y **Explorar proceso**, que pide predecir antes de mostrar cada resultado. Si algo falla, consultá [comprobar y calcular](manual-de-uso.md#6-comprobar-y-calcular) y [problemas frecuentes](manual-de-uso.md#9-problemas-frecuentes).
+Pulsá **▶ Calcular**. Después revisá **Balances**, las corrientes y **Explorar proceso**, que pide predecir antes de mostrar cada resultado. Si algo falla, consultá [comprobar y calcular](manual/calcular.md) y [problemas frecuentes](manual/problemas-frecuentes.md).
 
 ## 6. Guardar y entregar
 
-**Guardar en nube** guarda el proyecto en tu biblioteca de alumno; los cambios siguientes se guardan solos. Para el informe, exportá tablas, gráficas o el PDF desde **Archivo** y **Gráficas**. Ver [exportar, comparar y documentar](manual-de-uso.md#7-exportar-comparar-y-documentar).
+**Guardar en nube** guarda el proyecto en tu biblioteca de alumno; los cambios siguientes se guardan solos. Para el informe, exportá tablas, gráficas o el PDF desde **Archivo** y **Gráficas**. Ver [exportar, comparar y documentar](manual/exportar-e-informes.md).
 
 ## Y después
 
