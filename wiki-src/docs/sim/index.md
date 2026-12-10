@@ -30,7 +30,7 @@ Los nuevos códigos de clases activas se pueden volver a copiar desde el panel, 
 ## Novedades de la interfaz
 
 - El selector **Apariencia** permite elegir Claro original, Oscuro original, Papel cálido o Petróleo.
-- El interruptor **Simple | Avanzado** cambia entre una vista mínima para el aula y el editor completo. En Avanzado, calentadores, enfriadores, válvulas, divisores, mezcladores, bombas, compresores, expansores, intercambiadores y reactores permiten elegir qué dato se especifica y qué calcula el motor. Ver [modos de especificación](manual-de-uso.md#modos-de-especificacion-de-los-equipos-vista-avanzado).
+- El interruptor **Simple | Avanzado** cambia entre una vista mínima para el aula y el editor completo. En Avanzado, calentadores, enfriadores, válvulas, divisores, mezcladores, bombas, compresores, expansores, intercambiadores y reactores permiten elegir qué dato se especifica y qué calcula el motor. Ver [modos de especificación](manual-de-uso.md#modos-de-especificacion-de-los-equipos-vista-avanzado) y la guía [Modo Simple y modo Avanzado](modos-simple-avanzado.md).
 - La portada [sim.lemeit.ar](https://sim.lemeit.ar/) reúne Online, las descargas de Desktop y la [historia gráfica de versiones](https://sim.lemeit.ar/historia.html). El simulador en línea está en [sim.lemeit.ar/online](https://sim.lemeit.ar/online).
 - Quien quiera ayudar al proyecto puede hacerlo con [un tecito](https://tecito.app/simprox).
 - Desktop abre con un monograma animado y un PFD de flujo abierto. El editor se abre automáticamente al completar el arranque.
