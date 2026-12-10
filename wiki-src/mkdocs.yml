@@ -11,6 +11,7 @@ docs_dir: docs  # los .md editables viven directamente acá
 
 theme:
   name: material
+  custom_dir: overrides
   logo: assets/logos/lemeit-encuentro-ilustrado.svg
   favicon: assets/logos/lemeit-favicon-ilustrado.svg
   language: es
@@ -43,11 +44,9 @@ theme:
     - navigation.top
     - navigation.sections
     - navigation.indexes
-    - navigation.expand
     - navigation.footer
     - navigation.path
     - toc.follow
-    - toc.integrate
     - search.suggest
     - search.highlight
     - content.code.copy
@@ -84,6 +83,28 @@ plugins:
             Uso, plantillas y encabezados: Usage, templates and headers
             Mantenimiento y publicación: Maintenance and deployment
             Acceso y clases: Access and classes
+            Empezar: Get started
+            Primeros pasos: First steps
+            Modo Simple y modo Avanzado: Simple and Advanced modes
+            Ingreso y clases: Sign-in and classes
+            Manual de uso: User manual
+            Proyectos y guardado: Projects and saving
+            Diagrama y equipos: Flowsheet and equipment
+            Espacio de trabajo: Workspace
+            Termodinámica y unidades: Thermodynamics and units
+            Calcular e interpretar: Calculate and interpret
+            Exportar e informes: Export and reports
+            Dinámica y Gráficas: Dynamics and charts
+            Ejercicios y ayuda: Exercises and help
+            Problemas frecuentes: Troubleshooting
+            Instalar y usar Desktop: Install and use Desktop
+            Aprender simulación: Learn process simulation
+            Fundamentos: Fundamentals
+            Nivel intermedio: Intermediate level
+            Docencia: Teaching
+            El proyecto: The project
+            Novedades: What's new
+            Acerca de SimProX: About SimProX
 
 nav:
   - Inicio: index.md
@@ -99,30 +120,49 @@ nav:
   - Eureka AI:
       - Resumen: eureka-tutor/index.md
   - SimProX:
-      - Resumen: sim/index.md
-      - Manual de uso del simulador: sim/manual-de-uso.md
-      - Modo Simple y modo Avanzado: sim/modos-simple-avanzado.md
-      - Fundamentos de simulación:
-          - Corrientes, estado y balances: sim/fundamentos-corrientes-balances.md
-          - Grados de libertad y especificaciones: sim/grados-libertad-especificaciones.md
-          - Selección de modelos termodinámicos: sim/modelos-termodinamicos.md
-          - Equilibrio de fases y cálculos flash: sim/equilibrio-fases-flash.md
-          - Energía y operaciones térmicas: sim/energia-operaciones-termicas.md
-          - Bombas, válvulas y presión: sim/bombas-valvulas-presion.md
-          - Reactores y estequiometría: sim/reactores-estequiometria.md
-          - Diagramas y conexiones: sim/diagramas-conexiones.md
-          - Unidades y bases de composición: sim/unidades-bases-conversiones.md
-          - Diagnóstico y validación: sim/diagnostico-validacion.md
-          - Prácticas integradoras: sim/practicas-integradoras.md
-      - Nivel intermedio:
-          - Recirculaciones y convergencia: sim/recirculaciones-convergencia.md
-          - Destilación y etapas de equilibrio: sim/destilacion-etapas-equilibrio.md
-          - Cinética y dimensionamiento: sim/cinetica-dimensionamiento-reactores.md
-          - Sensibilidad y escenarios: sim/sensibilidad-escenarios.md
-          - Reproducibilidad e informes: sim/reproducibilidad-informes.md
-      - Implementaciones futuras:
-          - Reactor de polimerización: sim/reactor-polimerizacion-futuro.md
-      - Acceso y clases: sim/acceso.md
+      - sim/index.md
+      - Empezar:
+          - Primeros pasos: sim/primeros-pasos.md
+          - Modo Simple y modo Avanzado: sim/modos-simple-avanzado.md
+          - Ingreso y clases: sim/acceso.md
+      - Manual de uso:
+          - sim/manual-de-uso.md
+          - Proyectos y guardado: sim/manual/proyectos.md
+          - Diagrama y equipos: sim/manual/diagrama-y-equipos.md
+          - Espacio de trabajo: sim/manual/espacio-de-trabajo.md
+          - Termodinámica y unidades: sim/manual/termodinamica-y-unidades.md
+          - Calcular e interpretar: sim/manual/calcular.md
+          - Exportar e informes: sim/manual/exportar-e-informes.md
+          - Dinámica y Gráficas: sim/manual/dinamica-y-graficas.md
+          - Ejercicios y ayuda: sim/manual/ejercicios.md
+          - Problemas frecuentes: sim/manual/problemas-frecuentes.md
+      - SimProX Desktop:
+          - Instalar y usar Desktop: sim/desktop.md
+      - Aprender simulación:
+          - sim/ruta-de-aprendizaje.md
+          - Fundamentos:
+              - 01 · Corrientes, estado y balances: sim/fundamentos-corrientes-balances.md
+              - 02 · Grados de libertad: sim/grados-libertad-especificaciones.md
+              - 03 · Modelos termodinámicos: sim/modelos-termodinamicos.md
+              - 04 · Equilibrio de fases y flash: sim/equilibrio-fases-flash.md
+              - 05 · Energía y operaciones térmicas: sim/energia-operaciones-termicas.md
+              - 06 · Bombas, válvulas y presión: sim/bombas-valvulas-presion.md
+              - 07 · Reactores y estequiometría: sim/reactores-estequiometria.md
+              - 08 · Diagramas y conexiones: sim/diagramas-conexiones.md
+              - 09 · Unidades y composición: sim/unidades-bases-conversiones.md
+              - 10 · Diagnóstico y validación: sim/diagnostico-validacion.md
+          - Nivel intermedio:
+              - 12 · Recirculaciones y convergencia: sim/recirculaciones-convergencia.md
+              - 13 · Destilación y etapas: sim/destilacion-etapas-equilibrio.md
+              - 14 · Cinética y dimensionamiento: sim/cinetica-dimensionamiento-reactores.md
+              - 15 · Sensibilidad y escenarios: sim/sensibilidad-escenarios.md
+              - 16 · Reproducibilidad e informes: sim/reproducibilidad-informes.md
+      - Docencia:
+          - 11 · Prácticas integradoras y rúbrica: sim/practicas-integradoras.md
+      - El proyecto:
+          - Novedades: sim/novedades.md
+          - Acerca de SimProX: sim/acerca.md
+          - "Futuro: reactor de polimerización": sim/reactor-polimerizacion-futuro.md
   - TeX:
       - Resumen: tex/index.md
       - Uso, plantillas y encabezados: tex/uso-y-plantillas.md

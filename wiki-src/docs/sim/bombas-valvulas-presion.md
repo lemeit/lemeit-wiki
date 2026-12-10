@@ -40,4 +40,4 @@ En SimProX la válvula se define por defecto por la **presión absoluta de salid
 - Calcular trabajo real con fórmulas de líquido incompresible sin comprobar que esa hipótesis sea adecuada.
 - Interpretar un estado convergente como garantía de selección física correcta del equipo.
 
-**Referencia técnica de alcance:** [hoja de ruta de SimProX, 0.11.0](https://github.com/lemeit/lemeit-sim/blob/main/docs/roadmap.md). Los modos avanzados de bomba, compresor, expansor y válvula están descritos en el [manual de uso](manual-de-uso.md#modos-de-especificacion-de-los-equipos-vista-avanzado).
+**Referencia técnica de alcance:** [hoja de ruta de SimProX, 0.11.0](https://github.com/lemeit/lemeit-sim/blob/main/docs/roadmap.md). Los modos avanzados de bomba, compresor, expansor y válvula están descritos en el [manual de uso](manual/diagrama-y-equipos.md#modos-de-especificacion-de-los-equipos-vista-avanzado).
