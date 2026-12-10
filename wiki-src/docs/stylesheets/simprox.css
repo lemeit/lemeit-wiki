@@ -1,0 +1,190 @@
+/* ============================================================
+   Identidad SimProX para la sección sim/ de la wiki
+   ------------------------------------------------------------
+   Se carga solo en páginas sim/ (ver overrides/main.html).
+   Usa la misma paleta que la aplicación (site/simprox-theme.css
+   y docs/brand-sim.md de lemeit-sim):
+     Petróleo  #102522 / #19332f / #24433e  (cabecera, fondos oscuros)
+     Óxido     #9B3D00  (acento sobre crema)
+     Ladrillo  #CE7040  (acento sobre petróleo)
+     Crema     #FAF7F2  (fondo claro, texto sobre petróleo)
+     Tinta     #2A211A  (texto)
+   ============================================================ */
+
+:root {
+  --spx-petrol: #102522;
+  --spx-petrol-2: #19332f;
+  --spx-petrol-3: #24433e;
+  --spx-oxide: #9b3d00;
+  --spx-brick: #ce7040;
+  --spx-cream: #faf7f2;
+  --spx-ink: #2a211a;
+  --spx-mint: #65d9be;
+}
+
+/* ---- Modo claro: papel crema, cabecera petróleo, acento óxido ---- */
+[data-md-color-scheme="default"],
+[data-md-color-scheme="default"][data-md-color-primary] {
+  --md-primary-fg-color: var(--spx-petrol);
+  --md-primary-fg-color--light: var(--spx-petrol-2);
+  --md-primary-fg-color--dark: #0b1a18;
+  --md-primary-bg-color: var(--spx-cream);
+  --md-primary-bg-color--light: #adcbc3;
+  --md-accent-fg-color: var(--spx-oxide);
+  --md-typeset-a-color: var(--spx-oxide);
+  --md-footer-bg-color: var(--spx-petrol);
+  --md-footer-bg-color--dark: #0b1a18;
+  --md-footer-fg-color: var(--spx-cream);
+  --md-footer-fg-color--light: #adcbc3;
+  --md-footer-fg-color--lighter: #7fa59b;
+}
+
+/* ---- Modo oscuro: fondo petróleo, acento ladrillo ---- */
+[data-md-color-scheme="slate"],
+[data-md-color-scheme="slate"][data-md-color-primary] {
+  --md-default-bg-color: var(--spx-petrol);
+  --md-default-fg-color: #edf8f5;
+  --md-default-fg-color--light: #adcbc3;
+  --md-default-fg-color--lighter: #7fa59b;
+  --md-default-fg-color--lightest: #2e514a;
+  --md-primary-fg-color: #0b1a18;
+  --md-primary-fg-color--light: var(--spx-petrol-2);
+  --md-primary-fg-color--dark: #081311;
+  --md-primary-bg-color: #edf8f5;
+  --md-primary-bg-color--light: #adcbc3;
+  --md-accent-fg-color: var(--spx-brick);
+  --md-accent-fg-color--transparent: #ce70401a;
+  --md-accent-bg-color: var(--spx-petrol);
+  --md-typeset-a-color: #e08a5c;
+  --md-code-bg-color: var(--spx-petrol-2);
+  --md-code-fg-color: #edf8f5;
+  --md-footer-bg-color: #0b1a18;
+  --md-footer-bg-color--dark: #081311;
+  --md-typeset-mark-color: #ce70404d;
+  --md-hue: 170;
+}
+
+/* ---- Cabecera y pestañas en petróleo ---- */
+.md-header,
+.md-tabs {
+  background: var(--md-primary-fg-color);
+  color: var(--md-primary-bg-color);
+  border-bottom-color: #ffffff14;
+}
+.md-header[data-md-state="shadow"] { border-bottom: 2px solid var(--spx-brick); }
+.md-tabs__link { color: inherit; opacity: 0.72; }
+.md-tabs__item--active .md-tabs__link,
+.md-tabs__link:hover { color: #fff; opacity: 1; }
+.md-tabs__item--active .md-tabs__link {
+  box-shadow: inset 0 -3px 0 var(--spx-brick);
+  padding-bottom: 0.35rem;
+}
+.md-header__button.md-logo img {
+  background: transparent;
+  border-radius: 6px;
+  height: 1.7rem;
+  width: 1.7rem;
+}
+.md-search__form { background: #ffffff1a; }
+.md-search__input::placeholder,
+.md-search__icon { color: #edf8f5b3; }
+.md-search__input { color: #edf8f5; }
+[data-md-toggle="search"]:checked ~ .md-header .md-search__form { background: var(--md-default-bg-color); }
+[data-md-toggle="search"]:checked ~ .md-header .md-search__input { color: var(--md-default-fg-color); }
+
+/* ---- Títulos: tinta plena, regla óxido gruesa como la Σ del logotipo ---- */
+.md-typeset h1 {
+  color: var(--md-default-fg-color);
+  border-top: 4px solid var(--md-accent-fg-color);
+  font-size: 1.25rem;
+  letter-spacing: -0.015em;
+  padding-top: 0.6rem;
+}
+.md-typeset h2 { border-bottom: 1px solid var(--md-default-fg-color--lightest); }
+
+/* ---- Menú lateral: grupos como rótulos de sección, ítem activo marcado ---- */
+.md-nav--primary .md-nav__item--section > .md-nav__link,
+.md-nav--primary .md-nav__item--section > label.md-nav__link {
+  color: var(--md-accent-fg-color);
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-top: 1rem;
+}
+.md-nav__link--active {
+  font-weight: 700;
+  box-shadow: inset 3px 0 0 var(--md-accent-fg-color);
+  padding-left: 0.45rem;
+}
+
+/* ---- Portada SimProX ---- */
+.spx-hero {
+  background: var(--spx-petrol);
+  color: var(--spx-cream);
+  border-radius: 6px;
+  padding: 1.6rem 1.8rem 1.4rem;
+  margin: 0 0 1.4rem;
+  position: relative;
+  overflow: hidden;
+}
+.spx-hero::after {
+  /* Diagonales de la X/Σ como trazo de fondo. */
+  content: "";
+  position: absolute;
+  inset: 0 0 0 auto;
+  width: 38%;
+  background:
+    linear-gradient(118deg, transparent 49.2%, #ce704033 49.2%, #ce704033 51%, transparent 51%),
+    linear-gradient(62deg, transparent 49.2%, #ffffff12 49.2%, #ffffff12 51%, transparent 51%);
+  pointer-events: none;
+}
+[data-md-color-scheme="slate"] .spx-hero {
+  background: #0b1a18;
+  border: 1px solid #2e514a;
+}
+.md-typeset .spx-hero img { width: min(360px, 80%); display: block; margin: 0 0 0.9rem; }
+.md-typeset .spx-hero p { color: #d8e8e3; font-size: 0.8rem; max-width: 34rem; margin: 0 0 1rem; }
+.md-typeset .spx-hero .md-button {
+  border-color: var(--spx-brick);
+  color: var(--spx-cream);
+  margin: 0.2rem 0.4rem 0.2rem 0;
+  font-size: 0.72rem;
+}
+.md-typeset .spx-hero .md-button--primary {
+  background: var(--spx-brick);
+  color: var(--spx-petrol);
+}
+.md-typeset .spx-hero .md-button:hover { background: var(--spx-cream); border-color: var(--spx-cream); color: var(--spx-petrol); }
+
+/* Tarjetas de la portada (grid cards de Material). */
+.md-typeset .grid.cards > ul > li,
+.md-typeset .grid > .card {
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-top: 3px solid var(--md-accent-fg-color);
+  border-radius: 4px;
+  background: var(--md-default-bg-color);
+  transition: border-color 0.15s, transform 0.15s;
+}
+.md-typeset .grid.cards > ul > li:hover {
+  border-color: var(--md-accent-fg-color);
+  transform: translateY(-1px);
+  box-shadow: none;
+}
+.md-typeset .grid.cards .twemoji,
+.md-typeset .grid.cards .lg { color: var(--md-accent-fg-color); }
+.md-typeset .grid.cards hr { margin: 0.4rem 0; }
+
+/* Etiqueta pequeña de estado (Online, Desktop, Avanzado, Futuro). */
+.md-typeset .spx-tag {
+  display: inline-block;
+  font-size: 0.58rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 0.05rem 0.4rem;
+  border-radius: 3px;
+  background: var(--md-accent-fg-color--transparent);
+  color: var(--md-accent-fg-color);
+  vertical-align: middle;
+}

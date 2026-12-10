@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+
+{#- Identidad SimProX: la hoja simprox.css solo se carga en la sección
+    sim/ (y en/sim/), así el resto de la wiki conserva la piel Lemeit. -#}
+{% block extrahead %}
+  {{ super() }}
+  {% if page and page.url and "sim/" in page.url %}
+    <link rel="stylesheet" href="{{ 'stylesheets/simprox.css' | url }}">
+    <meta name="theme-color" content="#102522">
+  {% endif %}
+{% endblock %}

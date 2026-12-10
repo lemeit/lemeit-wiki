@@ -1,0 +1,9 @@
+{#- Logo del encabezado: monograma Σ/X dentro de SimProX, Encuentro en el resto. -#}
+{% if page and page.url and "sim/" in page.url %}
+  <img src="{{ 'assets/logos/simprox-monograma.svg' | url }}" alt="SimProX">
+{% elif config.theme.logo %}
+  <img src="{{ config.theme.logo | url }}" alt="logo">
+{% else %}
+  {% set icon = config.theme.icon.logo or "material/library" %}
+  {% include ".icons/" ~ icon ~ ".svg" %}
+{% endif %}
