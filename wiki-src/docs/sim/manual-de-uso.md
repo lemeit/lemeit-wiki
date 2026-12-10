@@ -25,10 +25,12 @@ En la barra superior del editor, abrí **Apariencia** y elegí **Claro original*
 
 ### Vista Simple y vista Avanzada
 
-El interruptor **Simple | Avanzado** de la barra muestra siempre las dos opciones y resalta la activa. Cambiar de vista conserva el proyecto, el zoom y la corrida vigente.
+SimProX tiene **dos niveles de uso**. El interruptor **Simple | Avanzado** de la cabecera (o **Alt + Mayús + V**) muestra siempre las dos opciones y resalta la activa. Cambiar de vista conserva el proyecto, el zoom y la corrida vigente; el motor y los resultados son los mismos.
 
-- **Simple** está pensada para el aula: ejemplos, edición del diagrama, cálculo y **Explorar proceso**, con una barra mínima. El menú **Ayuda** queda junto a las acciones de la cabecera y el botón **Equipos y corrientes** abre la biblioteca de símbolos.
-- **Avanzado** abre todos los menús y herramientas del editor, incluidos los **modos de especificación** de los equipos (sección 3).
+- **Simple** es el primer nivel, pensado para empezar y para el aula: menús Archivo, Ejemplos y Ayuda, y los botones **＋ Equipos y corrientes**, **Calcular**, **Explorar**, **Balances** y **Gráficas**. Cada equipo se especifica de una sola forma, la habitual. **Explorar proceso** pide predecir antes de mostrar el resultado.
+- **Avanzado** es el editor completo y agrega mucho más: menús Proyecto, Simulación, Diagrama, Ver y Herramientas; régimen dinámico; bloques lógicos Ajuste y Especificación; **modos de especificación** y caídas de presión de los equipos (sección 3); corriente de energía en bomba, compresor y expansor; opciones completas de Gráficas; ficha, rótulo y reporte PDF; paneles acoplables y temas extra.
+
+La lista completa, área por área y equipo por equipo, está en [Modo Simple y modo Avanzado](modos-simple-avanzado.md).
 
 Un equipo que usa un modo avanzado sigue calculándose en Simple, pero su ficha muestra el aviso «Este equipo usa opciones avanzadas». Para ver o cambiar esas opciones, pasá a Avanzado.
 
@@ -71,7 +73,7 @@ Por defecto, cada equipo se especifica como siempre: temperatura de salida en ca
 | Válvula | Presión de salida (por defecto), caída de presión, o coeficiente Kv y apertura (líquido) | |
 | Divisor | Fracción hacia la salida 1, caudal másico o caudal molar de la salida 1 | La salida 2 recibe el resto. En una recirculación hay que usar la fracción |
 | Mezclador | Presión de salida: la menor de las entradas (por defecto), mínima, promedio o máxima | |
-| Bomba | Presión de salida (por defecto), aumento de presión o potencia requerida | La eficiencia se sigue indicando |
+| Bomba | Presión de salida (por defecto), aumento de presión o potencia requerida; corriente de energía opcional | La eficiencia se sigue indicando. La corriente de energía, en el conector inferior, muestra la potencia de eje |
 | Compresor | Presión de salida, aumento de presión, relación de presiones o potencia requerida; camino adiabático o politrópico | Cada camino usa su eficiencia |
 | Expansor | Presión de salida, caída de presión o potencia generada | Solo adiabático |
 | Intercambiador | Calor intercambiado, temperatura de salida caliente o fría, o área y coeficiente global U; sentido del flujo; caída de presión por lado | El sentido del flujo solo cambia el resultado al especificar área y U |
