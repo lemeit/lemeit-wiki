@@ -172,6 +172,6 @@ La comprobación con DWSIM en Windows y Debian registró 121 muestras en 600 s, 
 
 ## 12. Alcance y fuentes
 
-El cálculo general del PFD es estacionario; la dinámica del tanque es un módulo específico experimental, no un integrador de cualquier diagrama. El gateway incluye un primer soporte de recirculación simple; los Ejemplos 17–19 requieren todavía validación cruzada y pruebas de convergencia antes de considerarse consolidados. Los Ejemplos 21 y 22 usan las columnas shortcut y rigurosa. El Ejemplo 23 usa un reactor CSTR cinético y permite estudiar la conversión. El catálogo de SimProX cubre un conjunto de las operaciones de DWSIM.
+El cálculo general del PFD es estacionario; la dinámica del tanque es un módulo específico experimental, no un integrador de cualquier diagrama. El gateway incluye un primer soporte de recirculación simple; los Ejemplos 17–19 requieren todavía validación cruzada y pruebas de convergencia antes de considerarse consolidados. Los Ejemplos 21 y 22 usan las columnas shortcut y rigurosa. El Ejemplo 23 compara un CSTR y un PFR cinéticos; los Ejemplos 24 y 25 usan cada uno por separado. El reactor de polimerización no está en la paleta desde la versión 0.68.0 ([implementación futura](reactor-polimerizacion-futuro.md)). El catálogo de SimProX cubre un conjunto de las operaciones de DWSIM.
 
 **Documentación fuente:** [Repositorio SimProX](https://github.com/lemeit/lemeit-sim) · [DWSIM: tutoriales oficiales](https://dwsim.org/tutorials/en/index.html). Esta guía es documentación propia de SimProX, no una traducción oficial de DWSIM.

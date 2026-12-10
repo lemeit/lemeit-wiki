@@ -94,6 +94,33 @@ El CSTR coincide con la fórmula en cuatro cifras; el PFR difiere un 0,15 % porq
 
 **Cómo se hace.** Como en las columnas, SimProX completa la reacción cinética en el archivo exportado de DWSIM y lo recarga, sin modificar el motor. Requiere un gateway actualizado.
 
+### Ejemplo 24 · CSTR de segundo orden: acetato de butilo por transesterificación
+
+Datos de la tarea del tutorial «Continuous Stirred Tank Reactor» de DWSIM (Spoken Tutorial, IIT Bombay, FOSSEE). MeOAc + BuOH → BuOAc + MeOH en fase líquida con la ley de Raoult. Alimentación de 3600 kg/h a 75 °C y 5 bar, con fracciones molares 0,45 de acetato de metilo, 0,45 de 1-butanol y 0,10 de metanol. CSTR isotérmico de 4 m³ y \(r=k\,C_A C_B\), con \(k=0{,}01\ \mathrm{m^3/(kmol\cdot s)}\), es decir \(A=10^{-5}\ \mathrm{m^3/(mol\cdot s)}\) en las unidades de SimProX.
+
+Como la alimentación es equimolar, el balance del CSTR queda \(X/(1-X)^2=Da\), con \(Da=k\,\tau\,C_{A0}=10^{-5}\cdot3208{,}7\cdot5165=165{,}7\).
+
+| | Motor (DWSIM 10.2.15) | Balance analítico |
+|---|---|---|
+| Tiempo de residencia | 3208,7 s | — |
+| Conversión del acetato de metilo | 92,52 % | 92,52 % |
+| Con \(A=10^{-6}\) (\(Da=16{,}6\)) | 78,27 % | 78,26 % |
+| Calor aportado al fluido | 14,04 kW | — |
+
+Para pasar de 92,5 % a 99 % hace falta \(Da\approx9900\): unas 60 veces más volumen. Es la penalidad típica del tanque agitado, que reacciona con la concentración de salida.
+
+### Ejemplo 25 · PFR de primer orden: etilenglicol a partir de óxido de etileno
+
+Datos de la tarea del tutorial «Plug Flow Reactor» de DWSIM. C₂H₄O + H₂O → C₂H₆O₂ en fase líquida con la ley de Raoult. Alimentación de 1000 kg/h a 55 °C, con fracción molar 0,2 de óxido de etileno y 0,8 de agua. PFR isotérmico de 1 m³ (1,2 m de largo), \(r=k\,C_{OE}\) con \(k=0{,}005\ \mathrm{s^{-1}}\). El enunciado usa 1 bar, pero con la ley de Raoult esa alimentación está en su punto de burbuja (1,1 % molar de vapor), así que el ejemplo usa 2 bar.
+
+| | Motor (DWSIM 10.2.15) | Fórmula \(X=1-e^{-k\tau}\) |
+|---|---|---|
+| Tubo de 1,2 m | τ = 3303,8 s · X = 100 % | \(k\tau=16{,}5\) · X ≈ 100 % |
+| Tubo de 0,167 m | τ = 459,8 s · X = 91,6 % | 89,96 % |
+| Calor retirado (1,2 m) | 230,7 kW, reacción exotérmica | — |
+
+El tubo del enunciado está sobredimensionado: con \(k\tau=\ln 10\) alcanza 0,139 m³ (unos 0,167 m de largo) para el 90 %. La diferencia de 1,6 puntos con la fórmula se explica porque el motor integra con la contracción real del líquido (dos moles dan uno). Con 1 bar, el gas de la alimentación ocupa volumen y el τ informado baja a unos 257 s: un buen ejercicio para discutir qué volumen cuenta.
+
 ## 6. Actividades
 
 1. Repetir el cálculo PFR y CSTR con \(X=0,50\). **Resultados:** PFR ≈ 6,9315 m³; CSTR = 10 m³.
@@ -101,4 +128,4 @@ El CSTR coincide con la fórmula en cuatro cifras; el PFR difiere un 0,15 % porq
 3. Identificar dos hipótesis que invalidan el ejemplo si el sistema real cambia mucho de volumen.
 4. Diferenciar \(X\), rendimiento y selectividad en reacciones múltiples.
 
-**Referencia:** [DWSIM — Reaction Systems](https://dwsim.org/tutorials/en/intermediate/index.html). Ejercicios y derivación originales; los reactores cinéticos de SimProX están descritos en la sección 5 bis.
+**Referencia:** [DWSIM — Reaction Systems](https://dwsim.org/tutorials/en/intermediate/index.html). Ejercicios y derivación originales; los reactores cinéticos de SimProX están descritos en la sección 5 bis. Datos de los Ejemplos 24 y 25: tareas de los tutoriales de DWSIM [Continuous Stirred Tank Reactor](https://spoken-tutorial.org/watch/DWSIM/Continuous+Stirred+Tank+Reactor/English) y [Plug Flow Reactor](https://website.spoken-tutorial.org/media/videos/78/914/resources/Plug-Flow-Reactor-Assignment.txt) (Spoken Tutorial, IIT Bombay). El reactor de polimerización de DWSIM está registrado como [implementación futura](reactor-polimerizacion-futuro.md).

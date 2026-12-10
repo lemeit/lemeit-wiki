@@ -120,6 +120,8 @@ nav:
           - Cinética y dimensionamiento: sim/cinetica-dimensionamiento-reactores.md
           - Sensibilidad y escenarios: sim/sensibilidad-escenarios.md
           - Reproducibilidad e informes: sim/reproducibilidad-informes.md
+      - Implementaciones futuras:
+          - Reactor de polimerización: sim/reactor-polimerizacion-futuro.md
       - Acceso y clases: sim/acceso.md
   - TeX:
       - Resumen: tex/index.md
