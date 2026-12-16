@@ -139,6 +139,7 @@ nav:
           - Ejercicios y ayuda: sim/manual/ejercicios.md
           - Problemas frecuentes: sim/manual/problemas-frecuentes.md
       - SimProX Desktop:
+          - Guía de instalación: sim/instalacion-desktop.md
           - Instalar y usar Desktop: sim/desktop.md
       - Aprender simulación:
           - sim/ruta-de-aprendizaje.md
