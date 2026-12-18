@@ -47,7 +47,7 @@ La copia de archivos tarda unos minutos porque incluye el motor DWSIM.
 
 ![Fin del asistente](../assets/instalacion/windows-04-finalizado.png){ width="420" }
 
-Dejá tildado **Ejecutar SimProX Desktop** y, si querés, **Crear acceso directo en el escritorio**. La versión 0.61.0-alpha.6 agrega una tercera casilla, **Ver las novedades de esta versión**, que abre el archivo `NOVEDADES.txt`.
+Dejá tildado **Ejecutar SimProX Desktop** y, si querés, **Crear acceso directo en el escritorio**. Desde la 0.61.0-alpha.6 también aparece el enlace **Ver las novedades de esta versión**, que abre el archivo `NOVEDADES.txt` (no hace falta Internet).
 
 ### 5. Primera apertura
 
