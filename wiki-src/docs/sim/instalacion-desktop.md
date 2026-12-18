@@ -29,7 +29,7 @@ Al ejecutar el `.exe`, Windows puede mostrar **«Windows protegió su PC»**.
 !!! info "Este aviso no significa que el archivo sea una amenaza"
     SmartScreen avisa de **cualquier** programa que no conoce, y SimProX Desktop todavía es una versión de pruebas (alfa) de un autor independiente: no tiene firma digital comercial ni historial de descargas, por eso figura «Editor desconocido». Una firma de ese tipo es un trámite pago que no se justifica en esta etapa. Por eso publicamos el SHA-256 de cada instalador: si coincide con el del paso 1, el archivo es exactamente el que publicamos.
 
-Para continuar: pulsá **Más información** y después **Ejecutar de todas formas**. Si el hash **no** coincide, no lo ejecutes y descargalo de nuevo.
+Para continuar: si solo ves el botón **No ejecutar**, pulsá **Más información**; después aparece **Ejecutar de todas formas**. Si el hash **no** coincide, no lo ejecutes y descargalo de nuevo.
 
 ### 3. Seguí el asistente
 
@@ -43,6 +43,10 @@ La copia de archivos tarda unos minutos porque incluye el motor DWSIM.
 
 ![Instalando](../assets/instalacion/windows-03-instalando.png){ width="420" }
 
+Cuando termina, el asistente muestra el detalle de lo instalado. Pulsá **Siguiente**.
+
+![Instalación completada](../assets/instalacion/windows-03b-completada.png){ width="420" }
+
 ### 4. Terminá
 
 ![Fin del asistente](../assets/instalacion/windows-04-finalizado.png){ width="420" }
@@ -54,6 +58,28 @@ Dejá tildado **Ejecutar SimProX Desktop** y, si querés, **Crear acceso directo
 La bienvenida muestra el estado del servicio local, de DWSIM y del catálogo termodinámico; el editor se abre solo cuando termina de cargar.
 
 ![Primera apertura](../assets/instalacion/windows-05-primera-apertura.png){ width="620" }
+
+### Cómo reconocer el ícono
+
+SimProX Desktop tiene un ícono propio, con la palabra **Desktop** en **azul**. La versión Online que se instala desde el navegador usa el mismo logo con la palabra **Online** en **verde**. Si tenés las dos, así las distinguís en el escritorio y en la barra de tareas.
+
+![Ícono de Desktop (insignia azul) e ícono de Online (insignia verde)](../assets/instalacion/iconos-desktop-online.png){ width="220" }
+
+En la barra de tareas el ícono se ve chico y puede mostrar solo el logo; la palabra se lee en el escritorio, en el instalador y en el menú de aplicaciones.
+
+### Instalar encima de una versión anterior, reinstalar o desinstalar
+
+Si ejecutás el instalador con SimProX ya instalado, el asistente lo detecta y pregunta qué hacer: **Añadir o reinstalar componentes** actualiza a la versión nueva y conserva tus proyectos y la configuración; **Desinstalar** lo quita.
+
+![El asistente detecta que ya está instalado](../assets/instalacion/windows-06-ya-instalado.png){ width="420" }
+
+También podés desinstalarlo desde *Configuración → Aplicaciones → SimProX Desktop*. El desinstalador ofrece borrar también los datos de la aplicación (desmarcado por defecto: así no perdés tu configuración si volvés a instalarlo).
+
+![Desinstalador](../assets/instalacion/windows-07-desinstalar.png){ width="420" }
+
+![Desinstalación completada](../assets/instalacion/windows-08-desinstalada.png){ width="420" }
+
+Tus proyectos `.sim` son archivos tuyos y la desinstalación no los toca.
 
 ### Detalles útiles
 
