@@ -7,90 +7,74 @@ Esta guía te lleva paso a paso por la **instalación** de SimProX Desktop en Wi
 
 ## Windows
 
-Requisitos: Windows 10 (64 bits, 22H2) o Windows 11, 4 GB de RAM y unos 2 GB libres. No hace falta instalar DWSIM, Python ni WebView2: todo viene incluido y el instalador **funciona sin Internet**.
+Requisitos: Windows 10 (64 bits, 22H2) o Windows 11, 4 GB de RAM y unos 2 GB libres. DWSIM, Python y WebView2 vienen incluidos: el instalador **funciona sin Internet**.
 
-### 1. Verificá la descarga (opcional, recomendado)
+### 1. Verificá la descarga (opcional)
 
-En PowerShell, en la carpeta de descargas:
+En PowerShell, en la carpeta de descargas, los dos valores tienen que ser iguales:
 
 ```powershell
 (Get-FileHash ".\SimProX Desktop_VERSIÓN_x64-setup.exe" -Algorithm SHA256).Hash
 Get-Content ".\SimProX Desktop_VERSIÓN_x64-setup.exe.sha256"
 ```
 
-Los dos valores tienen que ser iguales (las mayúsculas no importan).
+### 2. El aviso «Windows protegió su PC»
 
-### 2. Abrí el instalador y el aviso de Windows
+![Aviso de Windows SmartScreen](../assets/instalacion/windows-00-smartscreen.png){ width="380" }
 
-Al ejecutar el `.exe`, Windows puede mostrar **«Windows protegió su PC»**.
+!!! info "No es una amenaza"
+    SmartScreen avisa de **cualquier** programa que no conoce. SimProX Desktop es una versión de pruebas (alfa) de un autor independiente, sin firma digital comercial, y por eso figura «Editor desconocido». Si el SHA-256 coincide con el publicado, el archivo es el original.
 
-![Aviso de Windows SmartScreen](../assets/instalacion/windows-00-smartscreen.png){ width="420" }
+Si solo ves **No ejecutar**, pulsá **Más información** y después **Ejecutar de todas formas**.
 
-!!! info "Este aviso no significa que el archivo sea una amenaza"
-    SmartScreen avisa de **cualquier** programa que no conoce, y SimProX Desktop todavía es una versión de pruebas (alfa) de un autor independiente: no tiene firma digital comercial ni historial de descargas, por eso figura «Editor desconocido». Una firma de ese tipo es un trámite pago que no se justifica en esta etapa. Por eso publicamos el SHA-256 de cada instalador: si coincide con el del paso 1, el archivo es exactamente el que publicamos.
+### 3. El asistente
 
-Para continuar: si solo ves el botón **No ejecutar**, pulsá **Más información**; después aparece **Ejecutar de todas formas**. Si el hash **no** coincide, no lo ejecutes y descargalo de nuevo.
+![Bienvenida](../assets/instalacion/windows-01-bienvenida.png){ width="420" }
 
-### 3. Seguí el asistente
-
-![Bienvenida del asistente](../assets/instalacion/windows-01-bienvenida.png){ width="420" }
-
-Pulsá **Siguiente**. Después elegí la carpeta de destino; la predeterminada (dentro de tu usuario, `AppData\Local\SimProX Desktop`) no pide permisos de administrador.
+Pulsá **Siguiente** y elegí la carpeta de destino. La predeterminada, `AppData\Local\SimProX Desktop` dentro de tu usuario, no pide permisos de administrador.
 
 ![Carpeta de destino](../assets/instalacion/windows-02-destino.png){ width="420" }
 
-La copia de archivos tarda unos minutos porque incluye el motor DWSIM.
-
-![Instalando](../assets/instalacion/windows-03-instalando.png){ width="420" }
-
-Cuando termina, el asistente muestra el detalle de lo instalado. Pulsá **Siguiente**.
+La copia tarda unos minutos porque incluye el motor DWSIM. Al terminar, pulsá **Siguiente**.
 
 ![Instalación completada](../assets/instalacion/windows-03b-completada.png){ width="420" }
 
-### 4. Terminá
+### 4. Final
 
 ![Fin del asistente](../assets/instalacion/windows-04-finalizado.png){ width="420" }
 
-Dejá tildado **Ejecutar SimProX Desktop** y, si querés, **Crear acceso directo en el escritorio**. Desde la 0.61.0-alpha.6 también aparece el enlace **Ver las novedades de esta versión**, que abre el archivo `NOVEDADES.txt` (no hace falta Internet).
+Dejá tildado **Ejecutar SimProX Desktop** y, si querés, **Crear acceso directo en el escritorio** (si tu escritorio está sincronizado con OneDrive, el acceso directo se crea ahí). El enlace **Ver las novedades de esta versión** abre `NOVEDADES.txt`, sin Internet.
 
 ### 5. Primera apertura
 
-La pantalla de carga muestra el estado del servicio local, de DWSIM y del catálogo termodinámico; el editor se abre solo cuando termina de cargar.
+La pantalla de carga muestra el estado del servicio local, de DWSIM y del catálogo termodinámico; el editor se abre solo al terminar.
 
-![Pantalla de carga](../assets/instalacion/windows-05-primera-apertura.png){ width="520" }
+![Pantalla de carga](../assets/instalacion/windows-05-primera-apertura.png){ width="480" }
 
-Para confirmar que quedó la versión que esperabas, abrí **Ayuda → Acerca de SimProX Desktop**. Ahí figura el número de versión, la edición (Windows o GNU/Linux) y las últimas novedades.
+Para confirmar la versión, abrí **Ayuda → Acerca de SimProX Desktop**.
 
-![Acerca de SimProX Desktop](../assets/instalacion/windows-09-acerca-de.png){ width="420" }
+![Acerca de SimProX Desktop](../assets/instalacion/windows-09-acerca-de.png){ width="380" }
 
 ### Cómo reconocer el ícono
 
-SimProX Desktop tiene un ícono propio, con la palabra **Desktop** en **azul**. La versión Online que se instala desde el navegador usa el mismo logo con la palabra **Online** en **verde**. Si tenés las dos, así las distinguís en el escritorio y en la barra de tareas.
+Desktop tiene ícono propio, con la palabra **Desktop** en **azul**. La versión Online instalada desde el navegador lleva **Online** en **verde**. En la barra de tareas el ícono es chico y puede mostrar solo el logo.
 
-![Ícono de Desktop (insignia azul) e ícono de Online (insignia verde)](../assets/instalacion/iconos-desktop-online.png){ width="220" }
+![Ícono de Desktop (insignia azul) e ícono de Online (insignia verde)](../assets/instalacion/iconos-desktop-online.png){ width="200" }
 
-En la barra de tareas el ícono se ve chico y puede mostrar solo el logo; la palabra se lee en el escritorio, en el instalador y en el menú de aplicaciones.
+### Actualizar, reinstalar y desinstalar
 
-### Instalar encima de una versión anterior, reinstalar o desinstalar
-
-Si ejecutás el instalador con SimProX ya instalado, el asistente lo detecta y pregunta qué hacer: **Añadir o reinstalar componentes** actualiza a la versión nueva y conserva tus proyectos y la configuración; **Desinstalar** lo quita.
+Si ejecutás el instalador con SimProX ya instalado, el asistente lo detecta: **Añadir o reinstalar componentes** actualiza a la versión nueva y conserva tus proyectos y tu configuración; **Desinstalar** lo quita. Antes de actualizar, guardá tu proyecto y cerrá SimProX.
 
 ![El asistente detecta que ya está instalado](../assets/instalacion/windows-06-ya-instalado.png){ width="420" }
 
-También podés desinstalarlo desde *Configuración → Aplicaciones → SimProX Desktop*. El desinstalador ofrece borrar también los datos de la aplicación (desmarcado por defecto: así no perdés tu configuración si volvés a instalarlo).
+También se desinstala desde *Configuración → Aplicaciones → SimProX Desktop*. El desinstalador ofrece borrar los datos de la aplicación (desmarcado por defecto). Tus proyectos `.sim` no se tocan.
 
 ![Desinstalador](../assets/instalacion/windows-07-desinstalar.png){ width="420" }
 
-![Desinstalación completada](../assets/instalacion/windows-08-desinstalada.png){ width="420" }
-
-Tus proyectos `.sim` son archivos tuyos y la desinstalación no los toca.
-
 ### Detalles útiles
 
-- **Ícono con dos flechas azules:** es la marca de Windows para archivos *comprimidos* (NTFS), no de SimProX. Pasa cuando la carpeta `AppData\Local\Programs` está comprimida. Se saca en PowerShell con `compact /u /i "$env:LOCALAPPDATA\Programs"` o desmarcando *Comprimir contenido* en las propiedades de la carpeta.
-- **Archivos `.sim`:** desde la 0.61.0-alpha.6 el instalador asocia los proyectos `.sim` a SimProX. Con doble clic se abren en la ventana ya abierta, sin duplicar el programa.
-- **Actualizar:** guardá tu proyecto, cerrá SimProX y ejecutá el instalador de la nueva versión con el mismo usuario de Windows.
-- **Desinstalar:** *Configuración → Aplicaciones → SimProX Desktop*.
+- **Ícono con dos flechas azules:** es la marca de Windows para archivos *comprimidos* (NTFS), no de SimProX. El instalador ya deja su carpeta sin comprimir; si pasa con un acceso directo, desmarcá *Comprimir contenido* en las propiedades de la carpeta.
+- **Archivos `.sim`:** el instalador los asocia a SimProX; con doble clic se abren en la ventana ya abierta.
 
 ## Debian 12
 
