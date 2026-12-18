@@ -55,9 +55,13 @@ Dejá tildado **Ejecutar SimProX Desktop** y, si querés, **Crear acceso directo
 
 ### 5. Primera apertura
 
-La bienvenida muestra el estado del servicio local, de DWSIM y del catálogo termodinámico; el editor se abre solo cuando termina de cargar.
+La pantalla de carga muestra el estado del servicio local, de DWSIM y del catálogo termodinámico; el editor se abre solo cuando termina de cargar.
 
-![Primera apertura](../assets/instalacion/windows-05-primera-apertura.png){ width="620" }
+![Pantalla de carga](../assets/instalacion/windows-05-primera-apertura.png){ width="520" }
+
+Para confirmar que quedó la versión que esperabas, abrí **Ayuda → Acerca de SimProX Desktop**. Ahí figura el número de versión, la edición (Windows o GNU/Linux) y las últimas novedades.
+
+![Acerca de SimProX Desktop](../assets/instalacion/windows-09-acerca-de.png){ width="420" }
 
 ### Cómo reconocer el ícono
 
