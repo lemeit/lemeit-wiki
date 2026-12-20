@@ -18,9 +18,9 @@ Comenzamos una serie de guías propias en español basada en conceptos de ingeni
 | [10](diagnostico-validacion.md) | Diagnóstico y validación | Auditoría del flash |
 | [11](practicas-integradoras.md) | Taller integrador y rúbrica | Biblioteca de ejemplos |
 
-## Nivel intermedio (capítulos 12–16)
+## Nivel intermedio (capítulos 12–17)
 
-La serie continúa con cinco capítulos **conceptuales y didácticos**. Varios temas requieren DWSIM de escritorio y aún no están implementados en el editor SimProX: no se confunde la explicación teórica con una función disponible.
+La serie continúa con seis capítulos **conceptuales y didácticos**. Varios temas requieren DWSIM de escritorio y aún no están implementados en el editor SimProX: no se confunde la explicación teórica con una función disponible.
 
 | Capítulo | Contenido | Modalidad |
 |---|---|---|
@@ -29,6 +29,7 @@ La serie continúa con cinco capítulos **conceptuales y didácticos**. Varios t
 | [14](cinetica-dimensionamiento-reactores.md) | Cinética, CSTR y PFR | Dimensionamiento analítico; CSTR y PFR cinéticos (ejemplo 23) |
 | [15](sensibilidad-escenarios.md) | Derivadas, escenarios y comparación de modelos | Variaciones manuales de ejemplos disponibles |
 | [16](reproducibilidad-informes.md) | Trazabilidad, evidencia y rúbrica de informes | Aplicable a los ejemplos disponibles |
+| [17](modelos-ecuaciones-ejemplos.md) | Modelos termodinámicos: ecuaciones, deducción resumida y ejemplos calculados | Cálculos verificados con bibliotecas independientes; no son resultados de SimProX |
 
 **Recorrido sugerido:** estudiar los capítulos 01–11, resolver los ejercicios de 12–14 de forma analítica y usar 15–16 para documentar prácticas reproducibles. Ningún ejemplo didáctico nuevo de esta ampliación se presenta como ejecución nueva del motor.
 

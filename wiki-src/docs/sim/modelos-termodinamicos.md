@@ -2,7 +2,7 @@
 
 Una simulación puede cerrar perfectamente sus balances y aun así predecir mal la separación de fases, la densidad o la entalpía si utiliza un modelo de propiedades inadecuado. Este capítulo explica cómo elegir un **paquete de propiedades** según sustancias, presión, temperatura, equilibrio de fases y datos disponibles. Es una guía didáctica propia para [SimProX](https://sim.lemeit.ar/), basada en las referencias públicas de DWSIM, **no una traducción oficial**.
 
-[Capítulo 1: corrientes y balances](fundamentos-corrientes-balances.md) · [Capítulo 2: grados de libertad](grados-libertad-especificaciones.md) · [Ejemplos de SimProX](https://sim.lemeit.ar/ejemplos.html)
+[Capítulo 1: corrientes y balances](fundamentos-corrientes-balances.md) · [Capítulo 2: grados de libertad](grados-libertad-especificaciones.md) · [Ejemplos de SimProX](https://sim.lemeit.ar/ejemplos.html) · [Capítulo 17: ecuaciones y ejemplos de cada modelo](modelos-ecuaciones-ejemplos.md)
 
 ## 1. ¿Qué resuelve un paquete de propiedades?
 
