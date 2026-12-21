@@ -5,7 +5,7 @@
 [Capítulo 3: selección de modelos](modelos-termodinamicos.md) · [Capítulo 4: equilibrio y flash](equilibrio-fases-flash.md) · [Ejemplos de SimProX](https://sim.lemeit.ar/ejemplos.html)
 
 !!! info "Cómo se verificaron los números"
-    Todos los ejemplos son **cálculos independientes**: se programaron las ecuaciones de este capítulo y se contrastaron con bibliotecas de referencia (`thermo`, `chemicals`, `iapws`, `CoolProp`, `feos` y `thermopack`). No son resultados de SimProX ni de DWSIM. DWSIM usa sus propios bancos de parámetros (interacciones binarias, constantes críticas), de modo que **un cálculo en SimProX con el mismo modelo puede diferir en las últimas cifras**. Donde un valor viene de una biblioteca y no de una cuenta a mano, se aclara. La lista de modelos que ofrece SimProX y su comportamiento en una prueba de humo está en el [capítulo 3](modelos-termodinamicos.md).
+    Los ejemplos de las secciones 2 a 6 son **cálculos independientes**: se programaron las ecuaciones de este capítulo y se contrastaron con bibliotecas de referencia (`thermo`, `chemicals`, `iapws`, `CoolProp`, `feos` y `thermopack`), con los parámetros y constantes de esas bibliotecas. SimProX **no tiene parámetros propios**: todos los datos (constantes críticas, interacciones binarias, parámetros de grupos) salen de las bases internas de DWSIM 10.2.15, el motor que usa. Por eso un cálculo en SimProX con el mismo modelo **puede diferir en las últimas cifras**. En la [sección 8](#8-comparacion-con-simprox) se comparan estos números con lo que devolvió SimProX. Donde un valor viene de una biblioteca y no de una cuenta a mano, se aclara. La lista de modelos que ofrece SimProX y su comportamiento en una prueba de humo está en el [capítulo 3](modelos-termodinamicos.md).
 
 ## 1. Marco común: qué calcula un paquete de propiedades
 
@@ -175,7 +175,7 @@ con \(V_i=r_i/\sum_jx_jr_j\) y \(F_i=q_i/\sum_jx_jq_j\), y las interacciones **d
 
 ### 3.6 Ejemplo 2: agua–etanol con los seis modelos de actividad
 
-**Datos:** etanol (1) y agua (2), \(x_1=x_2=0{,}5\), \(T=351{,}15\ \text{K}\) (78 °C). Los parámetros de Wilson, NRTL y UNIQUAC vienen del banco ChemSep; los de UNIFAC, de las tablas publicadas.
+**Datos:** etanol (1) y agua (2), \(x_1=x_2=0{,}5\), \(T=351{,}15\ \text{K}\) (78 °C). Los parámetros de Wilson, NRTL y UNIQUAC son los de la biblioteca de referencia usada para el cálculo; los de UNIFAC, de las tablas publicadas de grupos.
 
 **NRTL, paso a paso.** Con \(\tau_{12}=-0{,}0831\), \(\tau_{21}=1{,}7795\) y \(\alpha=0{,}2937\):
 
@@ -455,7 +455,7 @@ El agua de mar se describe con una **energía de Gibbs específica** \(g(S,T,P)\
 \rho=\left(\frac{\partial g}{\partial P}\right)^{-1},\qquad s=-\frac{\partial g}{\partial T},\qquad h=g+Ts,\qquad c_p=-T\frac{\partial^2g}{\partial T^2}
 \]
 
-Sin sal no hay agua de mar: por eso el paquete falla si la mezcla no tiene un compuesto de sal. Con `Water` y `Salt` funciona hasta 12 % de sal en masa.
+El paquete se usa con los compuestos `Water` y `Salt` y funciona hasta 12 % de sal en masa. Con sal en cero, SimProX devolvió 997,05 kg/m³ (el valor del agua pura).
 
 **Ejemplo 11: agua de mar a 25 °C y 101,325 kPa** (calculado con la biblioteca `iapws`):
 
@@ -505,10 +505,50 @@ Las dos formulaciones coinciden en 0,0001 % en densidad y 0,02 % en \(c_p\), y q
 | PC-SAFT | Mecánica estadística | Cadenas largas, asociación | Necesita parámetros de cada sustancia |
 | Chao-Seader / Grayson-Streed | \(K=\gamma\nu/\varphi^V\) | Hidrocarburos pesados (Grayson-Streed con \(H_2\)) | Fuera de 10 342 kPa y −17,78 a 260 °C |
 | Steam Tables (IF97) | \(\gamma(\pi,\tau)\) | Agua pura y vapor | Cualquier mezcla (SimProX la rechaza) |
-| Seawater IAPWS-08 | \(g(S,T,P)\) | Agua de mar hasta 12 % de sal | Sin sal no calcula |
+| Seawater IAPWS-08 | \(g(S,T,P)\) | Agua de mar hasta 12 % de sal | Fuera de ese rango de salinidad |
 | CoolProp | Helmholtz de referencia | Sustancias puras con máxima exactitud | Mezclas fuera de su dominio |
 
-## 8. Actividades propuestas
+## 8. Comparación con SimProX
+
+Los mismos casos se corrieron con el motor de SimProX (DWSIM 10.2.15, Calentador con la corriente de entrada indicada). La herramienta es `tools/comparar_capitulo_17.py` del repositorio; el informe completo queda en `report.json`.
+
+**Coinciden (diferencia menor a 0,3 %)**
+
+| Caso | Cálculo independiente | SimProX |
+|---|---|---|
+| Agua IF97, 3 MPa y 300 K, ρ [kg/m³] | 997,85 | 997,853 |
+| Agua IF97, 20 °C y 1 atm, ρ [kg/m³] | 998,206 | 998,206 |
+| Agua CoolProp, 20 °C y 1 atm, ρ [kg/m³] | 998,207 | 998,207 |
+| Agua de mar 35 g/kg, 25 °C, ρ [kg/m³] | 1023,22 | 1023,220 |
+| Agua de mar 120 g/kg, 25 °C, ρ [kg/m³] | 1087,91 | 1087,910 |
+| Agua pura con el modelo de agua de mar, ρ [kg/m³] | 997,05 | 997,048 |
+| Agua–etanol 50/50, T de burbuja con NRTL [°C] | 79,7 | 79,8 |
+| Agua–etanol 50/50, T de burbuja con Raoult [°C] | 86,9 | 87,1 |
+| Metano a 150 K, \(P^{sat}\) con CoolProp [bar] | 10,40 | 10,401 |
+| Propano a 400 K y 40 bar, \(Z\) con CoolProp | 0,697 | 0,697 |
+
+**Difieren por los datos internos de cada herramienta**
+
+| Caso | Cálculo independiente | SimProX |
+|---|---|---|
+| Nitrógeno 25 °C y 3 bar, \(Z\) con PR | 0,99867 | 0,99917 |
+| Nitrógeno 25 °C y 3 bar, \(Z\) con SRK | 0,99984 | 0,99981 |
+| Propano 400 K y 40 bar, \(Z\) con PR | 0,676 | 0,681 |
+| Propano 400 K y 40 bar, \(Z\) con Lee-Kesler-Plöcker | 0,688 | 0,693 |
+| Metano–etano, PR: fracción de vapor / \(x_{CH_4}\) / \(y_{CH_4}\) | 0,523 / 0,175 / 0,796 | 0,521 / 0,178 / 0,796 |
+| Metano–etano, SRK: fracción de vapor / \(x_{CH_4}\) / \(y_{CH_4}\) | 0,526 / 0,170 / 0,798 | 0,519 / 0,177 / 0,799 |
+| Agua–etanol, \(y_{EtOH}\) con NRTL | 0,658 | 0,654 |
+| Agua–etanol, \(y_{EtOH}\) con Raoult | 0,692 | 0,688 |
+
+Las diferencias del segundo grupo son de décimas de punto porcentual. Lo esperable es que vengan de constantes críticas, factores acéntricos o parámetros de interacción distintos en cada base, pero no se verificó con las constantes de DWSIM.
+
+**Observaciones que quedan abiertas**
+
+- **Presión de saturación de sustancias puras.** En SimProX, el propano a 300 K dio 10,06 bar con siete modelos distintos (PR, SRK, PR78, Lee-Kesler-Plöcker, PC-SAFT, Chao-Seader y Grayson-Streed), y el metano a 150 K dio 10,415 bar con todos menos CoolProp. Los cálculos independientes sí distinguen PR (9,976) de SRK (10,087). Que el valor no cambie sugiere que, para un compuesto puro, DWSIM usa una correlación de presión de vapor y no la ecuación de estado; es una hipótesis sin comprobar. CoolProp sí difiere (9,978 y 10,401 bar).
+- **Mezcla con CoolProp.** En el flash de metano–etano, CoolProp dio \(x_{CH_4}=0{,}024\) y fracción de vapor 0,61, lejos de los demás modelos (≈ 0,18 y 0,52). No se toma como valor de referencia: CoolProp se recomienda para sustancias puras.
+- **UNIFAC modificado NIST.** La temperatura de burbuja se obtuvo (79,75 °C), pero no la composición del primer vapor.
+
+## 9. Actividades propuestas
 
 1. **Dos modelos, mismo resultado.** Armá un calentador con agua–etanol 50/50 molar y compará, con NRTL y con Raoult, la temperatura a la que aparece el primer vapor. Contrastá la diferencia con la del ejemplo 2 (sección 3.6).
 2. **Reducción al gas ideal.** Con nitrógeno a baja presión, verificá que PR y SRK dan \(Z\approx1\) y que la densidad coincide con \(P\,M/(RT)\).
